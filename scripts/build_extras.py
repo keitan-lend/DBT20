@@ -7,6 +7,7 @@ def nid(s):
     for _ in range(16): n,m=divmod(n,62); r+=a[m]
     return r
 MOD='modules/dragao-brasil-t20'
+STATS={'coreVersion':'14.370','systemId':'tormenta20','systemVersion':'1.6.7'}
 def save(pack,d):
     os.makedirs(f'packs-src/{pack}',exist_ok=True)
     json.dump(d,open(f'packs-src/{pack}/{d["_id"]}.json','w'),ensure_ascii=False,indent=1)
@@ -94,7 +95,7 @@ for ed,g in G.items():
         h+=f'<h2 style="color:#6b1410;border-bottom:1px solid #6b1410">{t}</h2><p style="text-align:justify">{x}</p>'
     h+=f'<p style="font-size:.85em"><em>Resumo da Gazeta publicada na Dragão Brasil {ed}.</em></p></div>'
     page={'_id':pg,'name':'Gazeta do Reinado','type':'text','title':{'show':False,'level':1},'text':{'content':h,'format':1},'sort':100000,'flags':{},'_key':f'!journal.pages!{i}.{pg}'}
-    J[ed]={'_id':i,'name':f'DB {ed} — Gazeta do Reinado','pages':[page],'categories':[],'folder':None,'sort':int(ed),'flags':{},'_key':'!journal!'+i}
+    J[ed]={'_id':i,'name':f'DB {ed} — Gazeta do Reinado','pages':[page],'categories':[],'folder':None,'sort':int(ed),'flags':{},'_key':'!journal!'+i,'_stats':STATS}
     save('diarios-db',J[ed])
 # ---------- mapas
 Image.MAX_IMAGE_PIXELS=None
@@ -103,10 +104,12 @@ M={}
 for ed,name,src,slug,grid,dist in (('229','Vectora, o Mercado nas Nuvens',UP+'/DB-229-Uma-vista-a-Vectora-Mapa.jpg','vectora',110,250),('234','Peregrinações — mapa numerado','/tmp/peregr.png','peregrinacoes',100,1)):
     im=Image.open(src).convert('RGB'); im.save(f'assets/mapas/{slug}.webp',quality=85); w,h=im.size
     i=nid('map'+slug); lv='defaultLevel0000'
-    M[ed]={'_id':i,'name':f'DB {ed} — {name}','thumb':f'{MOD}/assets/mapas/{slug}.webp','width':w,'height':h,'padding':0,
-      'grid':{'type':0,'size':grid,'distance':dist,'units':'m' if ed=='229' else '','alpha':0},'tokenVision':False,'fog':{'mode':1},
-      'initialLevel':lv,'levels':[{'_id':lv,'name':'Level','background':{'src':f'{MOD}/assets/mapas/{slug}.webp'},'_key':f'!scenes.levels!{i}.{lv}'}],
-      'folder':None,'sort':int(ed),'flags':{},'navigation':False,'_key':'!scenes!'+i}
+    sc=json.load(open('scripts/scene-v14.json')); url=f'{MOD}/assets/mapas/{slug}.webp'
+    L=sc['levels'][0]; L.update(name='Mapa',_key=f'!scenes.levels!{i}.{lv}'); L['background']['src']=url
+    sc.update({'_id':i,'name':f'DB {ed} — {name}','thumb':url,'width':w,'height':h,'padding':0,'shiftX':0,'shiftY':0,'tokenVision':False,
+      'initialLevel':lv,'folder':None,'sort':int(ed),'navigation':False,'_key':'!scenes!'+i})
+    sc['grid'].update(type=0,size=grid,distance=dist,units='m' if ed=='229' else '',alpha=0)
+    M[ed]=sc
     save('mapas-db',M[ed])
 # ---------- aventuras (uma por edição, com a capa)
 items=[json.load(open(f)) for f in glob.glob('packs-src/itens-db/*.json')]
@@ -125,5 +128,5 @@ for e in range(228,235):
     save('edicoes-db',{'_id':i,'name':f'Dragão Brasil {ed}','img':f'{MOD}/assets/capas/db-{ed}.webp','caption':f'<p>Dragão Brasil, edição {ed}</p>',
       'description':'<p>Gazeta do Reinado'+(', '+', '.join(parts) if parts else '')+'.</p>','sort':e,'folder':None,'flags':{},
       'items':clean(its),'folders':clean(fs),'actors':clean(ac),'journal':clean([J[ed]]),'scenes':clean([M[ed]] if ed in M else []),
-      'tables':[],'macros':[],'cards':[],'playlists':[],'combats':[],'_key':'!adventures!'+i})
+      'tables':[],'macros':[],'cards':[],'playlists':[],'combats':[],'_key':'!adventures!'+i,'_stats':STATS})
 print(len(A),'criaturas',len(J),'diários',len(M),'mapas')

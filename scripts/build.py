@@ -113,5 +113,11 @@ parc('Kiki (Parceira)',28,'',esp('+2 em Atuação, Investigação e Ofício (coz
 rex=[lvl('Iniciante',sk(('luta',),2),''),lvl('Veterano',sk(('luta','furt','perc'),3),''),lvl('Mestre',sk(('luta','furt','perc'),4),'<p>Você não fica surpreendido nem pode ser flanqueado.</p>'),
      use('Dano extra +1d8',0,'<p>Uma vez por rodada.</p>',['attack'],[('dano','1d8','add')])]
 parc('Rexthor (Parceiro)',29,'',esp('+2 em Luta; uma vez por rodada, +1d8 em uma rolagem de dano.','o bônus passa a +3 e vale também para Furtividade e Percepção.','o bônus passa a +4; você não fica surpreendido nem pode ser flanqueado.'),rex)
+for f in glob.glob(OUT+'/*.json'):
+    d=json.load(open(f))
+    for n in ('Arius','Ayla','Ignis','Kiki','Rexthor'):
+        if d['name'].startswith(n) and d['name'].endswith(('(Parceiro)','(Parceira)')):
+            d['img']=f'modules/dragao-brasil-t20/assets/parceiros/{n.lower()}.webp'
+            json.dump(d,open(f,'w'),ensure_ascii=False,indent=1)
 for f in folders.values(): json.dump(f,open(f'{OUT}/folder_{f["_id"]}.json','w'),ensure_ascii=False,indent=1)
 print(len(glob.glob(OUT+'/*.json'))-len(folders),'itens;',len(folders),'pastas')

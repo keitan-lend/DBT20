@@ -1,7 +1,7 @@
 {
  "name": "Ignis (Parceiro)",
  "type": "poder",
- "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+ "img": "modules/dragao-brasil-t20/assets/parceiros/ignis.webp",
  "effects": [
   {
    "_id": "CTXwxXjpTmNt9Vj3",

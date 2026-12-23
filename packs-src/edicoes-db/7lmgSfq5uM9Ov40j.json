@@ -34,7 +34,12 @@
    "categories": [],
    "folder": null,
    "sort": 231,
-   "flags": {}
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7"
+   }
   }
  ],
  "scenes": [],
@@ -43,5 +48,10 @@
  "cards": [],
  "playlists": [],
  "combats": [],
- "_key": "!adventures!7lmgSfq5uM9Ov40j"
+ "_key": "!adventures!7lmgSfq5uM9Ov40j",
+ "_stats": {
+  "coreVersion": "14.370",
+  "systemId": "tormenta20",
+  "systemVersion": "1.6.7"
+ }
 }

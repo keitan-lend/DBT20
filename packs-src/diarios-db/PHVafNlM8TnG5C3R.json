@@ -23,5 +23,10 @@
  "folder": null,
  "sort": 229,
  "flags": {},
- "_key": "!journal!PHVafNlM8TnG5C3R"
+ "_key": "!journal!PHVafNlM8TnG5C3R",
+ "_stats": {
+  "coreVersion": "14.370",
+  "systemId": "tormenta20",
+  "systemVersion": "1.6.7"
+ }
 }

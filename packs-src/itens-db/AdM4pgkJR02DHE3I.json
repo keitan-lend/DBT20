@@ -1,7 +1,7 @@
 {
  "name": "Rexthor (Parceiro)",
  "type": "poder",
- "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+ "img": "modules/dragao-brasil-t20/assets/parceiros/rexthor.webp",
  "effects": [
   {
    "_id": "B1HuqHgDOiSm8JXd",

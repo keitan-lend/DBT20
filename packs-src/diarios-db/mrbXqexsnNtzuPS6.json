@@ -23,5 +23,10 @@
  "folder": null,
  "sort": 234,
  "flags": {},
- "_key": "!journal!mrbXqexsnNtzuPS6"
+ "_key": "!journal!mrbXqexsnNtzuPS6",
+ "_stats": {
+  "coreVersion": "14.370",
+  "systemId": "tormenta20",
+  "systemVersion": "1.6.7"
+ }
 }

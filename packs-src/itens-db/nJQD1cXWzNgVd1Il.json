@@ -1,7 +1,7 @@
 {
  "name": "Kiki (Parceira)",
  "type": "poder",
- "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+ "img": "modules/dragao-brasil-t20/assets/parceiros/kiki.webp",
  "effects": [
   {
    "_id": "Cd59deWv6gJZGq5V",

@@ -7,7 +7,7 @@
 >
 > **Caso solicitado pela editora esse módulo será tirado do ar imediatamente!**
 
-Pasta **Dragão Brasil** nos compêndios: Materiais (por edição), Criaturas, Diários (Gazeta do Reinado), Mapas e Edições (uma aventura por revista, com capa).
+Pasta **Dragão Brasil** nos compêndios: Materiais (por edição), Criaturas, Gazeta do Reinado, Mapas e Edições (uma aventura por revista, com capa).
 
 | Edição | Materiais e criaturas | Gazeta | Mapa |
 |---|---|---|---|
@@ -17,6 +17,8 @@ Pasta **Dragão Brasil** nos compêndios: Materiais (por edição), Criaturas, D
 | 234 | pendente | sim | Peregrinações |
 
 O Supremo Tribunal Regreiro (STR) e a narrativa das aventuras não entram.
+
+Ao importar uma edição, desmarque em **Conteúdo a importar** o que não quiser.
 
 ## Instalação
 
@@ -32,10 +34,10 @@ Depois ative o módulo no mundo. Requer Foundry v14 e Tormenta20 1.6.7 ou superi
 
 ```
 git add -A
-git commit -m "v0.2.0"
+git commit -m "v0.2.1"
 git push
-git tag v0.2.0
-git push origin v0.2.0
+git tag v0.2.1
+git push origin v0.2.1
 ```
 
 O GitHub Actions compila o compêndio e cria a release. A versão vem da tag.
