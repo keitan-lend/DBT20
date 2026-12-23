@@ -1,0 +1,27 @@
+{
+ "_id": "PHVafNlM8TnG5C3R",
+ "name": "DB 229 — Gazeta do Reinado",
+ "pages": [
+  {
+   "_id": "swzKkRAIPdBXjQW1",
+   "name": "Gazeta do Reinado",
+   "type": "text",
+   "title": {
+    "show": false,
+    "level": 1
+   },
+   "text": {
+    "content": "<div style=\"background:#f1e7cf;color:#231c12;padding:18px;font-family:Georgia,serif\"><div style=\"text-align:center;border-top:4px double #231c12;border-bottom:4px double #231c12;padding:6px\"><h1 style=\"color:#231c12;border:none;margin:0\">GAZETA DO REINADO</h1><p style=\"margin:0\"><em>Notícias do Mundo de Arton • Edição 161 • Goblins de Valkaria</em></p></div><h2 style=\"color:#6b1410;border-bottom:1px solid #6b1410\">O Túmulo de Morkh Amhor</h2><p style=\"text-align:justify\">O templo onde jaz o paladino de Azgher foi engolido pela Floresta de Greenaria. A alta-clériga Valerianna, guardiã dos escritos de Dezzaroh, pode financiar uma expedição. Há quem diga que a espada do herói já foi levada.</p><h2 style=\"color:#6b1410;border-bottom:1px solid #6b1410\">Anamã Prepara Viagem Histórica</h2><p style=\"text-align:justify\">O vilarejo flutuante de Anamã, com mais de oitenta embarcações, vai descer o Rio dos Deuses após oito anos ancorado. Piratas e criaturas corrompidas exigem escolta.</p><h2 style=\"color:#6b1410;border-bottom:1px solid #6b1410\">Caravana Desaparece no Deserto</h2><p style=\"text-align:justify\">Uma caravana da Guilda Joia do Poente sumiu em Halak-Tûr. Um sobrevivente de ataque anterior fala em um ser colossal sob as dunas, talvez o Dragão do Deserto. A guilda contrata aventureiros.</p><p style=\"font-size:.85em\"><em>Resumo da Gazeta publicada na Dragão Brasil 229.</em></p></div>",
+    "format": 1
+   },
+   "sort": 100000,
+   "flags": {},
+   "_key": "!journal.pages!PHVafNlM8TnG5C3R.swzKkRAIPdBXjQW1"
+  }
+ ],
+ "categories": [],
+ "folder": null,
+ "sort": 229,
+ "flags": {},
+ "_key": "!journal!PHVafNlM8TnG5C3R"
+}

@@ -1,6 +1,22 @@
 # Dragão Brasil — Regras de Tormenta20
 
-v0.1.0: mecânicas da matéria "Divinas Organizações" (DB 228). Descrições reescritas em resumo, com página.
+> [!IMPORTANT]
+> **Projeto de fã, sem fins lucrativos e sem vínculo com a editora.**
+> Tormenta 20 é propriedade da [Jambô Editora](https://jamboeditora.com.br/).
+> Este módulo não substitui as revistas — seja um apoiador em https://site.jamboeditora.com.br/dragao-brasil/.
+>
+> **Caso solicitado pela editora esse módulo será tirado do ar imediatamente!**
+
+Pasta **Dragão Brasil** nos compêndios: Materiais (por edição), Criaturas, Diários (Gazeta do Reinado), Mapas e Edições (uma aventura por revista, com capa).
+
+| Edição | Materiais e criaturas | Gazeta | Mapa |
+|---|---|---|---|
+| 228 | organizações e Breves Jornadas | sim | — |
+| 229 | parceiros e Breves Jornadas | sim | Vectora |
+| 230–233 | pendente | sim | — |
+| 234 | pendente | sim | Peregrinações |
+
+O Supremo Tribunal Regreiro (STR) e a narrativa das aventuras não entram.
 
 ## Instalação
 
@@ -16,20 +32,15 @@ Depois ative o módulo no mundo. Requer Foundry v14 e Tormenta20 1.6.7 ou superi
 
 ```
 git add -A
-git commit -m "v0.1.0"
+git commit -m "v0.2.0"
 git push
-git tag v0.1.0
-git push origin v0.1.0
+git tag v0.2.0
+git push origin v0.2.0
 ```
 
 O GitHub Actions compila o compêndio e cria a release. A versão vem da tag.
 
 ## Desenvolvimento
 
-Os itens ficam em `packs-src/itens-db/`. Para compilar localmente: `npm install && npm run pack`.
-`scripts/build.py` recria os JSON e precisa de `T20_PACKS=<sistema>/src/packs`; ele sobrescreve edições manuais.
-
-## A conferir
-- Arco dos Arautos e Arma Silente: aplicar encantos/material pelo compêndio de efeitos do sistema.
-- Arma Silente: faltam lança de falange e machado de haste (sem arma base no sistema).
-- Faltam edições 229–234, além do Supremo Tribunal Regreiro e das Breves Jornadas da 228.
+As fontes ficam em `packs-src/`. Para compilar: `npm install && npm run pack`.
+`scripts/build.py` e `scripts/build_extras.py` recriam os JSON (precisam dos packs do sistema em `T20_PACKS` e dos arquivos originais em `DB_UPLOADS`).

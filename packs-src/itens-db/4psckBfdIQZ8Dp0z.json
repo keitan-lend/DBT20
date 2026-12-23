@@ -2,7 +2,32 @@
  "name": "Guaxininjas (Parceiro)",
  "type": "poder",
  "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
- "effects": [],
+ "effects": [
+  {
+   "_id": "Wap9KA66KB26Tikq",
+   "name": "Chamar guaxininjas",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": false,
+   "disabled": true,
+   "system": {
+    "changes": [],
+    "onuse": true,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 2,
+     "names": [],
+     "types": []
+    }
+   },
+   "description": "<p>Ação de movimento: chama 1d4+1 guaxininjas em alcance curto. Uma vez por aventura.</p>",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!4psckBfdIQZ8Dp0z.Wap9KA66KB26Tikq"
+  }
+ ],
  "flags": {},
  "system": {
   "description": {
@@ -46,7 +71,7 @@
   "automationtags": []
  },
  "_id": "4psckBfdIQZ8Dp0z",
- "folder": "6ArYf3GE43XF93kz",
+ "folder": "QgBd85FFv8CYX4Rb",
  "sort": 0,
  "_key": "!items!4psckBfdIQZ8Dp0z"
 }

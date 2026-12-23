@@ -1,2 +1,3 @@
 import {compilePack} from '@foundryvtt/foundryvtt-cli';
-await compilePack('packs-src/itens-db','packs/itens-db',{log:false});
+for (const p of ['itens-db','criaturas-db','diarios-db','mapas-db','edicoes-db'])
+  await compilePack(`packs-src/${p}`,`packs/${p}`,{log:false});

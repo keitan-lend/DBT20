@@ -1,0 +1,47 @@
+{
+ "_id": "ZfjGJJOz0ahIWY4N",
+ "name": "Dragão Brasil 233",
+ "img": "modules/dragao-brasil-t20/assets/capas/db-233.webp",
+ "caption": "<p>Dragão Brasil, edição 233</p>",
+ "description": "<p>Gazeta do Reinado.</p>",
+ "sort": 233,
+ "folder": null,
+ "flags": {},
+ "items": [],
+ "folders": [],
+ "actors": [],
+ "journal": [
+  {
+   "_id": "kGlBrYOHjSAk7Oce",
+   "name": "DB 233 — Gazeta do Reinado",
+   "pages": [
+    {
+     "_id": "wPzhJe4gX2Ps08vu",
+     "name": "Gazeta do Reinado",
+     "type": "text",
+     "title": {
+      "show": false,
+      "level": 1
+     },
+     "text": {
+      "content": "<div style=\"background:#f1e7cf;color:#231c12;padding:18px;font-family:Georgia,serif\"><div style=\"text-align:center;border-top:4px double #231c12;border-bottom:4px double #231c12;padding:6px\"><h1 style=\"color:#231c12;border:none;margin:0\">GAZETA DO REINADO</h1><p style=\"margin:0\"><em>Notícias do Mundo de Arton • Edição 165 • Goblins de Valkaria</em></p></div><h2 style=\"color:#6b1410;border-bottom:1px solid #6b1410\">Destruam a Ânfora da Ganância</h2><p style=\"text-align:justify\">Falsas ânforas lotaram a catedral de Gallien, enquanto o ladrão distribui o conteúdo da verdadeira pelas ruas. A Sumo-Purificadora agora quer o artefato destruído.</p><h2 style=\"color:#6b1410;border-bottom:1px solid #6b1410\">Imposto de Sangue em Maramorth</h2><p style=\"text-align:justify\">O vampiro Kavomar exige um jovem por ano do feudo, em Aslothia. Um sorteado voltou coberto de presentes e sem memória. Um novo sorteio se aproxima.</p><h2 style=\"color:#6b1410;border-bottom:1px solid #6b1410\">Luto e Silêncio na Ordem da Luz</h2><p style=\"text-align:justify\">Sir Verräter foi morto com uma espada enferrujada diante do Castelo da Luz, em Norm. A Ordem quer o culpado entregue só a ela.</p><p style=\"font-size:.85em\"><em>Resumo da Gazeta publicada na Dragão Brasil 233.</em></p></div>",
+      "format": 1
+     },
+     "sort": 100000,
+     "flags": {}
+    }
+   ],
+   "categories": [],
+   "folder": null,
+   "sort": 233,
+   "flags": {}
+  }
+ ],
+ "scenes": [],
+ "tables": [],
+ "macros": [],
+ "cards": [],
+ "playlists": [],
+ "combats": [],
+ "_key": "!adventures!ZfjGJJOz0ahIWY4N"
+}

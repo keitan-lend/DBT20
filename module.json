@@ -2,7 +2,7 @@
   "id": "dragao-brasil-t20",
   "title": "Dragão Brasil — Regras de Tormenta20",
   "description": "Regras de Tormenta20 publicadas na Dragão Brasil (a partir da edição 228).",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "authors": [
     {
       "name": "keitan-lend"
@@ -26,13 +26,76 @@
   "packs": [
     {
       "name": "itens-db",
-      "label": "DB — Itens, poderes, parceiros e magias",
+      "label": "Dragão Brasil Materiais",
       "path": "packs/itens-db",
       "type": "Item",
-      "system": "tormenta20"
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "criaturas-db",
+      "label": "Dragão Brasil Criaturas",
+      "path": "packs/criaturas-db",
+      "type": "Actor",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "diarios-db",
+      "label": "Dragão Brasil Diários",
+      "path": "packs/diarios-db",
+      "type": "JournalEntry",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "mapas-db",
+      "label": "Dragão Brasil Mapas",
+      "path": "packs/mapas-db",
+      "type": "Scene",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "edicoes-db",
+      "label": "Dragão Brasil Edições",
+      "path": "packs/edicoes-db",
+      "type": "Adventure",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
     }
   ],
   "url": "https://github.com/keitan-lend/DBT20",
   "manifest": "https://github.com/keitan-lend/DBT20/releases/latest/download/module.json",
-  "download": "https://github.com/keitan-lend/DBT20/releases/download/v0.1.0/module.zip"
+  "download": "https://github.com/keitan-lend/DBT20/releases/download/v0.2.0/module.zip",
+  "packFolders": [
+    {
+      "name": "Dragão Brasil",
+      "sorting": "m",
+      "color": "#8b1a1a",
+      "packs": [
+        "itens-db",
+        "criaturas-db",
+        "diarios-db",
+        "mapas-db",
+        "edicoes-db"
+      ],
+      "folders": []
+    }
+  ]
 }

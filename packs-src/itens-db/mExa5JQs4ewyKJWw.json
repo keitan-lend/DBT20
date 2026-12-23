@@ -2,7 +2,82 @@
  "name": "Allihennali (Parceiro)",
  "type": "poder",
  "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
- "effects": [],
+ "effects": [
+  {
+   "_id": "KpmdVtmwFIuU5N9S",
+   "name": "Iniciante — curar 2d6 PV",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": false,
+   "disabled": true,
+   "system": {
+    "changes": [],
+    "onuse": true,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 1,
+     "names": [],
+     "types": []
+    }
+   },
+   "description": "<p>Uma vez por rodada, cura 2d6 PV de uma criatura em alcance curto.</p>",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!mExa5JQs4ewyKJWw.KpmdVtmwFIuU5N9S"
+  },
+  {
+   "_id": "R4XkwzbGQTWtnky9",
+   "name": "Veterano — magia de cura (−2 PM)",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": false,
+   "disabled": true,
+   "system": {
+    "changes": [],
+    "onuse": true,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": -2,
+     "names": [],
+     "types": [
+      "spell"
+     ]
+    }
+   },
+   "description": "<p>Reduz em 2 PM o custo de magias que geram cura.</p>",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!mExa5JQs4ewyKJWw.R4XkwzbGQTWtnky9"
+  },
+  {
+   "_id": "OEj16SmDMrVNfO0M",
+   "name": "Mestre — curar 6d6 PV",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": false,
+   "disabled": true,
+   "system": {
+    "changes": [],
+    "onuse": true,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 3,
+     "names": [],
+     "types": []
+    }
+   },
+   "description": "<p>Cura 6d6 PV de uma criatura em alcance curto.</p>",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!mExa5JQs4ewyKJWw.OEj16SmDMrVNfO0M"
+  }
+ ],
  "flags": {},
  "system": {
   "description": {
@@ -46,7 +121,7 @@
   "automationtags": []
  },
  "_id": "mExa5JQs4ewyKJWw",
- "folder": "6ArYf3GE43XF93kz",
+ "folder": "QgBd85FFv8CYX4Rb",
  "sort": 0,
  "_key": "!items!mExa5JQs4ewyKJWw"
 }

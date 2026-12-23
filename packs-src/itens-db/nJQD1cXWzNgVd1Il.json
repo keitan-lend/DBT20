@@ -1,0 +1,170 @@
+{
+ "name": "Kiki (Parceira)",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+ "effects": [
+  {
+   "_id": "Cd59deWv6gJZGq5V",
+   "name": "Iniciante",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": true,
+   "disabled": true,
+   "system": {
+    "changes": [
+     {
+      "key": "system.pericias.atua.outros",
+      "value": 2,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     },
+     {
+      "key": "system.pericias.inve.outros",
+      "value": 2,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     }
+    ],
+    "onuse": false,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 0,
+     "names": [],
+     "types": []
+    }
+   },
+   "description": "<p>Some o mesmo bônus em Ofício (cozinheiro).</p>",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!nJQD1cXWzNgVd1Il.Cd59deWv6gJZGq5V"
+  },
+  {
+   "_id": "k4KsBcqh9swpLYBG",
+   "name": "Veterano",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": true,
+   "disabled": true,
+   "system": {
+    "changes": [
+     {
+      "key": "system.pericias.atua.outros",
+      "value": 3,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     },
+     {
+      "key": "system.pericias.inve.outros",
+      "value": 3,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     }
+    ],
+    "onuse": false,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 0,
+     "names": [],
+     "types": []
+    }
+   },
+   "description": "<p>Some o mesmo bônus em Ofício (cozinheiro).</p>",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!nJQD1cXWzNgVd1Il.k4KsBcqh9swpLYBG"
+  },
+  {
+   "_id": "bEXOEQ6ByzMdqc5R",
+   "name": "Mestre",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": true,
+   "disabled": true,
+   "system": {
+    "changes": [
+     {
+      "key": "system.pericias.atua.outros",
+      "value": 4,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     },
+     {
+      "key": "system.pericias.inve.outros",
+      "value": 4,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     }
+    ],
+    "onuse": false,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 0,
+     "names": [],
+     "types": []
+    }
+   },
+   "description": "<p>Some o mesmo bônus em Ofício (cozinheiro).</p>",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!nJQD1cXWzNgVd1Il.bEXOEQ6ByzMdqc5R"
+  }
+ ],
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>Parceiro especial.</p><p><strong>Iniciante:</strong> +2 em Atuação, Investigação e Ofício (cozinheiro).</p><p><strong>Veterano:</strong> o bônus passa a +3; pode usar Investigação no lugar de Percepção e Intuição.</p><p><strong>Mestre:</strong> o bônus passa a +4; usa Inspiração como um bardo do seu nível.</p><p><em>Ative na ficha apenas o efeito do nível atual do parceiro.</em></p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 229, p. 28",
+  "ativacao": {
+   "execucao": "passive",
+   "custo": 0,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "geral",
+  "subtipo": "Parceiros",
+  "chatFlavor": "",
+  "origin": "",
+  "tags": [],
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_id": "nJQD1cXWzNgVd1Il",
+ "folder": "oRJom27f7Kc5ku1J",
+ "sort": 0,
+ "_key": "!items!nJQD1cXWzNgVd1Il"
+}

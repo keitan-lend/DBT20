@@ -1,0 +1,131 @@
+{
+ "folder": "AhrCCAbz2PrWHKbL",
+ "name": "Arma Silente (Machado de Haste)",
+ "type": "arma",
+ "img": "icons/weapons/polearms/halberd-hooked-engraved-steel.webp",
+ "system": {
+  "description": {
+   "value": "<p>Arma específica menor: certeira, equilibrada, formidável, de adamante.</p><p>+5 em Conhecimento, Guerra e Nobreza em testes para perpetuar a guerra.</p><p><em>Aplique material e encantos arrastando-os do compêndio de efeitos do sistema.</em></p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 228, p. 23",
+  "equipado": 0,
+  "equipado2": {
+   "slot": 0,
+   "type": "hand"
+  },
+  "carregado": true,
+  "peso": 0,
+  "espacos": 1,
+  "qtd": 1,
+  "preco": 31000,
+  "pv": {
+   "value": 10,
+   "max": 10
+  },
+  "rd": 10,
+  "rolls": [
+   {
+    "name": "Ataque",
+    "key": "ataque0",
+    "type": "ataque",
+    "parts": [
+     [
+      "1d20",
+      "",
+      ""
+     ],
+     [
+      "luta",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      ""
+     ]
+    ],
+    "versatil": "",
+    "adaptavel": ""
+   },
+   {
+    "name": "Dano",
+    "key": "dano1",
+    "type": "dano",
+    "parts": [
+     [
+      "1d8",
+      "corte",
+      ""
+     ],
+     [
+      "@for",
+      "",
+      ""
+     ]
+    ],
+    "adaptavel": "1d10",
+    "versatil": ""
+   }
+  ],
+  "criticoM": 20,
+  "criticoX": 3,
+  "alcance": "",
+  "tipoUso": "sim",
+  "propriedades": {
+   "ada": true,
+   "agi": false,
+   "alo": true,
+   "des": false,
+   "dup": false,
+   "ver": false,
+   "hib": false
+  },
+  "origin": "",
+  "tags": [],
+  "rolltags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "ativacao": {
+   "custo": 0,
+   "condicao": "",
+   "execucao": "",
+   "qtd": "",
+   "special": ""
+  },
+  "consume": {
+   "amount": 0,
+   "mpMultiplier": false,
+   "target": "",
+   "type": ""
+  },
+  "upgrades": {
+   "melhoria1": "",
+   "melhoria2": "",
+   "melhoria3": "",
+   "melhoria4": "",
+   "material": [],
+   "encanto1": "",
+   "encanto2": "",
+   "encanto3": "",
+   "itemType": [],
+   "improvement": [],
+   "enchantment": [],
+   "curse": [],
+   "innovation": [],
+   "materialEspecial1": "",
+   "enableAutoUpgrades": true
+  },
+  "ataques": 0,
+  "proficiencia": "exotica",
+  "proposito": "corpo-a-corpo",
+  "empunhadura": "uma",
+  "size": "normal",
+  "automationtags": []
+ },
+ "effects": [],
+ "flags": {},
+ "_id": "uQpXLFrM0eul8ctr",
+ "_key": "!items!uQpXLFrM0eul8ctr"
+}

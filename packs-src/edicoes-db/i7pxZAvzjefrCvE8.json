@@ -1,0 +1,5698 @@
+{
+ "_id": "i7pxZAvzjefrCvE8",
+ "name": "Dragão Brasil 228",
+ "img": "modules/dragao-brasil-t20/assets/capas/db-228.webp",
+ "caption": "<p>Dragão Brasil, edição 228</p>",
+ "description": "<p>Gazeta do Reinado, materiais, criaturas.</p>",
+ "sort": 228,
+ "folder": null,
+ "flags": {},
+ "items": [
+  {
+   "_id": "EfoDtxAQfRqkxcfz",
+   "name": "Arma Silente (Lança)",
+   "type": "arma",
+   "img": "systems/tormenta20/icons/itens/equipamentos/lanca.webp",
+   "effects": [],
+   "folder": "AhrCCAbz2PrWHKbL",
+   "sort": 800000,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Arma específica menor: certeira, equilibrada, formidável, de adamante.</p><p>+5 em Conhecimento, Guerra e Nobreza em testes para perpetuar a guerra.</p><p><em>Aplique material e encantos arrastando-os do compêndio de efeitos do sistema.</em></p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 228, p. 23",
+    "equipado": 0,
+    "equipado2": {
+     "slot": 0,
+     "type": "hand"
+    },
+    "carregado": true,
+    "peso": 1.5,
+    "espacos": 1,
+    "qtd": 1,
+    "preco": 31000,
+    "pv": {
+     "value": 0,
+     "max": 0
+    },
+    "rd": 0,
+    "rolls": [
+     {
+      "name": "Ataque",
+      "key": "ataque0",
+      "type": "ataque",
+      "parts": [
+       [
+        "1d20",
+        "",
+        ""
+       ],
+       [
+        "luta",
+        "",
+        ""
+       ],
+       [
+        "0",
+        "",
+        ""
+       ]
+      ],
+      "versatil": "",
+      "adaptavel": ""
+     },
+     {
+      "name": "Dano",
+      "key": "dano1",
+      "type": "dano",
+      "parts": [
+       [
+        "1d6",
+        "perfuracao",
+        ""
+       ],
+       [
+        "@for",
+        "",
+        ""
+       ]
+      ],
+      "versatil": "",
+      "adaptavel": ""
+     }
+    ],
+    "criticoM": 20,
+    "criticoX": 2,
+    "alcance": "short",
+    "tipoUso": "sim",
+    "propriedades": {
+     "ada": false,
+     "agi": false,
+     "alo": false,
+     "dup": false,
+     "ver": false,
+     "adaptavel": false,
+     "agil": false,
+     "alongada": false,
+     "arremesso": true,
+     "ataqueDistancia": false,
+     "duasMaos": false,
+     "dupla": false,
+     "leve": false,
+     "municao": false,
+     "versatil": false,
+     "des": false
+    },
+    "ativacao": {
+     "custo": null,
+     "condicao": "",
+     "execucao": "",
+     "qtd": "",
+     "special": ""
+    },
+    "chatFlavor": "",
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "upgrades": {
+     "melhoria1": "",
+     "melhoria2": "",
+     "melhoria3": "",
+     "melhoria4": "",
+     "material": "",
+     "encanto1": "",
+     "encanto2": "",
+     "encanto3": ""
+    },
+    "ataques": 0,
+    "proficiencia": "simples",
+    "proposito": "arremesso",
+    "empunhadura": "uma",
+    "size": "normal",
+    "rolltags": [],
+    "automationtags": [],
+    "enableAutoUpgrades": true
+   }
+  },
+  {
+   "folder": "AhrCCAbz2PrWHKbL",
+   "name": "Arma Silente (Lança de Falange)",
+   "type": "arma",
+   "img": "icons/weapons/polearms/spear-hooked-double-engraved.webp",
+   "system": {
+    "description": {
+     "value": "<p>Arma específica menor: certeira, equilibrada, formidável, de adamante.</p><p>+5 em Conhecimento, Guerra e Nobreza em testes para perpetuar a guerra.</p><p><em>Aplique material e encantos arrastando-os do compêndio de efeitos do sistema.</em></p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 228, p. 23",
+    "equipado": 0,
+    "equipado2": {
+     "slot": 0,
+     "type": "hand"
+    },
+    "carregado": true,
+    "peso": 0,
+    "espacos": 1,
+    "qtd": 1,
+    "preco": 31000,
+    "pv": {
+     "value": 5,
+     "max": 5
+    },
+    "rd": 10,
+    "rolls": [
+     {
+      "name": "Ataque",
+      "key": "ataque0",
+      "type": "ataque",
+      "parts": [
+       [
+        "1d20",
+        "",
+        ""
+       ],
+       [
+        "luta",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ]
+      ],
+      "versatil": "",
+      "adaptavel": ""
+     },
+     {
+      "name": "Dano",
+      "key": "dano1",
+      "type": "dano",
+      "parts": [
+       [
+        "1d8",
+        "perfuracao",
+        ""
+       ],
+       [
+        "@for",
+        "",
+        ""
+       ]
+      ],
+      "versatil": "",
+      "adaptavel": ""
+     }
+    ],
+    "criticoM": 20,
+    "criticoX": 3,
+    "alcance": "short",
+    "tipoUso": "sim",
+    "propriedades": {
+     "ada": false,
+     "agi": false,
+     "alo": false,
+     "des": false,
+     "dup": false,
+     "ver": false,
+     "hib": false
+    },
+    "origin": "",
+    "tags": [],
+    "rolltags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "ativacao": {
+     "custo": 0,
+     "condicao": "",
+     "execucao": "",
+     "qtd": "",
+     "special": ""
+    },
+    "consume": {
+     "amount": 0,
+     "mpMultiplier": false,
+     "target": "",
+     "type": ""
+    },
+    "upgrades": {
+     "melhoria1": "",
+     "melhoria2": "",
+     "melhoria3": "",
+     "melhoria4": "",
+     "material": [],
+     "encanto1": "",
+     "encanto2": "",
+     "encanto3": "",
+     "itemType": [],
+     "improvement": [],
+     "enchantment": [],
+     "curse": [],
+     "innovation": [],
+     "materialEspecial1": "",
+     "enableAutoUpgrades": true
+    },
+    "ataques": 0,
+    "proficiencia": "exotica",
+    "proposito": "corpo-a-corpo-arremesso",
+    "empunhadura": "uma",
+    "size": "normal",
+    "automationtags": []
+   },
+   "effects": [],
+   "flags": {},
+   "_id": "6rLN7mAxQVfbek4T"
+  },
+  {
+   "_id": "zOta8dTqh3fJIRAt",
+   "name": "Arma Silente (Azagaia)",
+   "type": "arma",
+   "img": "systems/tormenta20/icons/itens/equipamentos/azagaia.webp",
+   "effects": [],
+   "folder": "AhrCCAbz2PrWHKbL",
+   "sort": 250000,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Arma específica menor: certeira, equilibrada, formidável, de adamante.</p><p>+5 em Conhecimento, Guerra e Nobreza em testes para perpetuar a guerra.</p><p><em>Aplique material e encantos arrastando-os do compêndio de efeitos do sistema.</em></p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 228, p. 23",
+    "equipado": 0,
+    "equipado2": {
+     "slot": 0,
+     "type": "hand"
+    },
+    "carregado": true,
+    "peso": 1,
+    "espacos": 1,
+    "qtd": 1,
+    "preco": 31000,
+    "pv": {
+     "value": 0,
+     "max": 0
+    },
+    "rd": 0,
+    "rolls": [
+     {
+      "name": "Ataque",
+      "key": "ataque0",
+      "type": "ataque",
+      "parts": [
+       [
+        "1d20",
+        "",
+        ""
+       ],
+       [
+        "pont",
+        "",
+        ""
+       ],
+       [
+        "0",
+        "",
+        ""
+       ]
+      ],
+      "versatil": "",
+      "adaptavel": ""
+     },
+     {
+      "name": "Dano",
+      "key": "dano1",
+      "type": "dano",
+      "parts": [
+       [
+        "1d6",
+        "perfuracao",
+        ""
+       ],
+       [
+        "@for",
+        "",
+        ""
+       ]
+      ],
+      "versatil": "",
+      "adaptavel": ""
+     }
+    ],
+    "criticoM": 20,
+    "criticoX": 2,
+    "alcance": "medium",
+    "tipoUso": "sim",
+    "propriedades": {
+     "ada": false,
+     "agi": false,
+     "alo": false,
+     "dup": false,
+     "ver": false,
+     "adaptavel": false,
+     "agil": false,
+     "alongada": false,
+     "arremesso": true,
+     "ataqueDistancia": true,
+     "duasMaos": false,
+     "dupla": false,
+     "leve": false,
+     "municao": true,
+     "versatil": false,
+     "des": false
+    },
+    "ativacao": {
+     "custo": null,
+     "condicao": "",
+     "execucao": "",
+     "qtd": "",
+     "special": ""
+    },
+    "chatFlavor": "",
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "upgrades": {
+     "melhoria1": "",
+     "melhoria2": "",
+     "melhoria3": "",
+     "melhoria4": "",
+     "material": "",
+     "encanto1": "",
+     "encanto2": "",
+     "encanto3": ""
+    },
+    "ataques": 0,
+    "proficiencia": "simples",
+    "proposito": "arremesso",
+    "empunhadura": "uma",
+    "size": "normal",
+    "rolltags": [],
+    "automationtags": [],
+    "enableAutoUpgrades": true
+   }
+  },
+  {
+   "_id": "r8K7ePi3uldGSXnq",
+   "name": "Percepção de Masmorra",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "1pZWby6jWiISbu5u",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Poder concedido de Hyninn. Uma vez por cena, sucesso automático em um teste de Investigação para encontrar armadilhas no subterrâneo ou em masmorras.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 228, p. 26",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "concedido",
+    "subtipo": "Trapaça",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "q8196STXNfXzYOnU",
+   "name": "Pingente Rubro",
+   "type": "equipamento",
+   "img": "systems/tormenta20/icons/itens/itens-magicos/anel-refletor.webp",
+   "effects": [],
+   "folder": "7bJcIRtQwOhF8I71",
+   "sort": 1100000,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Acessório menor. Enquanto seguir as Obrigações &amp; Restrições de Aharadak (sendo devoto ou não), a perda de PM por efeitos lefeu e da Tormenta diminui em 1 PM por patamar.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 228, p. 18",
+    "equipado": false,
+    "equipado2": {
+     "slot": 0,
+     "type": "body"
+    },
+    "carregado": true,
+    "peso": 0,
+    "espacos": 1,
+    "qtd": 1,
+    "preco": 3000,
+    "pv": {
+     "value": 0,
+     "max": 0
+    },
+    "rd": 0,
+    "tipo": "acessorio",
+    "armadura": {
+     "value": 0,
+     "penalidade": 0,
+     "maxAtr": 0
+    },
+    "rolls": [],
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "ativacao": {
+     "custo": 0,
+     "condicao": "",
+     "execucao": "",
+     "qtd": "",
+     "special": ""
+    },
+    "upgrades": {
+     "melhoria1": "",
+     "melhoria2": "",
+     "melhoria3": "",
+     "melhoria4": "",
+     "material": "",
+     "encanto1": "",
+     "encanto2": "",
+     "encanto3": ""
+    },
+    "rolltags": [],
+    "automationtags": [],
+    "enableAutoUpgrades": true
+   }
+  },
+  {
+   "name": "Bomba de Tinta",
+   "type": "consumivel",
+   "img": "systems/tormenta20/icons/itens/gerais/couro-de-dragao.webp",
+   "system": {
+    "description": {
+     "value": "<p>Preparado alquímico. Segue as regras da bomba (Tormenta20, p. 180), mas não causa dano.</p><p>Cria uma esfera de 6m de raio com o efeito de Área Escorregadia até o fim da cena.</p><p>Quem estiver na área na explosão também fica lento (Reflexos CD Des evita). Uma ação de movimento e um teste de Força (CD Des) recuperam da condição.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 228, p. 31",
+    "carregado": true,
+    "peso": 0,
+    "espacos": 1,
+    "qtd": 1,
+    "preco": 35,
+    "pv": {
+     "value": 0,
+     "max": 0
+    },
+    "rd": 0,
+    "ativacao": {
+     "execucao": "",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "alchemy",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "subtipo": "",
+    "chatGif": "",
+    "upgrades": {
+     "melhoria1": "",
+     "melhoria2": "",
+     "melhoria3": "",
+     "melhoria4": "",
+     "material": "",
+     "encanto1": "",
+     "encanto2": "",
+     "encanto3": ""
+    },
+    "rolltags": [],
+    "automationtags": [],
+    "enableAutoUpgrades": true
+   },
+   "effects": [],
+   "flags": {},
+   "_id": "fppP2OpZJQXfI0Oh",
+   "folder": "udYKNma2KghD6wml",
+   "sort": 300000
+  },
+  {
+   "_id": "aylv7s3FAY7bcaRa",
+   "name": "Arma Silente (Alabarda)",
+   "type": "arma",
+   "img": "systems/tormenta20/icons/itens/equipamentos/alabarda.webp",
+   "effects": [],
+   "folder": "AhrCCAbz2PrWHKbL",
+   "sort": 100000,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Arma específica menor: certeira, equilibrada, formidável, de adamante.</p><p>+5 em Conhecimento, Guerra e Nobreza em testes para perpetuar a guerra.</p><p><em>Aplique material e encantos arrastando-os do compêndio de efeitos do sistema.</em></p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 228, p. 23",
+    "equipado": 0,
+    "equipado2": {
+     "slot": 0,
+     "type": "hand"
+    },
+    "carregado": true,
+    "peso": 6,
+    "espacos": 2,
+    "qtd": 1,
+    "preco": 31000,
+    "pv": {
+     "value": 0,
+     "max": 0
+    },
+    "rd": 0,
+    "rolls": [
+     {
+      "name": "Ataque",
+      "key": "ataque0",
+      "type": "ataque",
+      "parts": [
+       [
+        "1d20",
+        "",
+        ""
+       ],
+       [
+        "luta",
+        "",
+        ""
+       ],
+       [
+        "0",
+        "",
+        ""
+       ]
+      ],
+      "versatil": "",
+      "adaptavel": ""
+     },
+     {
+      "name": "Dano",
+      "key": "dano1",
+      "type": "dano",
+      "parts": [
+       [
+        "1d10",
+        "corte",
+        ""
+       ],
+       [
+        "@for",
+        "",
+        ""
+       ]
+      ],
+      "versatil": "",
+      "adaptavel": ""
+     }
+    ],
+    "criticoM": 20,
+    "criticoX": 3,
+    "alcance": "",
+    "tipoUso": "sim",
+    "propriedades": {
+     "ada": false,
+     "agi": false,
+     "alo": true,
+     "dup": false,
+     "ver": false,
+     "adaptavel": false,
+     "agil": false,
+     "alongada": true,
+     "arremesso": false,
+     "ataqueDistancia": false,
+     "duasMaos": true,
+     "dupla": false,
+     "leve": false,
+     "municao": false,
+     "versatil": false,
+     "des": false
+    },
+    "ativacao": {
+     "custo": null,
+     "condicao": "",
+     "execucao": "",
+     "qtd": "",
+     "special": ""
+    },
+    "chatFlavor": "",
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "upgrades": {
+     "melhoria1": "",
+     "melhoria2": "",
+     "melhoria3": "",
+     "melhoria4": "",
+     "material": "",
+     "encanto1": "",
+     "encanto2": "",
+     "encanto3": ""
+    },
+    "ataques": 0,
+    "proficiencia": "marcial",
+    "proposito": "corpo-a-corpo",
+    "empunhadura": "duas",
+    "size": "normal",
+    "rolltags": [],
+    "automationtags": [],
+    "enableAutoUpgrades": true
+   }
+  },
+  {
+   "_id": "RqTd99Fp1yAE81ME",
+   "name": "Bilhete de Valluk Delsori",
+   "type": "equipamento",
+   "img": "systems/tormenta20/icons/itens/itens-magicos/anel-refletor.webp",
+   "effects": [],
+   "folder": "7bJcIRtQwOhF8I71",
+   "sort": 1100000,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Item mágico de uso único, obtido ao assistir cinco apresentações seguidas da companhia.</p><p>Ao rasgar o bilhete, você assume a aparência de uma grande figura de Arton, com um detalhe diferente do original. Funciona como Disfarce Ilusório com o aprimoramento de +20 em Enganação e duração de 1 dia.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 228, p. 16",
+    "equipado": false,
+    "equipado2": {
+     "slot": 0,
+     "type": "body"
+    },
+    "carregado": true,
+    "peso": 0,
+    "espacos": 1,
+    "qtd": 1,
+    "preco": 300,
+    "pv": {
+     "value": 0,
+     "max": 0
+    },
+    "rd": 0,
+    "tipo": "acessorio",
+    "armadura": {
+     "value": 0,
+     "penalidade": 0,
+     "maxAtr": 0
+    },
+    "rolls": [],
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "ativacao": {
+     "custo": 0,
+     "condicao": "",
+     "execucao": "",
+     "qtd": "",
+     "special": ""
+    },
+    "upgrades": {
+     "melhoria1": "",
+     "melhoria2": "",
+     "melhoria3": "",
+     "melhoria4": "",
+     "material": "",
+     "encanto1": "",
+     "encanto2": "",
+     "encanto3": ""
+    },
+    "rolltags": [],
+    "automationtags": [],
+    "enableAutoUpgrades": true
+   }
+  },
+  {
+   "_id": "eBfg8CvK0cFkQ7Cs",
+   "name": "Arma Silente (Lança montada)",
+   "type": "arma",
+   "img": "systems/tormenta20/icons/itens/equipamentos/lanca-montada.webp",
+   "effects": [],
+   "folder": "AhrCCAbz2PrWHKbL",
+   "sort": 800000,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Arma específica menor: certeira, equilibrada, formidável, de adamante.</p><p>+5 em Conhecimento, Guerra e Nobreza em testes para perpetuar a guerra.</p><p><em>Aplique material e encantos arrastando-os do compêndio de efeitos do sistema.</em></p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 228, p. 23",
+    "equipado": 0,
+    "equipado2": {
+     "slot": 0,
+     "type": "hand"
+    },
+    "carregado": true,
+    "peso": 6,
+    "espacos": 2,
+    "qtd": 1,
+    "preco": 31000,
+    "pv": {
+     "value": 0,
+     "max": 0
+    },
+    "rd": 0,
+    "rolls": [
+     {
+      "name": "Ataque",
+      "key": "ataque0",
+      "type": "ataque",
+      "parts": [
+       [
+        "1d20",
+        "",
+        ""
+       ],
+       [
+        "luta",
+        "",
+        ""
+       ],
+       [
+        "0",
+        "",
+        ""
+       ]
+      ],
+      "adaptavel": "",
+      "versatil": ""
+     },
+     {
+      "name": "Dano",
+      "key": "dano1",
+      "type": "dano",
+      "parts": [
+       [
+        "1d8",
+        "perfuracao",
+        ""
+       ],
+       [
+        "@for",
+        "",
+        ""
+       ]
+      ],
+      "versatil": "",
+      "adaptavel": ""
+     }
+    ],
+    "criticoM": 20,
+    "criticoX": 3,
+    "alcance": "",
+    "tipoUso": "sim",
+    "propriedades": {
+     "ada": false,
+     "agi": false,
+     "alo": false,
+     "dup": false,
+     "ver": false,
+     "adaptavel": false,
+     "agil": false,
+     "alongada": false,
+     "arremesso": false,
+     "ataqueDistancia": false,
+     "duasMaos": true,
+     "dupla": false,
+     "leve": false,
+     "municao": false,
+     "versatil": false,
+     "des": false
+    },
+    "ativacao": {
+     "custo": null,
+     "condicao": "",
+     "execucao": "",
+     "qtd": "",
+     "special": ""
+    },
+    "chatFlavor": "",
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "upgrades": {
+     "melhoria1": "",
+     "melhoria2": "",
+     "melhoria3": "",
+     "melhoria4": "",
+     "material": "",
+     "encanto1": "",
+     "encanto2": "",
+     "encanto3": ""
+    },
+    "ataques": 0,
+    "proficiencia": "marcial",
+    "proposito": "corpo-a-corpo",
+    "empunhadura": "duas",
+    "size": "normal",
+    "rolltags": [],
+    "automationtags": [],
+    "enableAutoUpgrades": true
+   }
+  },
+  {
+   "_id": "XefzGj79Ar6hlaep",
+   "name": "Arma Silente (Pique)",
+   "type": "arma",
+   "img": "systems/tormenta20/icons/itens/equipamentos/pique.webp",
+   "effects": [],
+   "folder": "AhrCCAbz2PrWHKbL",
+   "sort": 1700000,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Arma específica menor: certeira, equilibrada, formidável, de adamante.</p><p>+5 em Conhecimento, Guerra e Nobreza em testes para perpetuar a guerra.</p><p><em>Aplique material e encantos arrastando-os do compêndio de efeitos do sistema.</em></p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 228, p. 23",
+    "equipado": 0,
+    "equipado2": {
+     "slot": 0,
+     "type": "hand"
+    },
+    "carregado": true,
+    "peso": 5,
+    "espacos": 2,
+    "qtd": 1,
+    "preco": 31000,
+    "pv": {
+     "value": 0,
+     "max": 0
+    },
+    "rd": 0,
+    "rolls": [
+     {
+      "name": "Ataque",
+      "key": "ataque0",
+      "type": "ataque",
+      "parts": [
+       [
+        "1d20",
+        "",
+        ""
+       ],
+       [
+        "luta",
+        "",
+        ""
+       ],
+       [
+        "0",
+        "",
+        ""
+       ]
+      ],
+      "versatil": "",
+      "adaptavel": ""
+     },
+     {
+      "name": "Dano",
+      "key": "dano1",
+      "type": "dano",
+      "parts": [
+       [
+        "1d8",
+        "perfuracao",
+        ""
+       ],
+       [
+        "@for",
+        "",
+        ""
+       ]
+      ],
+      "versatil": "",
+      "adaptavel": ""
+     }
+    ],
+    "criticoM": 20,
+    "criticoX": 2,
+    "alcance": "-",
+    "tipoUso": "sim",
+    "propriedades": {
+     "ada": false,
+     "agi": false,
+     "alo": true,
+     "dup": false,
+     "ver": false,
+     "adaptavel": false,
+     "agil": false,
+     "alongada": true,
+     "arremesso": false,
+     "ataqueDistancia": false,
+     "duasMaos": true,
+     "dupla": false,
+     "leve": false,
+     "municao": false,
+     "versatil": false
+    },
+    "ativacao": {
+     "custo": null,
+     "condicao": "",
+     "execucao": "",
+     "qtd": "",
+     "special": ""
+    },
+    "chatFlavor": "",
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "upgrades": {
+     "melhoria1": "",
+     "melhoria2": "",
+     "melhoria3": "",
+     "melhoria4": "",
+     "material": "",
+     "encanto1": "",
+     "encanto2": "",
+     "encanto3": ""
+    },
+    "ataques": 0,
+    "proficiencia": "simples",
+    "proposito": "corpo-a-corpo",
+    "empunhadura": "duas",
+    "size": "normal",
+    "rolltags": [],
+    "automationtags": [],
+    "enableAutoUpgrades": true
+   }
+  },
+  {
+   "_id": "8813gxP8f9r7uxu5",
+   "name": "Bússola das Lágrimas",
+   "type": "equipamento",
+   "img": "systems/tormenta20/icons/itens/itens-magicos/anel-refletor.webp",
+   "effects": [],
+   "folder": "7bJcIRtQwOhF8I71",
+   "sort": 1100000,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Acessório menor. Empunhada em uma mão, dá sucesso automático em Misticismo para detectar magia, mesmo sem treinamento na perícia.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 228, p. 28",
+    "equipado": false,
+    "equipado2": {
+     "slot": 0,
+     "type": "body"
+    },
+    "carregado": true,
+    "peso": 0,
+    "espacos": 1,
+    "qtd": 1,
+    "preco": 3500,
+    "pv": {
+     "value": 0,
+     "max": 0
+    },
+    "rd": 0,
+    "tipo": "acessorio",
+    "armadura": {
+     "value": 0,
+     "penalidade": 0,
+     "maxAtr": 0
+    },
+    "rolls": [],
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "ativacao": {
+     "custo": 0,
+     "condicao": "",
+     "execucao": "",
+     "qtd": "",
+     "special": ""
+    },
+    "upgrades": {
+     "melhoria1": "",
+     "melhoria2": "",
+     "melhoria3": "",
+     "melhoria4": "",
+     "material": "",
+     "encanto1": "",
+     "encanto2": "",
+     "encanto3": ""
+    },
+    "rolltags": [],
+    "automationtags": [],
+    "enableAutoUpgrades": true
+   }
+  },
+  {
+   "name": "Guaxininjas (Parceiro)",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+   "effects": [
+    {
+     "_id": "Wap9KA66KB26Tikq",
+     "name": "Chamar guaxininjas",
+     "type": "base",
+     "img": "icons/svg/upgrade.svg",
+     "transfer": false,
+     "disabled": true,
+     "system": {
+      "changes": [],
+      "onuse": true,
+      "abilityUse": {
+       "description": "",
+       "automatic": false,
+       "aumenta": false,
+       "custo": 2,
+       "names": [],
+       "types": []
+      }
+     },
+     "description": "<p>Ação de movimento: chama 1d4+1 guaxininjas em alcance curto. Uma vez por aventura.</p>",
+     "statuses": [],
+     "flags": {}
+    }
+   ],
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Parceiro capanga especial. Uma vez por aventura, gaste uma ação de movimento e 2 PM para chamar 1d4+1 guaxininjas em espaços desocupados em alcance curto.</p><p>Deslocamento 9m, Defesa 17, dano 1d4 de corte, Ataque Furtivo +1d6. Somem ao morrer ou no fim da cena (capangas: Heróis de Arton, p. 240).</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 228, p. 21",
+    "ativacao": {
+     "execucao": "passive",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Parceiros",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   },
+   "_id": "4psckBfdIQZ8Dp0z",
+   "folder": "QgBd85FFv8CYX4Rb",
+   "sort": 0
+  },
+  {
+   "name": "Allihennali (Parceiro)",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+   "effects": [
+    {
+     "_id": "KpmdVtmwFIuU5N9S",
+     "name": "Iniciante — curar 2d6 PV",
+     "type": "base",
+     "img": "icons/svg/upgrade.svg",
+     "transfer": false,
+     "disabled": true,
+     "system": {
+      "changes": [],
+      "onuse": true,
+      "abilityUse": {
+       "description": "",
+       "automatic": false,
+       "aumenta": false,
+       "custo": 1,
+       "names": [],
+       "types": []
+      }
+     },
+     "description": "<p>Uma vez por rodada, cura 2d6 PV de uma criatura em alcance curto.</p>",
+     "statuses": [],
+     "flags": {}
+    },
+    {
+     "_id": "R4XkwzbGQTWtnky9",
+     "name": "Veterano — magia de cura (−2 PM)",
+     "type": "base",
+     "img": "icons/svg/upgrade.svg",
+     "transfer": false,
+     "disabled": true,
+     "system": {
+      "changes": [],
+      "onuse": true,
+      "abilityUse": {
+       "description": "",
+       "automatic": false,
+       "aumenta": false,
+       "custo": -2,
+       "names": [],
+       "types": [
+        "spell"
+       ]
+      }
+     },
+     "description": "<p>Reduz em 2 PM o custo de magias que geram cura.</p>",
+     "statuses": [],
+     "flags": {}
+    },
+    {
+     "_id": "OEj16SmDMrVNfO0M",
+     "name": "Mestre — curar 6d6 PV",
+     "type": "base",
+     "img": "icons/svg/upgrade.svg",
+     "transfer": false,
+     "disabled": true,
+     "system": {
+      "changes": [],
+      "onuse": true,
+      "abilityUse": {
+       "description": "",
+       "automatic": false,
+       "aumenta": false,
+       "custo": 3,
+       "names": [],
+       "types": []
+      }
+     },
+     "description": "<p>Cura 6d6 PV de uma criatura em alcance curto.</p>",
+     "statuses": [],
+     "flags": {}
+    }
+   ],
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p><strong>Iniciante:</strong> uma vez por rodada, gaste 1 PM para curar 2d6 PV de uma criatura em alcance curto.</p><p><strong>Veterano:</strong> também reduz em 2 PM o custo de magias que geram efeitos mágicos de cura.</p><p><strong>Mestre:</strong> também pode gastar 3 PM para curar 6d6 PV.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 228, p. 19",
+    "ativacao": {
+     "execucao": "passive",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Parceiros",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   },
+   "_id": "mExa5JQs4ewyKJWw",
+   "folder": "QgBd85FFv8CYX4Rb",
+   "sort": 0
+  },
+  {
+   "name": "Reabilitador (Parceiro)",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+   "effects": [],
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Parceiro especial, contratado na Casa dos Desgarrados por T$ 1.000; acompanha o grupo até o fim da aventura.</p><p>Em uma cena escolhida pelos jogadores, todos os modificadores passam a ser iguais à média dos modificadores das criaturas presentes. Ao fim da cena, ele vai embora.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 228, p. 14",
+    "ativacao": {
+     "execucao": "passive",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Parceiros",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   },
+   "_id": "mpyuZkgb2a2IRPeY",
+   "folder": "QgBd85FFv8CYX4Rb",
+   "sort": 0
+  },
+  {
+   "_id": "mrADaTlsrZBOfXXa",
+   "name": "Corso Sombrio",
+   "type": "equipamento",
+   "img": "systems/tormenta20/icons/itens/itens-magicos/anel-refletor.webp",
+   "effects": [],
+   "folder": "7bJcIRtQwOhF8I71",
+   "sort": 1100000,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Acessório menor. Enquanto seguir as Obrigações &amp; Restrições de Tenebra, vale como carta de corso comum: permite usar armas de fogo no Reinado.</p><p>Se as obrigações forem violadas, vira um corvo mágico que denuncia você à autoridade do Reinado mais próxima.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 228, p. 29",
+    "equipado": false,
+    "equipado2": {
+     "slot": 0,
+     "type": "body"
+    },
+    "carregado": true,
+    "peso": 0,
+    "espacos": 1,
+    "qtd": 1,
+    "preco": 2500,
+    "pv": {
+     "value": 0,
+     "max": 0
+    },
+    "rd": 0,
+    "tipo": "acessorio",
+    "armadura": {
+     "value": 0,
+     "penalidade": 0,
+     "maxAtr": 0
+    },
+    "rolls": [],
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "ativacao": {
+     "custo": 0,
+     "condicao": "",
+     "execucao": "",
+     "qtd": "",
+     "special": ""
+    },
+    "upgrades": {
+     "melhoria1": "",
+     "melhoria2": "",
+     "melhoria3": "",
+     "melhoria4": "",
+     "material": "",
+     "encanto1": "",
+     "encanto2": "",
+     "encanto3": ""
+    },
+    "rolltags": [],
+    "automationtags": [],
+    "enableAutoUpgrades": true
+   }
+  },
+  {
+   "name": "Rosário da Vida",
+   "type": "equipamento",
+   "img": "systems/tormenta20/icons/itens/gerais/costela-de-lich.webp",
+   "effects": [],
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Item esotérico. Empunhado por quem segue as Obrigações &amp; Restrições de Lena, aumenta a cura mágica de luz em um dado do mesmo tipo por patamar de personagem.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 228, p. 27",
+    "equipado": false,
+    "equipado2": {
+     "slot": 0,
+     "type": "hand"
+    },
+    "carregado": true,
+    "peso": 0,
+    "espacos": 1,
+    "qtd": 1,
+    "preco": 750,
+    "pv": {
+     "value": 0,
+     "max": 0
+    },
+    "rd": 0,
+    "tipo": "esoterico",
+    "armadura": {
+     "value": 0,
+     "penalidade": 0,
+     "maxAtr": 0
+    },
+    "rolls": [],
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "ativacao": {
+     "custo": null,
+     "condicao": "",
+     "execucao": "",
+     "qtd": "",
+     "special": ""
+    },
+    "chatGif": "",
+    "upgrades": {
+     "melhoria1": "",
+     "melhoria2": "",
+     "melhoria3": "",
+     "melhoria4": "",
+     "material": "",
+     "encanto1": "",
+     "encanto2": "",
+     "encanto3": ""
+    },
+    "rolltags": [],
+    "automationtags": [],
+    "enableAutoUpgrades": true
+   },
+   "_id": "n75eBFT5xz4eY6BD",
+   "folder": "udYKNma2KghD6wml",
+   "sort": 125000
+  },
+  {
+   "_id": "D5cHUPzatA2dM5AV",
+   "name": "Máscara do Sol Dourado",
+   "type": "equipamento",
+   "img": "systems/tormenta20/icons/itens/itens-magicos/anel-refletor.webp",
+   "effects": [
+    {
+     "_id": "3chiCb5w4nHmm1co",
+     "name": "Máscara do Sol Dourado",
+     "type": "base",
+     "img": "icons/svg/upgrade.svg",
+     "transfer": true,
+     "disabled": false,
+     "system": {
+      "changes": [
+       {
+        "key": "system.pericias.ladi.outros",
+        "value": 10,
+        "type": "add",
+        "phase": "initial",
+        "priority": null
+       },
+       {
+        "key": "system.pericias.furt.outros",
+        "value": -2,
+        "type": "add",
+        "phase": "initial",
+        "priority": null
+       }
+      ],
+      "onuse": false,
+      "abilityUse": {
+       "description": "",
+       "automatic": false,
+       "aumenta": false,
+       "custo": 0,
+       "names": [],
+       "types": []
+      }
+     },
+     "description": "",
+     "statuses": [],
+     "flags": {}
+    }
+   ],
+   "folder": "7bJcIRtQwOhF8I71",
+   "sort": 1100000,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Acessório menor. Enquanto seguir as Obrigações &amp; Restrições de Azgher, você recebe +10 em Ladinagem.</p><p>A máscara é chamativa: −2 em Furtividade.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 228, p. 17",
+    "equipado": false,
+    "equipado2": {
+     "slot": 0,
+     "type": "body"
+    },
+    "carregado": true,
+    "peso": 0,
+    "espacos": 1,
+    "qtd": 1,
+    "preco": 9000,
+    "pv": {
+     "value": 0,
+     "max": 0
+    },
+    "rd": 0,
+    "tipo": "acessorio",
+    "armadura": {
+     "value": 0,
+     "penalidade": 0,
+     "maxAtr": 0
+    },
+    "rolls": [],
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "ativacao": {
+     "custo": 0,
+     "condicao": "",
+     "execucao": "",
+     "qtd": "",
+     "special": ""
+    },
+    "upgrades": {
+     "melhoria1": "",
+     "melhoria2": "",
+     "melhoria3": "",
+     "melhoria4": "",
+     "material": "",
+     "encanto1": "",
+     "encanto2": "",
+     "encanto3": ""
+    },
+    "rolltags": [],
+    "automationtags": [],
+    "enableAutoUpgrades": true
+   }
+  },
+  {
+   "_id": "W6qcwnFXl7bk7NjN",
+   "name": "Âncora Naufragista",
+   "type": "equipamento",
+   "img": "systems/tormenta20/icons/itens/itens-magicos/anel-refletor.webp",
+   "effects": [],
+   "folder": "7bJcIRtQwOhF8I71",
+   "sort": 1100000,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Acessório menor. Enquanto seguir as Obrigações &amp; Restrições de Oceano, ofereça à água do mar um item de T$ 100 ou mais e escolha um benefício por 1 dia:</p><p>• deslocamento de natação igual ao terrestre;<br>• +5 em Pilotagem;<br>• resistência a frio e eletricidade 10.</p><p>Se recuperar o tributo, o item perde os efeitos e evapora como água do mar.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 228, p. 22",
+    "equipado": false,
+    "equipado2": {
+     "slot": 0,
+     "type": "body"
+    },
+    "carregado": true,
+    "peso": 0,
+    "espacos": 1,
+    "qtd": 1,
+    "preco": 3000,
+    "pv": {
+     "value": 0,
+     "max": 0
+    },
+    "rd": 0,
+    "tipo": "acessorio",
+    "armadura": {
+     "value": 0,
+     "penalidade": 0,
+     "maxAtr": 0
+    },
+    "rolls": [],
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "ativacao": {
+     "custo": 0,
+     "condicao": "",
+     "execucao": "",
+     "qtd": "",
+     "special": ""
+    },
+    "upgrades": {
+     "melhoria1": "",
+     "melhoria2": "",
+     "melhoria3": "",
+     "melhoria4": "",
+     "material": "",
+     "encanto1": "",
+     "encanto2": "",
+     "encanto3": ""
+    },
+    "rolltags": [],
+    "automationtags": [],
+    "enableAutoUpgrades": true
+   }
+  },
+  {
+   "name": "Alma de Dragão",
+   "type": "equipamento",
+   "img": "systems/tormenta20/icons/itens/gerais/costela-de-lich.webp",
+   "effects": [],
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Item esotérico: pedra translúcida em forma de escama.</p><p>Ao sofrer dano de luz, ácido, trevas, fogo, frio ou eletricidade, você pode usar uma reação para reduzir o dano em um dado. A pedra armazena a energia.</p><p>Ao lançar uma magia do mesmo tipo de dano, pode descarregar a energia (ação livre) para aumentar o dano em um dado. Depois precisa armazenar de novo.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 228, p. 20",
+    "equipado": false,
+    "equipado2": {
+     "slot": 0,
+     "type": "hand"
+    },
+    "carregado": true,
+    "peso": 0,
+    "espacos": 1,
+    "qtd": 1,
+    "preco": 250,
+    "pv": {
+     "value": 0,
+     "max": 0
+    },
+    "rd": 0,
+    "tipo": "esoterico",
+    "armadura": {
+     "value": 0,
+     "penalidade": 0,
+     "maxAtr": 0
+    },
+    "rolls": [],
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "ativacao": {
+     "custo": null,
+     "condicao": "",
+     "execucao": "",
+     "qtd": "",
+     "special": ""
+    },
+    "chatGif": "",
+    "upgrades": {
+     "melhoria1": "",
+     "melhoria2": "",
+     "melhoria3": "",
+     "melhoria4": "",
+     "material": "",
+     "encanto1": "",
+     "encanto2": "",
+     "encanto3": ""
+    },
+    "rolltags": [],
+    "automationtags": [],
+    "enableAutoUpgrades": true
+   },
+   "_id": "PDFhPCopCAFKJwOn",
+   "folder": "udYKNma2KghD6wml",
+   "sort": 125000
+  },
+  {
+   "name": "Cítola da Paz",
+   "type": "equipamento",
+   "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+   "effects": [],
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Instrumento musical (ferramenta). Enquanto seguir as Obrigações &amp; Restrições de Marah, Inspiração e músicas de bardo custam −1 PM, e você recebe +5 em testes de perícia para mudar atitude.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 228, p. 25",
+    "equipado": false,
+    "equipado2": {
+     "slot": 0,
+     "type": "hand"
+    },
+    "carregado": true,
+    "peso": 0,
+    "espacos": 1,
+    "qtd": 1,
+    "preco": 175,
+    "pv": {
+     "value": 0,
+     "max": 0
+    },
+    "rd": 0,
+    "tipo": "ferramenta",
+    "armadura": {
+     "value": 0,
+     "penalidade": 0,
+     "maxAtr": 0
+    },
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolls": [],
+    "ativacao": {
+     "custo": 0,
+     "condicao": "",
+     "execucao": "",
+     "qtd": "",
+     "special": ""
+    },
+    "upgrades": {
+     "melhoria1": "",
+     "melhoria2": "",
+     "melhoria3": "",
+     "melhoria4": "",
+     "material": "",
+     "encanto1": "",
+     "encanto2": "",
+     "encanto3": ""
+    },
+    "rolltags": [],
+    "automationtags": [],
+    "enableAutoUpgrades": true
+   },
+   "_id": "g2SvoKEPuq1XqQuP",
+   "folder": "udYKNma2KghD6wml",
+   "sort": 100196
+  },
+  {
+   "_id": "nkjLtiLd1fGVbSAt",
+   "name": "Previdência da Vigília",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "1pZWby6jWiISbu5u",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p><strong>Pré-requisito:</strong> contribuir com a Vigília das Segundas Chances ou jurar a Thyatis (seguindo suas Obrigações &amp; Restrições).</p><p>Você recebe Dom da Imortalidade (Tormenta20, p. 133), mas só pode usá-lo na primeira vez que morrer na campanha.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 228, p. 30",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Destino",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "SYZaUP9BSrbhgq6V",
+   "name": "Arco dos Arautos",
+   "type": "arma",
+   "img": "systems/tormenta20/icons/itens/equipamentos/arco-longo.webp",
+   "effects": [],
+   "folder": "7bJcIRtQwOhF8I71",
+   "sort": 300000,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Arma específica média: arco longo cruel preciso caçador.</p><p>Você recebe Marca da Presa (caçador), usável só com esta arma. Se já a possui, o custo com esta arma diminui em 1 PM.</p><p><em>Aplique os encantos arrastando-os do compêndio de efeitos do sistema.</em></p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 228, p. 12",
+    "equipado": 0,
+    "equipado2": {
+     "slot": 0,
+     "type": "hand"
+    },
+    "carregado": true,
+    "peso": 1.5,
+    "espacos": 2,
+    "qtd": 1,
+    "preco": 39100,
+    "pv": {
+     "value": 0,
+     "max": 0
+    },
+    "rd": 0,
+    "rolls": [
+     {
+      "name": "Ataque",
+      "key": "ataque0",
+      "type": "ataque",
+      "parts": [
+       [
+        "1d20",
+        "",
+        ""
+       ],
+       [
+        "pont",
+        "",
+        ""
+       ],
+       [
+        "0",
+        "",
+        ""
+       ]
+      ],
+      "adaptavel": "",
+      "versatil": ""
+     },
+     {
+      "name": "Dano",
+      "key": "dano1",
+      "type": "dano",
+      "parts": [
+       [
+        "1d8",
+        "perfuracao",
+        ""
+       ],
+       [
+        "@for",
+        "",
+        ""
+       ]
+      ],
+      "versatil": "",
+      "adaptavel": ""
+     }
+    ],
+    "criticoM": 20,
+    "criticoX": 3,
+    "alcance": "medium",
+    "tipoUso": "sim",
+    "propriedades": {
+     "ada": false,
+     "agi": false,
+     "alo": false,
+     "arr": false,
+     "dst": true,
+     "dup": false,
+     "mun": true,
+     "ver": false,
+     "adaptavel": false,
+     "agil": false,
+     "alongada": false,
+     "arremesso": false,
+     "ataqueDistancia": true,
+     "duasMaos": true,
+     "dupla": false,
+     "leve": false,
+     "municao": true,
+     "versatil": false,
+     "des": false
+    },
+    "ativacao": {
+     "custo": null,
+     "condicao": "",
+     "execucao": "",
+     "qtd": "",
+     "special": ""
+    },
+    "chatFlavor": "",
+    "consume": {
+     "type": "ammo",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "proposito": "disparo",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "upgrades": {
+     "melhoria1": "",
+     "melhoria2": "",
+     "melhoria3": "",
+     "melhoria4": "",
+     "material": "",
+     "encanto1": "",
+     "encanto2": "",
+     "encanto3": ""
+    },
+    "ataques": 0,
+    "proficiencia": "marcial",
+    "empunhadura": "duas",
+    "size": "normal",
+    "rolltags": [],
+    "automationtags": [],
+    "enableAutoUpgrades": true
+   }
+  },
+  {
+   "_id": "KH6TOlMyaCtQxOD1",
+   "name": "Chave Mestra",
+   "type": "equipamento",
+   "img": "systems/tormenta20/icons/itens/itens-magicos/anel-refletor.webp",
+   "effects": [],
+   "folder": "7bJcIRtQwOhF8I71",
+   "sort": 1100000,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Acessório médio. Abre fechaduras com sucesso automático em Ladinagem.</p><p>Nas mãos de quem não é do Claviculário nem devoto de Sszzaas, vira pó depois do primeiro uso.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 228, p. 15",
+    "equipado": false,
+    "equipado2": {
+     "slot": 0,
+     "type": "body"
+    },
+    "carregado": true,
+    "peso": 0,
+    "espacos": 1,
+    "qtd": 1,
+    "preco": 25500,
+    "pv": {
+     "value": 0,
+     "max": 0
+    },
+    "rd": 0,
+    "tipo": "acessorio",
+    "armadura": {
+     "value": 0,
+     "penalidade": 0,
+     "maxAtr": 0
+    },
+    "rolls": [],
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "ativacao": {
+     "custo": 0,
+     "condicao": "",
+     "execucao": "",
+     "qtd": "",
+     "special": ""
+    },
+    "upgrades": {
+     "melhoria1": "",
+     "melhoria2": "",
+     "melhoria3": "",
+     "melhoria4": "",
+     "material": "",
+     "encanto1": "",
+     "encanto2": "",
+     "encanto3": ""
+    },
+    "rolltags": [],
+    "automationtags": [],
+    "enableAutoUpgrades": true
+   }
+  },
+  {
+   "_id": "RWfqDbPbG5IpXSE0",
+   "name": "Memorizar Conhecimento",
+   "type": "magia",
+   "img": "systems/tormenta20/icons/magias/resistencia-a-energia.webp",
+   "effects": [
+    {
+     "_id": "xW0vQ4SSzVpo4MGp",
+     "name": "Memorizar Conhecimento (+10)",
+     "type": "base",
+     "img": "icons/svg/upgrade.svg",
+     "transfer": false,
+     "disabled": true,
+     "system": {
+      "changes": [],
+      "onuse": true,
+      "abilityUse": {
+       "description": "",
+       "automatic": false,
+       "aumenta": false,
+       "custo": 3,
+       "names": [],
+       "types": [
+        "self"
+       ]
+      }
+     },
+     "description": "<p>Muda o bônus em testes para +10. Requer 4º círculo.</p>",
+     "statuses": [],
+     "flags": {}
+    }
+   ],
+   "folder": "9A96wy0ld2KjqVAG",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Universal 2 (adivinhação). Execução padrão; alcance pessoal; alvo você; duração permanente até ser descarregada.</p><p>Grava na mente os detalhes de uma cena: +5 em testes ligados a informações dela (o mestre decide se o bônus se aplica).</p><p>Máximo de memórias: 1 por patamar + atributo-chave. No limite, é preciso esquecer uma antes de gravar outra.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 228, p. 24",
+    "ativacao": {
+     "execucao": "action",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "perm",
+     "special": "até ser descarregada"
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "self",
+    "alvo": "você",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "int",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "uni",
+    "circulo": 2,
+    "preparada": false,
+    "escola": "adv",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": [],
+    "equipado2": {
+     "slot": 0,
+     "type": ""
+    }
+   }
+  },
+  {
+   "_id": "gqfrBdvidCMFUMyz",
+   "name": "Certificado de Conclusão",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [
+    {
+     "_id": "5GBl1v8KDaL7Hupo",
+     "name": "Certificado de Conclusão (+1 PM)",
+     "type": "base",
+     "img": "icons/svg/upgrade.svg",
+     "transfer": true,
+     "disabled": false,
+     "system": {
+      "changes": [
+       {
+        "key": "system.attributes.pm.bonus.total",
+        "value": 1,
+        "type": "add",
+        "phase": "initial",
+        "priority": null
+       }
+      ],
+      "onuse": false,
+      "abilityUse": {
+       "description": "",
+       "automatic": false,
+       "aumenta": false,
+       "custo": 0,
+       "names": [],
+       "types": []
+      }
+     },
+     "description": "",
+     "statuses": [],
+     "flags": {}
+    }
+   ],
+   "folder": "1pZWby6jWiISbu5u",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p><strong>Pré-requisito:</strong> passar um mês estudando na Caravana das Três Chamas (única forma de obter).</p><p>Você recebe +1 PM e pode lançar uma magia à escolha (Inteligência): Alarme, Aviso, Criar Elementos ou Luz, sem aprimoramentos.</p><p>Se aprender essa magia de novo, o custo diminui em 1 PM e você pode aplicar aprimoramentos.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 228, p. 13",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Destino",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "folder": "AhrCCAbz2PrWHKbL",
+   "name": "Arma Silente (Machado de Haste)",
+   "type": "arma",
+   "img": "icons/weapons/polearms/halberd-hooked-engraved-steel.webp",
+   "system": {
+    "description": {
+     "value": "<p>Arma específica menor: certeira, equilibrada, formidável, de adamante.</p><p>+5 em Conhecimento, Guerra e Nobreza em testes para perpetuar a guerra.</p><p><em>Aplique material e encantos arrastando-os do compêndio de efeitos do sistema.</em></p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 228, p. 23",
+    "equipado": 0,
+    "equipado2": {
+     "slot": 0,
+     "type": "hand"
+    },
+    "carregado": true,
+    "peso": 0,
+    "espacos": 1,
+    "qtd": 1,
+    "preco": 31000,
+    "pv": {
+     "value": 10,
+     "max": 10
+    },
+    "rd": 10,
+    "rolls": [
+     {
+      "name": "Ataque",
+      "key": "ataque0",
+      "type": "ataque",
+      "parts": [
+       [
+        "1d20",
+        "",
+        ""
+       ],
+       [
+        "luta",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ]
+      ],
+      "versatil": "",
+      "adaptavel": ""
+     },
+     {
+      "name": "Dano",
+      "key": "dano1",
+      "type": "dano",
+      "parts": [
+       [
+        "1d8",
+        "corte",
+        ""
+       ],
+       [
+        "@for",
+        "",
+        ""
+       ]
+      ],
+      "adaptavel": "1d10",
+      "versatil": ""
+     }
+    ],
+    "criticoM": 20,
+    "criticoX": 3,
+    "alcance": "",
+    "tipoUso": "sim",
+    "propriedades": {
+     "ada": true,
+     "agi": false,
+     "alo": true,
+     "des": false,
+     "dup": false,
+     "ver": false,
+     "hib": false
+    },
+    "origin": "",
+    "tags": [],
+    "rolltags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "ativacao": {
+     "custo": 0,
+     "condicao": "",
+     "execucao": "",
+     "qtd": "",
+     "special": ""
+    },
+    "consume": {
+     "amount": 0,
+     "mpMultiplier": false,
+     "target": "",
+     "type": ""
+    },
+    "upgrades": {
+     "melhoria1": "",
+     "melhoria2": "",
+     "melhoria3": "",
+     "melhoria4": "",
+     "material": [],
+     "encanto1": "",
+     "encanto2": "",
+     "encanto3": "",
+     "itemType": [],
+     "improvement": [],
+     "enchantment": [],
+     "curse": [],
+     "innovation": [],
+     "materialEspecial1": "",
+     "enableAutoUpgrades": true
+    },
+    "ataques": 0,
+    "proficiencia": "exotica",
+    "proposito": "corpo-a-corpo",
+    "empunhadura": "uma",
+    "size": "normal",
+    "automationtags": []
+   },
+   "effects": [],
+   "flags": {},
+   "_id": "uQpXLFrM0eul8ctr"
+  }
+ ],
+ "folders": [
+  {
+   "_id": "9A96wy0ld2KjqVAG",
+   "name": "Magias",
+   "type": "Item",
+   "folder": "0Shv5jF6lugtPOiC",
+   "sorting": "m",
+   "sort": 5,
+   "color": null,
+   "flags": {}
+  },
+  {
+   "_id": "AhrCCAbz2PrWHKbL",
+   "name": "Arma Silente",
+   "type": "Item",
+   "folder": "0Shv5jF6lugtPOiC",
+   "sorting": "m",
+   "sort": 6,
+   "color": null,
+   "flags": {}
+  },
+  {
+   "_id": "7bJcIRtQwOhF8I71",
+   "name": "Itens mágicos",
+   "type": "Item",
+   "folder": "0Shv5jF6lugtPOiC",
+   "sorting": "m",
+   "sort": 1,
+   "color": null,
+   "flags": {}
+  },
+  {
+   "_id": "udYKNma2KghD6wml",
+   "name": "Itens gerais",
+   "type": "Item",
+   "folder": "0Shv5jF6lugtPOiC",
+   "sorting": "m",
+   "sort": 2,
+   "color": null,
+   "flags": {}
+  },
+  {
+   "_id": "0Shv5jF6lugtPOiC",
+   "name": "Dragão Brasil 228",
+   "type": "Item",
+   "folder": null,
+   "sorting": "m",
+   "sort": 228,
+   "color": null,
+   "flags": {}
+  },
+  {
+   "_id": "QgBd85FFv8CYX4Rb",
+   "name": "Parceiros",
+   "type": "Item",
+   "folder": "0Shv5jF6lugtPOiC",
+   "sorting": "m",
+   "sort": 4,
+   "color": null,
+   "flags": {}
+  },
+  {
+   "_id": "1pZWby6jWiISbu5u",
+   "name": "Poderes",
+   "type": "Item",
+   "folder": "0Shv5jF6lugtPOiC",
+   "sorting": "m",
+   "sort": 3,
+   "color": null,
+   "flags": {}
+  }
+ ],
+ "actors": [
+  {
+   "_id": "VKbKO54mDlE34SvP",
+   "name": "Slark",
+   "type": "npc",
+   "img": "systems/tormenta20/icons/ameacas/lobo-crocodilo.png",
+   "items": [
+    {
+     "folder": null,
+     "name": "Garras",
+     "type": "arma",
+     "img": "icons/creatures/abilities/mouth-teeth-long-red.webp",
+     "system": {
+      "description": {
+       "value": "<section class=\"secret\">Mordida</section>",
+       "unidentified": ""
+      },
+      "equipado": 0,
+      "equipado2": {
+       "slot": 0,
+       "type": "hand"
+      },
+      "carregado": true,
+      "peso": 0,
+      "espacos": 0,
+      "qtd": 0,
+      "preco": 0,
+      "pv": {
+       "value": 0,
+       "max": 0
+      },
+      "rd": 0,
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "0",
+          "",
+          ""
+         ]
+        ],
+        "versatil": "",
+        "adaptavel": ""
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "2d6+9",
+          "corte",
+          ""
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ],
+        "versatil": "",
+        "adaptavel": ""
+       }
+      ],
+      "criticoM": 19,
+      "criticoX": 3,
+      "alcance": "",
+      "tipoUso": "sim",
+      "propriedades": {
+       "ada": false,
+       "agi": false,
+       "alo": false,
+       "arr": false,
+       "dst": false,
+       "dms": false,
+       "dup": false,
+       "lev": false,
+       "mun": false,
+       "ver": false,
+       "des": false,
+       "hib": false
+      },
+      "origin": "",
+      "tags": [],
+      "chatFlavor": "",
+      "ativacao": {
+       "custo": null,
+       "condicao": "",
+       "execucao": "",
+       "qtd": "",
+       "special": ""
+      },
+      "consume": {
+       "amount": null,
+       "mpMultiplier": false,
+       "type": "",
+       "target": ""
+      },
+      "chatGif": "",
+      "upgrades": {
+       "melhoria1": "",
+       "melhoria2": "",
+       "melhoria3": "",
+       "melhoria4": "",
+       "material": "",
+       "encanto1": "",
+       "encanto2": "",
+       "encanto3": ""
+      },
+      "proficiencia": "natural",
+      "proposito": "corpo-a-corpo",
+      "empunhadura": "leve",
+      "size": "normal",
+      "ataques": 0,
+      "rolltags": [],
+      "automationtags": [],
+      "enableAutoUpgrades": true
+     },
+     "effects": [],
+     "sort": 0,
+     "flags": {},
+     "_id": "o4pW4NuXBxJsWUQo"
+    },
+    {
+     "folder": null,
+     "name": "Sensibilidade a Luz",
+     "type": "poder",
+     "img": "icons/svg/aura.svg",
+     "system": {
+      "description": {
+       "value": "<p>Sensível à luz.</p>",
+       "unidentified": ""
+      },
+      "source": "Dragão Brasil 228, p. 46",
+      "ativacao": {
+       "execucao": "",
+       "custo": 0,
+       "qtd": "",
+       "condicao": "",
+       "special": ""
+      },
+      "duracao": {
+       "value": 0,
+       "units": "inst",
+       "special": ""
+      },
+      "range": {
+       "value": null,
+       "units": ""
+      },
+      "efeito": "",
+      "alcance": "none",
+      "area": "",
+      "resistencia": {
+       "pericia": "",
+       "atributo": "",
+       "bonus": 0,
+       "txt": ""
+      },
+      "rolls": [],
+      "tipo": "ability",
+      "subtipo": "",
+      "origin": "",
+      "tags": [],
+      "chatFlavor": "",
+      "chatGif": "",
+      "rolltags": [],
+      "automationtags": []
+     },
+     "effects": [],
+     "sort": 200000,
+     "flags": {},
+     "_id": "QVamkVIa6GltIeHY"
+    },
+    {
+     "folder": null,
+     "name": "Queda Livre",
+     "type": "poder",
+     "img": "icons/svg/aura.svg",
+     "system": {
+      "description": {
+       "value": "<p>Em terreno elevado, cai sobre uma criatura e ataca com as garras (+2 no ataque); contra surpreendida, +2d6 de dano.</p>",
+       "unidentified": ""
+      },
+      "source": "Dragão Brasil 228, p. 46",
+      "ativacao": {
+       "execucao": "full",
+       "custo": 0,
+       "qtd": "",
+       "condicao": "",
+       "special": ""
+      },
+      "duracao": {
+       "value": 0,
+       "units": "inst",
+       "special": ""
+      },
+      "range": {
+       "value": null,
+       "units": ""
+      },
+      "efeito": "",
+      "alcance": "none",
+      "area": "",
+      "resistencia": {
+       "pericia": "",
+       "atributo": "",
+       "bonus": 0,
+       "txt": ""
+      },
+      "rolls": [],
+      "tipo": "ability",
+      "subtipo": "",
+      "origin": "",
+      "tags": [],
+      "chatFlavor": "",
+      "chatGif": "",
+      "rolltags": [],
+      "automationtags": []
+     },
+     "effects": [],
+     "sort": 200000,
+     "flags": {},
+     "_id": "ycZAxb2fh6D9K0uX"
+    },
+    {
+     "folder": null,
+     "name": "Saliva",
+     "type": "poder",
+     "img": "icons/svg/aura.svg",
+     "system": {
+      "description": {
+       "value": "<p>Cospe em uma criatura em alcance curto: cega por 1 rodada e apaga a fonte de luz mundana que empunha (Ref CD 14 evita).</p>",
+       "unidentified": ""
+      },
+      "source": "Dragão Brasil 228, p. 46",
+      "ativacao": {
+       "execucao": "action",
+       "custo": 0,
+       "qtd": "",
+       "condicao": "",
+       "special": ""
+      },
+      "duracao": {
+       "value": 0,
+       "units": "inst",
+       "special": ""
+      },
+      "range": {
+       "value": null,
+       "units": ""
+      },
+      "efeito": "",
+      "alcance": "none",
+      "area": "",
+      "resistencia": {
+       "pericia": "",
+       "atributo": "",
+       "bonus": 0,
+       "txt": ""
+      },
+      "rolls": [],
+      "tipo": "ability",
+      "subtipo": "",
+      "origin": "",
+      "tags": [],
+      "chatFlavor": "",
+      "chatGif": "",
+      "rolltags": [],
+      "automationtags": []
+     },
+     "effects": [],
+     "sort": 200000,
+     "flags": {},
+     "_id": "OsFv3bmbHAuuEPqk"
+    }
+   ],
+   "effects": [],
+   "sort": 100001,
+   "flags": {},
+   "system": {
+    "atributos": {
+     "for": {
+      "value": 0,
+      "bonus": 0,
+      "base": -1,
+      "racial": 0
+     },
+     "des": {
+      "value": 0,
+      "bonus": 0,
+      "base": 3,
+      "racial": 0
+     },
+     "con": {
+      "value": 0,
+      "bonus": 0,
+      "base": 2,
+      "racial": 0
+     },
+     "int": {
+      "value": 0,
+      "bonus": 0,
+      "base": -1,
+      "racial": 0
+     },
+     "sab": {
+      "value": 0,
+      "bonus": 0,
+      "base": 1,
+      "racial": 0
+     },
+     "car": {
+      "value": 0,
+      "bonus": 0,
+      "base": -2,
+      "racial": 0
+     }
+    },
+    "attributes": {
+     "cd": 10,
+     "pv": {
+      "value": 9,
+      "min": -500,
+      "max": 9,
+      "temp": 0
+     },
+     "pm": {
+      "value": 0,
+      "min": 0,
+      "max": 0,
+      "temp": 0
+     },
+     "movement": {
+      "burrow": {
+       "base": 0,
+       "bonus": []
+      },
+      "climb": {
+       "base": 6,
+       "bonus": []
+      },
+      "fly": {
+       "base": 0,
+       "bonus": []
+      },
+      "swim": {
+       "base": 0,
+       "bonus": []
+      },
+      "walk": {
+       "base": 6,
+       "bonus": []
+      },
+      "unit": "m",
+      "hover": false,
+      "tags": []
+     },
+     "defesa": {
+      "base": 15,
+      "value": 0,
+      "outros": 0,
+      "atributo": "des",
+      "pda": 0,
+      "bonus": [],
+      "condi": 0
+     },
+     "sentidos": {
+      "value": [
+       "escuro"
+      ],
+      "custom": ""
+     },
+     "conjuracao": "int",
+     "nivel": {
+      "value": 1,
+      "xp": {
+       "value": 0,
+       "pct": 0,
+       "proximo": 0
+      }
+     },
+     "nd": "1",
+     "carga": {
+      "value": 0,
+      "base": 10,
+      "bonus": [],
+      "max": 0,
+      "pct": 0,
+      "encumbered": false,
+      "atributo": "for",
+      "limit": 0
+     },
+     "treino": 0
+    },
+    "detalhes": {
+     "biography": {
+      "value": "<p>Dragão Brasil 228, p. 46.</p>",
+      "public": ""
+     },
+     "raca": "",
+     "tipo": "hum",
+     "divindade": "",
+     "equipamento": "",
+     "resistencias": "",
+     "tesouro": "Nenhum.",
+     "role": "solo",
+     "origem": "",
+     "ataquescac": "Garras +11 (2d6+9)",
+     "movimento": "",
+     "ataquesad": ""
+    },
+    "tracos": {
+     "tamanho": "med",
+     "resistencias": {
+      "perda": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "acido": {
+       "value": 5,
+       "base": 5,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "corte": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "eletricidade": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "essencia": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "fogo": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "frio": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "impacto": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "luz": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "psiquico": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "perfuracao": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "trevas": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "dano": {
+       "value": 0,
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "base": 0,
+       "bonus": [],
+       "excecao": 0,
+       "danoPorDado": false
+      }
+     },
+     "ic": {
+      "value": [],
+      "custom": ""
+     },
+     "idiomas": {
+      "value": [
+       "comum"
+      ]
+     },
+     "profArmaduras": {
+      "value": []
+     },
+     "profArmas": {
+      "value": []
+     }
+    },
+    "dinheiro": {
+     "tl": 0,
+     "to": 0,
+     "tp": 0,
+     "tc": 0
+    },
+    "resources": {
+     "primary": {
+      "value": 0,
+      "max": 0,
+      "label": "Recurso 1"
+     },
+     "secondary": {
+      "value": 0,
+      "max": 0,
+      "label": "Recurso 2"
+     },
+     "tertiary": {
+      "value": 0,
+      "max": 0,
+      "label": "Recurso 3"
+     },
+     "deathsave": {
+      "value": 0,
+      "max": 3,
+      "label": "Falha na Morte"
+     },
+     "shadow": {
+      "value": 0,
+      "max": 5,
+      "label": "Pontos de Sombra"
+     },
+     "catarse": {
+      "value": 0,
+      "max": 3,
+      "label": "Catarse"
+     }
+    },
+    "pericias": {
+     "acro": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "ades": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "atle": {
+      "atributo": "for",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "atua": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "cava": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "conh": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "cura": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "dipl": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "enga": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "fort": {
+      "atributo": "con",
+      "outros": 6,
+      "treinado": true,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "furt": {
+      "atributo": "des",
+      "outros": 3,
+      "treinado": true,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "guer": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "inic": {
+      "atributo": "des",
+      "outros": 2,
+      "treinado": true,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "inti": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "intu": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "label": "",
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false
+     },
+     "inve": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "joga": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "ladi": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "luta": {
+      "atributo": "for",
+      "outros": 10,
+      "treinado": true,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "mist": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "nobr": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "ofi0": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "perc": {
+      "atributo": "sab",
+      "outros": 1,
+      "treinado": true,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "pilo": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "pont": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "refl": {
+      "atributo": "des",
+      "outros": -2,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "reli": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "sobr": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "vont": {
+      "atributo": "sab",
+      "outros": 2,
+      "treinado": true,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "_pc0": {
+      "atributo": "for",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     }
+    },
+    "modificadores": {
+     "atributos": {
+      "geral": [
+       ""
+      ],
+      "fisicos": [
+       ""
+      ],
+      "mentais": [
+       ""
+      ],
+      "for": [
+       ""
+      ],
+      "des": [
+       ""
+      ],
+      "con": [
+       ""
+      ],
+      "int": [
+       ""
+      ],
+      "sab": [
+       ""
+      ],
+      "car": [
+       ""
+      ]
+     },
+     "dano": {
+      "geral": [
+       ""
+      ],
+      "cac": [
+       ""
+      ],
+      "ad": [
+       ""
+      ],
+      "mag": [
+       ""
+      ],
+      "alq": [
+       ""
+      ]
+     },
+     "custoPM": 0,
+     "pericias": {
+      "geral": [
+       ""
+      ],
+      "semataque": [
+       ""
+      ],
+      "ataque": [
+       ""
+      ],
+      "resistencia": [
+       ""
+      ],
+      "atr": {
+       "for": [
+        ""
+       ],
+       "des": [
+        ""
+       ],
+       "con": [
+        ""
+       ],
+       "int": [
+        ""
+       ],
+       "sab": [
+        ""
+       ],
+       "car": [
+        ""
+       ]
+      }
+     },
+     "ataque": {
+      "geral": [],
+      "cac": [],
+      "ad": []
+     },
+     "cura": {
+      "geral": [],
+      "mag": [],
+      "alq": []
+     }
+    }
+   },
+   "prototypeToken": {
+    "flags": {},
+    "name": "Slark",
+    "displayName": 0,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "actorLink": false,
+    "disposition": -1,
+    "displayBars": 0,
+    "bar1": {
+     "attribute": "attributes.pv"
+    },
+    "bar2": {
+     "attribute": "attributes.pm"
+    },
+    "randomImg": false,
+    "alpha": 1,
+    "light": {
+     "dim": 0,
+     "bright": 0,
+     "angle": 360,
+     "color": null,
+     "alpha": 1,
+     "animation": {
+      "speed": 5,
+      "intensity": 5,
+      "type": null,
+      "reverse": false
+     },
+     "coloration": 1,
+     "attenuation": 0.5,
+     "luminosity": 0.5,
+     "saturation": 0,
+     "contrast": 0,
+     "shadows": 0,
+     "darkness": {
+      "min": 0,
+      "max": 1
+     },
+     "negative": false,
+     "priority": 0
+    },
+    "texture": {
+     "src": "systems/tormenta20/icons/ameacas/lobo-crocodilo.png",
+     "tint": "#ffffff",
+     "scaleX": 1.4,
+     "scaleY": 1.4,
+     "anchorX": 0.5,
+     "anchorY": 0.5,
+     "fit": "contain",
+     "alphaThreshold": 0.75
+    },
+    "sight": {
+     "angle": 360,
+     "enabled": true,
+     "range": 9,
+     "brightness": 1,
+     "visionMode": "basic",
+     "color": null,
+     "attenuation": 0.1,
+     "saturation": 0,
+     "contrast": 0
+    },
+    "detectionModes": {},
+    "appendNumber": false,
+    "prependAdjective": false,
+    "occludable": {
+     "radius": 0
+    },
+    "ring": {
+     "enabled": false,
+     "colors": {
+      "ring": null,
+      "background": null
+     },
+     "effects": 1,
+     "subject": {
+      "scale": 1,
+      "texture": null
+     }
+    },
+    "turnMarker": {
+     "mode": 1,
+     "animation": null,
+     "src": null,
+     "disposition": false
+    },
+    "movementAction": null,
+    "depth": 2
+   },
+   "folder": null
+  },
+  {
+   "_id": "UByu9a2SWEzV2yL0",
+   "name": "Enxame Cáustico",
+   "type": "npc",
+   "img": "systems/tormenta20/icons/ameacas/lobo-crocodilo.png",
+   "items": [
+    {
+     "folder": null,
+     "name": "Enxame",
+     "type": "poder",
+     "img": "icons/svg/aura.svg",
+     "system": {
+      "description": {
+       "value": "<p>Pode entrar no espaço de um personagem; no fim do turno causa 3d8 de ácido a quem estiver nele. Imune a manobras e a efeitos sem dano em um só alvo; sofre +50% de efeitos de área e metade do dano de armas. Dentro dele é condição ruim para lançar magias.</p>",
+       "unidentified": ""
+      },
+      "source": "Dragão Brasil 228, p. 46",
+      "ativacao": {
+       "execucao": "",
+       "custo": 0,
+       "qtd": "",
+       "condicao": "",
+       "special": ""
+      },
+      "duracao": {
+       "value": 0,
+       "units": "inst",
+       "special": ""
+      },
+      "range": {
+       "value": null,
+       "units": ""
+      },
+      "efeito": "",
+      "alcance": "none",
+      "area": "",
+      "resistencia": {
+       "pericia": "",
+       "atributo": "",
+       "bonus": 0,
+       "txt": ""
+      },
+      "rolls": [],
+      "tipo": "ability",
+      "subtipo": "",
+      "origin": "",
+      "tags": [],
+      "chatFlavor": "",
+      "chatGif": "",
+      "rolltags": [],
+      "automationtags": []
+     },
+     "effects": [],
+     "sort": 200000,
+     "flags": {},
+     "_id": "gZyXeJAjdhn13LI8"
+    },
+    {
+     "folder": null,
+     "name": "Gosma Corrosiva",
+     "type": "poder",
+     "img": "icons/svg/aura.svg",
+     "system": {
+      "description": {
+       "value": "<p>O dano de ácido persiste por 1 rodada depois que a criatura sai do enxame.</p>",
+       "unidentified": ""
+      },
+      "source": "Dragão Brasil 228, p. 46",
+      "ativacao": {
+       "execucao": "",
+       "custo": 0,
+       "qtd": "",
+       "condicao": "",
+       "special": ""
+      },
+      "duracao": {
+       "value": 0,
+       "units": "inst",
+       "special": ""
+      },
+      "range": {
+       "value": null,
+       "units": ""
+      },
+      "efeito": "",
+      "alcance": "none",
+      "area": "",
+      "resistencia": {
+       "pericia": "",
+       "atributo": "",
+       "bonus": 0,
+       "txt": ""
+      },
+      "rolls": [],
+      "tipo": "ability",
+      "subtipo": "",
+      "origin": "",
+      "tags": [],
+      "chatFlavor": "",
+      "chatGif": "",
+      "rolltags": [],
+      "automationtags": []
+     },
+     "effects": [],
+     "sort": 200000,
+     "flags": {},
+     "_id": "mUwzC7f0CL48g01o"
+    },
+    {
+     "folder": null,
+     "name": "Sentido Sísmico",
+     "type": "poder",
+     "img": "icons/svg/aura.svg",
+     "system": {
+      "description": {
+       "value": "<p>Percepção às cegas em alcance médio para o que toca a mesma superfície.</p>",
+       "unidentified": ""
+      },
+      "source": "Dragão Brasil 228, p. 46",
+      "ativacao": {
+       "execucao": "",
+       "custo": 0,
+       "qtd": "",
+       "condicao": "",
+       "special": ""
+      },
+      "duracao": {
+       "value": 0,
+       "units": "inst",
+       "special": ""
+      },
+      "range": {
+       "value": null,
+       "units": ""
+      },
+      "efeito": "",
+      "alcance": "none",
+      "area": "",
+      "resistencia": {
+       "pericia": "",
+       "atributo": "",
+       "bonus": 0,
+       "txt": ""
+      },
+      "rolls": [],
+      "tipo": "ability",
+      "subtipo": "",
+      "origin": "",
+      "tags": [],
+      "chatFlavor": "",
+      "chatGif": "",
+      "rolltags": [],
+      "automationtags": []
+     },
+     "effects": [],
+     "sort": 200000,
+     "flags": {},
+     "_id": "LPlmv6RmZwX2EdAS"
+    }
+   ],
+   "effects": [],
+   "sort": 100001,
+   "flags": {},
+   "system": {
+    "atributos": {
+     "for": {
+      "value": 0,
+      "bonus": 0,
+      "base": 3,
+      "racial": 0
+     },
+     "des": {
+      "value": 0,
+      "bonus": 0,
+      "base": 1,
+      "racial": 0
+     },
+     "con": {
+      "value": 0,
+      "bonus": 0,
+      "base": 2,
+      "racial": 0
+     },
+     "int": {
+      "value": 0,
+      "bonus": 0,
+      "base": -5,
+      "racial": 0
+     },
+     "sab": {
+      "value": 0,
+      "bonus": 0,
+      "base": -2,
+      "racial": 0
+     },
+     "car": {
+      "value": 0,
+      "bonus": 0,
+      "base": -4,
+      "racial": 0
+     }
+    },
+    "attributes": {
+     "cd": 10,
+     "pv": {
+      "value": 140,
+      "min": -500,
+      "max": 140,
+      "temp": 0
+     },
+     "pm": {
+      "value": 0,
+      "min": 0,
+      "max": 0,
+      "temp": 0
+     },
+     "movement": {
+      "burrow": {
+       "base": 6,
+       "bonus": []
+      },
+      "climb": {
+       "base": 0,
+       "bonus": []
+      },
+      "fly": {
+       "base": 0,
+       "bonus": []
+      },
+      "swim": {
+       "base": 0,
+       "bonus": []
+      },
+      "walk": {
+       "base": 9,
+       "bonus": []
+      },
+      "unit": "m",
+      "hover": false,
+      "tags": []
+     },
+     "defesa": {
+      "base": 23,
+      "value": 0,
+      "outros": 0,
+      "atributo": "des",
+      "pda": 0,
+      "bonus": [],
+      "condi": 0
+     },
+     "sentidos": {
+      "value": [
+       "escuro"
+      ],
+      "custom": ""
+     },
+     "conjuracao": "int",
+     "nivel": {
+      "value": 4,
+      "xp": {
+       "value": 0,
+       "pct": 0,
+       "proximo": 0
+      }
+     },
+     "nd": "4",
+     "carga": {
+      "value": 0,
+      "base": 10,
+      "bonus": [],
+      "max": 0,
+      "pct": 0,
+      "encumbered": false,
+      "atributo": "for",
+      "limit": 0
+     },
+     "treino": 0
+    },
+    "detalhes": {
+     "biography": {
+      "value": "<p>Dragão Brasil 228, p. 46.</p>",
+      "public": ""
+     },
+     "raca": "",
+     "tipo": "ani",
+     "divindade": "",
+     "equipamento": "",
+     "resistencias": "",
+     "tesouro": "Nenhum.",
+     "role": "solo",
+     "origem": "",
+     "ataquescac": "",
+     "movimento": "",
+     "ataquesad": ""
+    },
+    "tracos": {
+     "tamanho": "gra",
+     "resistencias": {
+      "perda": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "acido": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": true,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "corte": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "eletricidade": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "essencia": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "fogo": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "frio": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "impacto": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "luz": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "psiquico": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "perfuracao": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "trevas": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "dano": {
+       "value": 0,
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "base": 0,
+       "bonus": [],
+       "excecao": 0,
+       "danoPorDado": false
+      }
+     },
+     "ic": {
+      "value": [],
+      "custom": ""
+     },
+     "idiomas": {
+      "value": [
+       "comum"
+      ]
+     },
+     "profArmaduras": {
+      "value": []
+     },
+     "profArmas": {
+      "value": []
+     }
+    },
+    "dinheiro": {
+     "tl": 0,
+     "to": 0,
+     "tp": 0,
+     "tc": 0
+    },
+    "resources": {
+     "primary": {
+      "value": 0,
+      "max": 0,
+      "label": "Recurso 1"
+     },
+     "secondary": {
+      "value": 0,
+      "max": 0,
+      "label": "Recurso 2"
+     },
+     "tertiary": {
+      "value": 0,
+      "max": 0,
+      "label": "Recurso 3"
+     },
+     "deathsave": {
+      "value": 0,
+      "max": 3,
+      "label": "Falha na Morte"
+     },
+     "shadow": {
+      "value": 0,
+      "max": 5,
+      "label": "Pontos de Sombra"
+     },
+     "catarse": {
+      "value": 0,
+      "max": 3,
+      "label": "Catarse"
+     }
+    },
+    "pericias": {
+     "acro": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "ades": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "atle": {
+      "atributo": "for",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "atua": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "cava": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "conh": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "cura": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "dipl": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "enga": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "fort": {
+      "atributo": "con",
+      "outros": 10,
+      "treinado": true,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "furt": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "guer": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "inic": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "inti": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "intu": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "label": "",
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false
+     },
+     "inve": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "joga": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "ladi": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "luta": {
+      "atributo": "for",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "mist": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "nobr": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "ofi0": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "perc": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": true,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "pilo": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "pont": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "refl": {
+      "atributo": "des",
+      "outros": 1,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "reli": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "sobr": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "vont": {
+      "atributo": "sab",
+      "outros": 8,
+      "treinado": true,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "_pc0": {
+      "atributo": "for",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     }
+    },
+    "modificadores": {
+     "atributos": {
+      "geral": [
+       ""
+      ],
+      "fisicos": [
+       ""
+      ],
+      "mentais": [
+       ""
+      ],
+      "for": [
+       ""
+      ],
+      "des": [
+       ""
+      ],
+      "con": [
+       ""
+      ],
+      "int": [
+       ""
+      ],
+      "sab": [
+       ""
+      ],
+      "car": [
+       ""
+      ]
+     },
+     "dano": {
+      "geral": [
+       ""
+      ],
+      "cac": [
+       ""
+      ],
+      "ad": [
+       ""
+      ],
+      "mag": [
+       ""
+      ],
+      "alq": [
+       ""
+      ]
+     },
+     "custoPM": 0,
+     "pericias": {
+      "geral": [
+       ""
+      ],
+      "semataque": [
+       ""
+      ],
+      "ataque": [
+       ""
+      ],
+      "resistencia": [
+       ""
+      ],
+      "atr": {
+       "for": [
+        ""
+       ],
+       "des": [
+        ""
+       ],
+       "con": [
+        ""
+       ],
+       "int": [
+        ""
+       ],
+       "sab": [
+        ""
+       ],
+       "car": [
+        ""
+       ]
+      }
+     },
+     "ataque": {
+      "geral": [],
+      "cac": [],
+      "ad": []
+     },
+     "cura": {
+      "geral": [],
+      "mag": [],
+      "alq": []
+     }
+    }
+   },
+   "prototypeToken": {
+    "flags": {},
+    "name": "Enxame Cáustico",
+    "displayName": 0,
+    "width": 2,
+    "height": 2,
+    "lockRotation": false,
+    "rotation": 0,
+    "actorLink": false,
+    "disposition": -1,
+    "displayBars": 0,
+    "bar1": {
+     "attribute": "attributes.pv"
+    },
+    "bar2": {
+     "attribute": "attributes.pm"
+    },
+    "randomImg": false,
+    "alpha": 1,
+    "light": {
+     "dim": 0,
+     "bright": 0,
+     "angle": 360,
+     "color": null,
+     "alpha": 1,
+     "animation": {
+      "speed": 5,
+      "intensity": 5,
+      "type": null,
+      "reverse": false
+     },
+     "coloration": 1,
+     "attenuation": 0.5,
+     "luminosity": 0.5,
+     "saturation": 0,
+     "contrast": 0,
+     "shadows": 0,
+     "darkness": {
+      "min": 0,
+      "max": 1
+     },
+     "negative": false,
+     "priority": 0
+    },
+    "texture": {
+     "src": "systems/tormenta20/icons/ameacas/lobo-crocodilo.png",
+     "tint": "#ffffff",
+     "scaleX": 1.4,
+     "scaleY": 1.4,
+     "anchorX": 0.5,
+     "anchorY": 0.5,
+     "fit": "contain",
+     "alphaThreshold": 0.75
+    },
+    "sight": {
+     "angle": 360,
+     "enabled": true,
+     "range": 9,
+     "brightness": 1,
+     "visionMode": "basic",
+     "color": null,
+     "attenuation": 0.1,
+     "saturation": 0,
+     "contrast": 0
+    },
+    "detectionModes": {},
+    "appendNumber": false,
+    "prependAdjective": false,
+    "occludable": {
+     "radius": 0
+    },
+    "ring": {
+     "enabled": false,
+     "colors": {
+      "ring": null,
+      "background": null
+     },
+     "effects": 1,
+     "subject": {
+      "scale": 1,
+      "texture": null
+     }
+    },
+    "turnMarker": {
+     "mode": 1,
+     "animation": null,
+     "src": null,
+     "disposition": false
+    },
+    "movementAction": null,
+    "depth": 2
+   },
+   "folder": null
+  },
+  {
+   "_id": "tFeOWNGil9pdk6l0",
+   "name": "Ankthyr",
+   "type": "npc",
+   "img": "systems/tormenta20/icons/ameacas/lobo-crocodilo.png",
+   "items": [
+    {
+     "folder": null,
+     "name": "Mordida",
+     "type": "arma",
+     "img": "icons/creatures/abilities/mouth-teeth-long-red.webp",
+     "system": {
+      "description": {
+       "value": "<section class=\"secret\">Mordida</section>",
+       "unidentified": ""
+      },
+      "equipado": 0,
+      "equipado2": {
+       "slot": 0,
+       "type": "hand"
+      },
+      "carregado": true,
+      "peso": 0,
+      "espacos": 0,
+      "qtd": 0,
+      "preco": 0,
+      "pv": {
+       "value": 0,
+       "max": 0
+      },
+      "rd": 0,
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "0",
+          "",
+          ""
+         ]
+        ],
+        "versatil": "",
+        "adaptavel": ""
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "4d12+24",
+          "perfuracao",
+          ""
+         ],
+         [
+          "4d8",
+          "acido",
+          ""
+         ]
+        ],
+        "versatil": "",
+        "adaptavel": ""
+       }
+      ],
+      "criticoM": 20,
+      "criticoX": 2,
+      "alcance": "",
+      "tipoUso": "sim",
+      "propriedades": {
+       "ada": false,
+       "agi": false,
+       "alo": false,
+       "arr": false,
+       "dst": false,
+       "dms": false,
+       "dup": false,
+       "lev": false,
+       "mun": false,
+       "ver": false,
+       "des": false,
+       "hib": false
+      },
+      "origin": "",
+      "tags": [],
+      "chatFlavor": "",
+      "ativacao": {
+       "custo": null,
+       "condicao": "",
+       "execucao": "",
+       "qtd": "",
+       "special": ""
+      },
+      "consume": {
+       "amount": null,
+       "mpMultiplier": false,
+       "type": "",
+       "target": ""
+      },
+      "chatGif": "",
+      "upgrades": {
+       "melhoria1": "",
+       "melhoria2": "",
+       "melhoria3": "",
+       "melhoria4": "",
+       "material": "",
+       "encanto1": "",
+       "encanto2": "",
+       "encanto3": ""
+      },
+      "proficiencia": "natural",
+      "proposito": "corpo-a-corpo",
+      "empunhadura": "leve",
+      "size": "normal",
+      "ataques": 0,
+      "rolltags": [],
+      "automationtags": [],
+      "enableAutoUpgrades": true
+     },
+     "effects": [],
+     "sort": 0,
+     "flags": {},
+     "_id": "rZqVIfvTySHr0WDQ"
+    },
+    {
+     "folder": null,
+     "name": "Agarrar Aprimorado",
+     "type": "poder",
+     "img": "icons/svg/aura.svg",
+     "system": {
+      "description": {
+       "value": "<p>Com a mordida (teste +28).</p>",
+       "unidentified": ""
+      },
+      "source": "Dragão Brasil 228, p. 47",
+      "ativacao": {
+       "execucao": "free",
+       "custo": 0,
+       "qtd": "",
+       "condicao": "",
+       "special": ""
+      },
+      "duracao": {
+       "value": 0,
+       "units": "inst",
+       "special": ""
+      },
+      "range": {
+       "value": null,
+       "units": ""
+      },
+      "efeito": "",
+      "alcance": "none",
+      "area": "",
+      "resistencia": {
+       "pericia": "",
+       "atributo": "",
+       "bonus": 0,
+       "txt": ""
+      },
+      "rolls": [],
+      "tipo": "ability",
+      "subtipo": "",
+      "origin": "",
+      "tags": [],
+      "chatFlavor": "",
+      "chatGif": "",
+      "rolltags": [],
+      "automationtags": []
+     },
+     "effects": [],
+     "sort": 200000,
+     "flags": {},
+     "_id": "2urJAAz8eMNiwGnl"
+    },
+    {
+     "folder": null,
+     "name": "Cuspe Ácido",
+     "type": "poder",
+     "img": "icons/svg/aura.svg",
+     "system": {
+      "description": {
+       "value": "<p>Alvo a até 9m sofre 6d8+6 de ácido e fica coberto de muco (Ref CD 26 reduz à metade e evita o muco). O muco causa 3d8+3 de ácido no início dos 2 próximos turnos. Recarga (movimento).</p>",
+       "unidentified": ""
+      },
+      "source": "Dragão Brasil 228, p. 47",
+      "ativacao": {
+       "execucao": "action",
+       "custo": 0,
+       "qtd": "",
+       "condicao": "",
+       "special": ""
+      },
+      "duracao": {
+       "value": 0,
+       "units": "inst",
+       "special": ""
+      },
+      "range": {
+       "value": null,
+       "units": ""
+      },
+      "efeito": "",
+      "alcance": "none",
+      "area": "",
+      "resistencia": {
+       "pericia": "",
+       "atributo": "",
+       "bonus": 0,
+       "txt": ""
+      },
+      "rolls": [],
+      "tipo": "ability",
+      "subtipo": "",
+      "origin": "",
+      "tags": [],
+      "chatFlavor": "",
+      "chatGif": "",
+      "rolltags": [],
+      "automationtags": []
+     },
+     "effects": [],
+     "sort": 200000,
+     "flags": {},
+     "_id": "q1hnd5gJoupdLFdX"
+    },
+    {
+     "folder": null,
+     "name": "Espreitador Subterrâneo",
+     "type": "poder",
+     "img": "icons/svg/aura.svg",
+     "system": {
+      "description": {
+       "value": "<p>Totalmente soterrado, emerge e ataca alguém a até 4,5m: +2 no ataque e +1d12 de dano.</p>",
+       "unidentified": ""
+      },
+      "source": "Dragão Brasil 228, p. 47",
+      "ativacao": {
+       "execucao": "action",
+       "custo": 0,
+       "qtd": "",
+       "condicao": "",
+       "special": ""
+      },
+      "duracao": {
+       "value": 0,
+       "units": "inst",
+       "special": ""
+      },
+      "range": {
+       "value": null,
+       "units": ""
+      },
+      "efeito": "",
+      "alcance": "none",
+      "area": "",
+      "resistencia": {
+       "pericia": "",
+       "atributo": "",
+       "bonus": 0,
+       "txt": ""
+      },
+      "rolls": [],
+      "tipo": "ability",
+      "subtipo": "",
+      "origin": "",
+      "tags": [],
+      "chatFlavor": "",
+      "chatGif": "",
+      "rolltags": [],
+      "automationtags": []
+     },
+     "effects": [],
+     "sort": 200000,
+     "flags": {},
+     "_id": "8fvW6dEf54mz6uFR"
+    },
+    {
+     "folder": null,
+     "name": "Sentido Sísmico",
+     "type": "poder",
+     "img": "icons/svg/aura.svg",
+     "system": {
+      "description": {
+       "value": "<p>Percepção às cegas em alcance médio para o que toca a mesma superfície.</p>",
+       "unidentified": ""
+      },
+      "source": "Dragão Brasil 228, p. 47",
+      "ativacao": {
+       "execucao": "",
+       "custo": 0,
+       "qtd": "",
+       "condicao": "",
+       "special": ""
+      },
+      "duracao": {
+       "value": 0,
+       "units": "inst",
+       "special": ""
+      },
+      "range": {
+       "value": null,
+       "units": ""
+      },
+      "efeito": "",
+      "alcance": "none",
+      "area": "",
+      "resistencia": {
+       "pericia": "",
+       "atributo": "",
+       "bonus": 0,
+       "txt": ""
+      },
+      "rolls": [],
+      "tipo": "ability",
+      "subtipo": "",
+      "origin": "",
+      "tags": [],
+      "chatFlavor": "",
+      "chatGif": "",
+      "rolltags": [],
+      "automationtags": []
+     },
+     "effects": [],
+     "sort": 200000,
+     "flags": {},
+     "_id": "MZwLJmn2YE2PFuAn"
+    },
+    {
+     "folder": null,
+     "name": "Saliva Ácida",
+     "type": "poder",
+     "img": "icons/svg/aura.svg",
+     "system": {
+      "description": {
+       "value": "<p>A mordida soma 4d8 de ácido.</p>",
+       "unidentified": ""
+      },
+      "source": "Dragão Brasil 228, p. 47",
+      "ativacao": {
+       "execucao": "",
+       "custo": 0,
+       "qtd": "",
+       "condicao": "",
+       "special": ""
+      },
+      "duracao": {
+       "value": 0,
+       "units": "inst",
+       "special": ""
+      },
+      "range": {
+       "value": null,
+       "units": ""
+      },
+      "efeito": "",
+      "alcance": "none",
+      "area": "",
+      "resistencia": {
+       "pericia": "",
+       "atributo": "",
+       "bonus": 0,
+       "txt": ""
+      },
+      "rolls": [],
+      "tipo": "ability",
+      "subtipo": "",
+      "origin": "",
+      "tags": [],
+      "chatFlavor": "",
+      "chatGif": "",
+      "rolltags": [],
+      "automationtags": []
+     },
+     "effects": [],
+     "sort": 200000,
+     "flags": {},
+     "_id": "QRKcRCYiceeWEbVr"
+    }
+   ],
+   "effects": [],
+   "sort": 100001,
+   "flags": {},
+   "system": {
+    "atributos": {
+     "for": {
+      "value": 0,
+      "bonus": 0,
+      "base": 5,
+      "racial": 0
+     },
+     "des": {
+      "value": 0,
+      "bonus": 0,
+      "base": 2,
+      "racial": 0
+     },
+     "con": {
+      "value": 0,
+      "bonus": 0,
+      "base": 4,
+      "racial": 0
+     },
+     "int": {
+      "value": 0,
+      "bonus": 0,
+      "base": -5,
+      "racial": 0
+     },
+     "sab": {
+      "value": 0,
+      "bonus": 0,
+      "base": 0,
+      "racial": 0
+     },
+     "car": {
+      "value": 0,
+      "bonus": 0,
+      "base": -3,
+      "racial": 0
+     }
+    },
+    "attributes": {
+     "cd": 10,
+     "pv": {
+      "value": 308,
+      "min": -500,
+      "max": 308,
+      "temp": 0
+     },
+     "pm": {
+      "value": 0,
+      "min": 0,
+      "max": 0,
+      "temp": 0
+     },
+     "movement": {
+      "burrow": {
+       "base": 6,
+       "bonus": []
+      },
+      "climb": {
+       "base": 0,
+       "bonus": []
+      },
+      "fly": {
+       "base": 0,
+       "bonus": []
+      },
+      "swim": {
+       "base": 0,
+       "bonus": []
+      },
+      "walk": {
+       "base": 12,
+       "bonus": []
+      },
+      "unit": "m",
+      "hover": false,
+      "tags": []
+     },
+     "defesa": {
+      "base": 33,
+      "value": 0,
+      "outros": 0,
+      "atributo": "des",
+      "pda": 0,
+      "bonus": [],
+      "condi": 0
+     },
+     "sentidos": {
+      "value": [
+       "escuro"
+      ],
+      "custom": ""
+     },
+     "conjuracao": "int",
+     "nivel": {
+      "value": 8,
+      "xp": {
+       "value": 0,
+       "pct": 0,
+       "proximo": 0
+      }
+     },
+     "nd": "8",
+     "carga": {
+      "value": 0,
+      "base": 10,
+      "bonus": [],
+      "max": 0,
+      "pct": 0,
+      "encumbered": false,
+      "atributo": "for",
+      "limit": 0
+     },
+     "treino": 0
+    },
+    "detalhes": {
+     "biography": {
+      "value": "<p>Dragão Brasil 228, p. 47.</p>",
+      "public": ""
+     },
+     "raca": "",
+     "tipo": "ani",
+     "divindade": "",
+     "equipamento": "",
+     "resistencias": "",
+     "tesouro": "Metade.",
+     "role": "solo",
+     "origem": "",
+     "ataquescac": "Mordida +26 (4d12+24+4d8)",
+     "movimento": "",
+     "ataquesad": ""
+    },
+    "tracos": {
+     "tamanho": "gra",
+     "resistencias": {
+      "perda": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "acido": {
+       "value": 5,
+       "base": 5,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "corte": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "eletricidade": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "essencia": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "fogo": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "frio": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "impacto": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "luz": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "psiquico": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "perfuracao": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "trevas": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "dano": {
+       "value": 5,
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "base": 5,
+       "bonus": [],
+       "excecao": 0,
+       "danoPorDado": false
+      }
+     },
+     "ic": {
+      "value": [],
+      "custom": ""
+     },
+     "idiomas": {
+      "value": [
+       "comum"
+      ]
+     },
+     "profArmaduras": {
+      "value": []
+     },
+     "profArmas": {
+      "value": []
+     }
+    },
+    "dinheiro": {
+     "tl": 0,
+     "to": 0,
+     "tp": 0,
+     "tc": 0
+    },
+    "resources": {
+     "primary": {
+      "value": 0,
+      "max": 0,
+      "label": "Recurso 1"
+     },
+     "secondary": {
+      "value": 0,
+      "max": 0,
+      "label": "Recurso 2"
+     },
+     "tertiary": {
+      "value": 0,
+      "max": 0,
+      "label": "Recurso 3"
+     },
+     "deathsave": {
+      "value": 0,
+      "max": 3,
+      "label": "Falha na Morte"
+     },
+     "shadow": {
+      "value": 0,
+      "max": 5,
+      "label": "Pontos de Sombra"
+     },
+     "catarse": {
+      "value": 0,
+      "max": 3,
+      "label": "Catarse"
+     }
+    },
+    "pericias": {
+     "acro": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "ades": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "atle": {
+      "atributo": "for",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "atua": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "cava": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "conh": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "cura": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "dipl": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "enga": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "fort": {
+      "atributo": "con",
+      "outros": 9,
+      "treinado": true,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "furt": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "guer": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "inic": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": true,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "inti": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "intu": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "label": "",
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false
+     },
+     "inve": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "joga": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "ladi": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "luta": {
+      "atributo": "for",
+      "outros": 13,
+      "treinado": true,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "mist": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "nobr": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "ofi0": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "perc": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": true,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "pilo": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "pont": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "refl": {
+      "atributo": "des",
+      "outros": 2,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "reli": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "sobr": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "vont": {
+      "atributo": "sab",
+      "outros": 7,
+      "treinado": true,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "_pc0": {
+      "atributo": "for",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     }
+    },
+    "modificadores": {
+     "atributos": {
+      "geral": [
+       ""
+      ],
+      "fisicos": [
+       ""
+      ],
+      "mentais": [
+       ""
+      ],
+      "for": [
+       ""
+      ],
+      "des": [
+       ""
+      ],
+      "con": [
+       ""
+      ],
+      "int": [
+       ""
+      ],
+      "sab": [
+       ""
+      ],
+      "car": [
+       ""
+      ]
+     },
+     "dano": {
+      "geral": [
+       ""
+      ],
+      "cac": [
+       ""
+      ],
+      "ad": [
+       ""
+      ],
+      "mag": [
+       ""
+      ],
+      "alq": [
+       ""
+      ]
+     },
+     "custoPM": 0,
+     "pericias": {
+      "geral": [
+       ""
+      ],
+      "semataque": [
+       ""
+      ],
+      "ataque": [
+       ""
+      ],
+      "resistencia": [
+       ""
+      ],
+      "atr": {
+       "for": [
+        ""
+       ],
+       "des": [
+        ""
+       ],
+       "con": [
+        ""
+       ],
+       "int": [
+        ""
+       ],
+       "sab": [
+        ""
+       ],
+       "car": [
+        ""
+       ]
+      }
+     },
+     "ataque": {
+      "geral": [],
+      "cac": [],
+      "ad": []
+     },
+     "cura": {
+      "geral": [],
+      "mag": [],
+      "alq": []
+     }
+    }
+   },
+   "prototypeToken": {
+    "flags": {},
+    "name": "Ankthyr",
+    "displayName": 0,
+    "width": 2,
+    "height": 2,
+    "lockRotation": false,
+    "rotation": 0,
+    "actorLink": false,
+    "disposition": -1,
+    "displayBars": 0,
+    "bar1": {
+     "attribute": "attributes.pv"
+    },
+    "bar2": {
+     "attribute": "attributes.pm"
+    },
+    "randomImg": false,
+    "alpha": 1,
+    "light": {
+     "dim": 0,
+     "bright": 0,
+     "angle": 360,
+     "color": null,
+     "alpha": 1,
+     "animation": {
+      "speed": 5,
+      "intensity": 5,
+      "type": null,
+      "reverse": false
+     },
+     "coloration": 1,
+     "attenuation": 0.5,
+     "luminosity": 0.5,
+     "saturation": 0,
+     "contrast": 0,
+     "shadows": 0,
+     "darkness": {
+      "min": 0,
+      "max": 1
+     },
+     "negative": false,
+     "priority": 0
+    },
+    "texture": {
+     "src": "systems/tormenta20/icons/ameacas/lobo-crocodilo.png",
+     "tint": "#ffffff",
+     "scaleX": 1.4,
+     "scaleY": 1.4,
+     "anchorX": 0.5,
+     "anchorY": 0.5,
+     "fit": "contain",
+     "alphaThreshold": 0.75
+    },
+    "sight": {
+     "angle": 360,
+     "enabled": true,
+     "range": 9,
+     "brightness": 1,
+     "visionMode": "basic",
+     "color": null,
+     "attenuation": 0.1,
+     "saturation": 0,
+     "contrast": 0
+    },
+    "detectionModes": {},
+    "appendNumber": false,
+    "prependAdjective": false,
+    "occludable": {
+     "radius": 0
+    },
+    "ring": {
+     "enabled": false,
+     "colors": {
+      "ring": null,
+      "background": null
+     },
+     "effects": 1,
+     "subject": {
+      "scale": 1,
+      "texture": null
+     }
+    },
+    "turnMarker": {
+     "mode": 1,
+     "animation": null,
+     "src": null,
+     "disposition": false
+    },
+    "movementAction": null,
+    "depth": 2
+   },
+   "folder": null
+  }
+ ],
+ "journal": [
+  {
+   "_id": "C7tAeaemwiz9rFqB",
+   "name": "DB 228 — Gazeta do Reinado",
+   "pages": [
+    {
+     "_id": "tKO1xqY1K8k8Sn4z",
+     "name": "Gazeta do Reinado",
+     "type": "text",
+     "title": {
+      "show": false,
+      "level": 1
+     },
+     "text": {
+      "content": "<div style=\"background:#f1e7cf;color:#231c12;padding:18px;font-family:Georgia,serif\"><div style=\"text-align:center;border-top:4px double #231c12;border-bottom:4px double #231c12;padding:6px\"><h1 style=\"color:#231c12;border:none;margin:0\">GAZETA DO REINADO</h1><p style=\"margin:0\"><em>Notícias do Mundo de Arton • Edição 160 • Goblins de Valkaria</em></p></div><h2 style=\"color:#6b1410;border-bottom:1px solid #6b1410\">Estirges na Garganta</h2><p style=\"text-align:justify\">Revoadas de estirges atacam quem passa pela Garganta do Troll. Separadas são pouco perigosas, mas em enxame ameaçam cidades. O castelão Lovhar Ghastis organiza extermínios a partir de Villent e paga T$ 1 por cabeça. Anões agem nas profundezas, perto das ruínas ao sul, sem explicar o motivo.</p><h2 style=\"color:#6b1410;border-bottom:1px solid #6b1410\">Artefato Divino Desaparecido</h2><p style=\"text-align:justify\">A Ânfora da Ganância sumiu da Catedral da Pureza, em Gallien. Nada foi arrombado, o que sugere um traidor. A Sumo-Purificadora Izanna Krazden paga recompensa pela peça, em dobro se o ladrão for entregue.</p><h2 style=\"color:#6b1410;border-bottom:1px solid #6b1410\">Fogo na Coroa do Dragão</h2><p style=\"text-align:justify\">Alguém reacendeu, com magia, a lareira da taverna Coroa do Dragão, antigo ponto dos rebeldes Lâminas em Sckharshantallas. Os aliados de Sckhar fingem desdém, mas fecharam o local.</p><p style=\"font-size:.85em\"><em>Resumo da Gazeta publicada na Dragão Brasil 228.</em></p></div>",
+      "format": 1
+     },
+     "sort": 100000,
+     "flags": {}
+    }
+   ],
+   "categories": [],
+   "folder": null,
+   "sort": 228,
+   "flags": {}
+  }
+ ],
+ "scenes": [],
+ "tables": [],
+ "macros": [],
+ "cards": [],
+ "playlists": [],
+ "combats": [],
+ "_key": "!adventures!i7pxZAvzjefrCvE8"
+}

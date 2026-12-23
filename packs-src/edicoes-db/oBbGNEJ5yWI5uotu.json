@@ -1,0 +1,81 @@
+{
+ "_id": "oBbGNEJ5yWI5uotu",
+ "name": "Dragão Brasil 234",
+ "img": "modules/dragao-brasil-t20/assets/capas/db-234.webp",
+ "caption": "<p>Dragão Brasil, edição 234</p>",
+ "description": "<p>Gazeta do Reinado, mapa.</p>",
+ "sort": 234,
+ "folder": null,
+ "flags": {},
+ "items": [],
+ "folders": [],
+ "actors": [],
+ "journal": [
+  {
+   "_id": "mrbXqexsnNtzuPS6",
+   "name": "DB 234 — Gazeta do Reinado",
+   "pages": [
+    {
+     "_id": "TdypXwdxs1gq5D18",
+     "name": "Gazeta do Reinado",
+     "type": "text",
+     "title": {
+      "show": false,
+      "level": 1
+     },
+     "text": {
+      "content": "<div style=\"background:#f1e7cf;color:#231c12;padding:18px;font-family:Georgia,serif\"><div style=\"text-align:center;border-top:4px double #231c12;border-bottom:4px double #231c12;padding:6px\"><h1 style=\"color:#231c12;border:none;margin:0\">GAZETA DO REINADO</h1><p style=\"margin:0\"><em>Notícias do Mundo de Arton • Edição 166 • Goblins de Valkaria</em></p></div><h2 style=\"color:#6b1410;border-bottom:1px solid #6b1410\">Um Morto Muito Vivo</h2><p style=\"text-align:justify\">Um ladrão que assina com uma caveira age em Mehnat e levou artefatos do canal mágico da torre de Morganth. O chanceler Moll Rhad suspeita de osteons e contrata um grupo.</p><h2 style=\"color:#6b1410;border-bottom:1px solid #6b1410\">Teorias sob Tollon</h2><p style=\"text-align:justify\">O herbolário Sylas Verbarim descobriu túneis vegetais sob as raízes de Tollon e procura escolta para explorá-los.</p><h2 style=\"color:#6b1410;border-bottom:1px solid #6b1410\">Guerra de Arte em Valkaria</h2><p style=\"text-align:justify\">Os gêmeos Kami e Sasu Turakami disputam o ateliê do pai pintando a cidade. Clãs contratam, discretamente, quem os capture ou faça a mediação antes que cheguem à estátua de Valkaria.</p><p style=\"font-size:.85em\"><em>Resumo da Gazeta publicada na Dragão Brasil 234.</em></p></div>",
+      "format": 1
+     },
+     "sort": 100000,
+     "flags": {}
+    }
+   ],
+   "categories": [],
+   "folder": null,
+   "sort": 234,
+   "flags": {}
+  }
+ ],
+ "scenes": [
+  {
+   "_id": "MtPQUKzR392p53dm",
+   "name": "DB 234 — Peregrinações — mapa numerado",
+   "thumb": "modules/dragao-brasil-t20/assets/mapas/peregrinacoes.webp",
+   "width": 4035,
+   "height": 2839,
+   "padding": 0,
+   "grid": {
+    "type": 0,
+    "size": 100,
+    "distance": 1,
+    "units": "",
+    "alpha": 0
+   },
+   "tokenVision": false,
+   "fog": {
+    "mode": 1
+   },
+   "initialLevel": "defaultLevel0000",
+   "levels": [
+    {
+     "_id": "defaultLevel0000",
+     "name": "Level",
+     "background": {
+      "src": "modules/dragao-brasil-t20/assets/mapas/peregrinacoes.webp"
+     }
+    }
+   ],
+   "folder": null,
+   "sort": 234,
+   "flags": {},
+   "navigation": false
+  }
+ ],
+ "tables": [],
+ "macros": [],
+ "cards": [],
+ "playlists": [],
+ "combats": [],
+ "_key": "!adventures!oBbGNEJ5yWI5uotu"
+}

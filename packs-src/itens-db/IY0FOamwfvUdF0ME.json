@@ -1,0 +1,288 @@
+{
+ "name": "Arius Gorgonius (Parceiro)",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+ "effects": [
+  {
+   "_id": "0DwkFNvPatN0I5H5",
+   "name": "Iniciante",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": true,
+   "disabled": true,
+   "system": {
+    "changes": [
+     {
+      "key": "system.pericias.conh.outros",
+      "value": 2,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     },
+     {
+      "key": "system.pericias.nobr.outros",
+      "value": 2,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     },
+     {
+      "key": "system.pericias.mist.outros",
+      "value": 2,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     },
+     {
+      "key": "system.pericias.reli.outros",
+      "value": 2,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     }
+    ],
+    "onuse": false,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 0,
+     "names": [],
+     "types": []
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!IY0FOamwfvUdF0ME.0DwkFNvPatN0I5H5"
+  },
+  {
+   "_id": "l8WN2GBMlsx0PLAA",
+   "name": "Veterano",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": true,
+   "disabled": true,
+   "system": {
+    "changes": [
+     {
+      "key": "system.pericias.conh.outros",
+      "value": 3,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     },
+     {
+      "key": "system.pericias.nobr.outros",
+      "value": 3,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     },
+     {
+      "key": "system.pericias.mist.outros",
+      "value": 3,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     },
+     {
+      "key": "system.pericias.reli.outros",
+      "value": 3,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     },
+     {
+      "key": "system.pericias.fort.outros",
+      "value": 3,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     },
+     {
+      "key": "system.pericias.refl.outros",
+      "value": 3,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     },
+     {
+      "key": "system.pericias.vont.outros",
+      "value": 3,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     }
+    ],
+    "onuse": false,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 0,
+     "names": [],
+     "types": []
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!IY0FOamwfvUdF0ME.l8WN2GBMlsx0PLAA"
+  },
+  {
+   "_id": "nFRhQqIUzlpExLxq",
+   "name": "Mestre",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": true,
+   "disabled": true,
+   "system": {
+    "changes": [
+     {
+      "key": "system.pericias.conh.outros",
+      "value": 4,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     },
+     {
+      "key": "system.pericias.nobr.outros",
+      "value": 4,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     },
+     {
+      "key": "system.pericias.mist.outros",
+      "value": 4,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     },
+     {
+      "key": "system.pericias.reli.outros",
+      "value": 4,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     },
+     {
+      "key": "system.pericias.fort.outros",
+      "value": 4,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     },
+     {
+      "key": "system.pericias.refl.outros",
+      "value": 4,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     },
+     {
+      "key": "system.pericias.vont.outros",
+      "value": 4,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     }
+    ],
+    "onuse": false,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 0,
+     "names": [],
+     "types": []
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!IY0FOamwfvUdF0ME.nFRhQqIUzlpExLxq"
+  },
+  {
+   "_id": "JsuUJCa3YvZKZeUT",
+   "name": "Mestre — +4 no dano",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": false,
+   "disabled": true,
+   "system": {
+    "changes": [
+     {
+      "key": "dano",
+      "value": "4",
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     }
+    ],
+    "onuse": true,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 0,
+     "names": [],
+     "types": [
+      "attack"
+     ]
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!IY0FOamwfvUdF0ME.JsuUJCa3YvZKZeUT"
+  }
+ ],
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>Parceiro especial.</p><p><strong>Iniciante:</strong> +2 em Conhecimento, Nobreza, Misticismo e Religião.</p><p><strong>Veterano:</strong> o bônus passa a +3 e vale também para testes de resistência.</p><p><strong>Mestre:</strong> o bônus passa a +4 e vale também para rolagens de dano.</p><p><em>Ative na ficha apenas o efeito do nível atual do parceiro.</em></p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 229, p. 25",
+  "ativacao": {
+   "execucao": "passive",
+   "custo": 0,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "geral",
+  "subtipo": "Parceiros",
+  "chatFlavor": "",
+  "origin": "",
+  "tags": [],
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_id": "IY0FOamwfvUdF0ME",
+ "folder": "oRJom27f7Kc5ku1J",
+ "sort": 0,
+ "_key": "!items!IY0FOamwfvUdF0ME"
+}

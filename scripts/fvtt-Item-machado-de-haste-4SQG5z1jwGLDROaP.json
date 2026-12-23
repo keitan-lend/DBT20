@@ -1,0 +1,149 @@
+{
+  "folder": "M4dqSH3Eljd9swIR",
+  "name": "Machado de Haste",
+  "type": "arma",
+  "img": "icons/weapons/polearms/halberd-hooked-engraved-steel.webp",
+  "system": {
+    "description": {
+      "value": "<p>Desenvolvida pelos anões para auxiliar suas formações fechadas em Doherimm, esta arma é essencialmente uma pequena cabeça de machado montada em um cabo longo. O machado de haste é uma arma <em>adaptável</em> e <em>alongada</em>. É muito grande para ser usado com uma só mão sem treinamento especial, por isso é uma arma exótica. Ele pode ser usado como uma arma marcial de duas mãos.</p>",
+      "unidentified": ""
+    },
+    "source": "T20 - Heróis de Arton (pág. 220)",
+    "equipado": 0,
+    "equipado2": {
+      "slot": 0,
+      "type": "hand"
+    },
+    "carregado": true,
+    "peso": 0,
+    "espacos": 1,
+    "qtd": 1,
+    "preco": 40,
+    "pv": {
+      "value": 10,
+      "max": 10
+    },
+    "rd": 10,
+    "rolls": [
+      {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+          [
+            "1d20",
+            "",
+            ""
+          ],
+          [
+            "luta",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            ""
+          ]
+        ],
+        "versatil": "",
+        "adaptavel": ""
+      },
+      {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+          [
+            "1d8",
+            "corte",
+            ""
+          ],
+          [
+            "@for",
+            "",
+            ""
+          ]
+        ],
+        "adaptavel": "1d10",
+        "versatil": ""
+      }
+    ],
+    "criticoM": 20,
+    "criticoX": 3,
+    "alcance": "",
+    "tipoUso": "sim",
+    "propriedades": {
+      "ada": true,
+      "agi": false,
+      "alo": true,
+      "des": false,
+      "dup": false,
+      "ver": false,
+      "hib": false
+    },
+    "origin": "",
+    "tags": [],
+    "rolltags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "ativacao": {
+      "custo": 0,
+      "condicao": "",
+      "execucao": "",
+      "qtd": "",
+      "special": ""
+    },
+    "consume": {
+      "amount": 0,
+      "mpMultiplier": false,
+      "target": "",
+      "type": ""
+    },
+    "upgrades": {
+      "melhoria1": "",
+      "melhoria2": "",
+      "melhoria3": "",
+      "melhoria4": "",
+      "material": [],
+      "encanto1": "",
+      "encanto2": "",
+      "encanto3": "",
+      "itemType": [],
+      "improvement": [],
+      "enchantment": [],
+      "curse": [],
+      "innovation": [],
+      "materialEspecial1": "",
+      "enableAutoUpgrades": true
+    },
+    "ataques": 0,
+    "proficiencia": "exotica",
+    "proposito": "corpo-a-corpo",
+    "empunhadura": "uma",
+    "size": "normal",
+    "automationtags": []
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "compendiumSource": "Compendium.suplementos-de-arton.herois-de-arton.Item.4SQG5z1jwGLDROaP",
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "alegrifes-e-rabujos",
+      "uuid": "Item.4SQG5z1jwGLDROaP",
+      "coreVersion": "14.370",
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7"
+    },
+    "coreVersion": "14.370",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "createdTime": 1798024921828,
+    "modifiedTime": 1798024921828,
+    "lastModifiedBy": "1WNZ7mCupvgn9L4S"
+  },
+  "ownership": {
+    "default": 0
+  }
+}

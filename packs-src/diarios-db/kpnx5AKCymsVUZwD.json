@@ -1,0 +1,27 @@
+{
+ "_id": "kpnx5AKCymsVUZwD",
+ "name": "DB 230 — Gazeta do Reinado",
+ "pages": [
+  {
+   "_id": "jCLslj9KlOtPoRSx",
+   "name": "Gazeta do Reinado",
+   "type": "text",
+   "title": {
+    "show": false,
+    "level": 1
+   },
+   "text": {
+    "content": "<div style=\"background:#f1e7cf;color:#231c12;padding:18px;font-family:Georgia,serif\"><div style=\"text-align:center;border-top:4px double #231c12;border-bottom:4px double #231c12;padding:6px\"><h1 style=\"color:#231c12;border:none;margin:0\">GAZETA DO REINADO</h1><p style=\"margin:0\"><em>Notícias do Mundo de Arton • Edição 162 • Goblins de Valkaria</em></p></div><h2 style=\"color:#6b1410;border-bottom:1px solid #6b1410\">Corrupção em Yukadar</h2><p style=\"text-align:justify\">A guarda prendeu um acólito da Irmandade do Novo Amanhecer que distribuía a florescência, fruto viciante ligado talvez à Tormenta. Ele se cala e pode ser morto como traidor: precisa de proteção.</p><h2 style=\"color:#6b1410;border-bottom:1px solid #6b1410\">Fugitivos nas Charnecas</h2><p style=\"text-align:justify\">Os desaparecidos da fronteira viviam em cabanas sob o clérigo de Thwor Thra’uk-ret, que incita a revolta dos goblinoides e conseguiu fugir.</p><h2 style=\"color:#6b1410;border-bottom:1px solid #6b1410\">Mina Fantasma em Doherimm</h2><p style=\"text-align:justify\">A mina Khar’duum, desabada há vinte anos, voltou a ser escavada. Fantasmas, finntrolls ou uma farsa? A Guilda dos Mineradores isolou o local, e há quem pague por uma descida.</p><p style=\"font-size:.85em\"><em>Resumo da Gazeta publicada na Dragão Brasil 230.</em></p></div>",
+    "format": 1
+   },
+   "sort": 100000,
+   "flags": {},
+   "_key": "!journal.pages!kpnx5AKCymsVUZwD.jCLslj9KlOtPoRSx"
+  }
+ ],
+ "categories": [],
+ "folder": null,
+ "sort": 230,
+ "flags": {},
+ "_key": "!journal!kpnx5AKCymsVUZwD"
+}

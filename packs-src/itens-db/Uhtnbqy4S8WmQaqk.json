@@ -1,0 +1,233 @@
+{
+ "name": "Ignis (Parceiro)",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+ "effects": [
+  {
+   "_id": "CTXwxXjpTmNt9Vj3",
+   "name": "Iniciante",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": true,
+   "disabled": true,
+   "system": {
+    "changes": [
+     {
+      "key": "system.attributes.defesa.bonus",
+      "value": 2,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     },
+     {
+      "key": "system.tracos.resistencias.dano.bonus",
+      "value": 2,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     },
+     {
+      "key": "system.pericias.fort.outros",
+      "value": 2,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     },
+     {
+      "key": "system.pericias.refl.outros",
+      "value": 2,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     },
+     {
+      "key": "system.pericias.vont.outros",
+      "value": 2,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     }
+    ],
+    "onuse": false,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 0,
+     "names": [],
+     "types": []
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!Uhtnbqy4S8WmQaqk.CTXwxXjpTmNt9Vj3"
+  },
+  {
+   "_id": "ATa7LXC5mYruETN4",
+   "name": "Veterano",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": true,
+   "disabled": true,
+   "system": {
+    "changes": [
+     {
+      "key": "system.attributes.defesa.bonus",
+      "value": 3,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     },
+     {
+      "key": "system.tracos.resistencias.dano.bonus",
+      "value": 3,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     },
+     {
+      "key": "system.pericias.fort.outros",
+      "value": 3,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     },
+     {
+      "key": "system.pericias.refl.outros",
+      "value": 3,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     },
+     {
+      "key": "system.pericias.vont.outros",
+      "value": 3,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     }
+    ],
+    "onuse": false,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 0,
+     "names": [],
+     "types": []
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!Uhtnbqy4S8WmQaqk.ATa7LXC5mYruETN4"
+  },
+  {
+   "_id": "IRVNM9dW7Z9BGcar",
+   "name": "Mestre",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": true,
+   "disabled": true,
+   "system": {
+    "changes": [
+     {
+      "key": "system.attributes.defesa.bonus",
+      "value": 5,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     },
+     {
+      "key": "system.tracos.resistencias.dano.bonus",
+      "value": 10,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     },
+     {
+      "key": "system.pericias.fort.outros",
+      "value": 5,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     },
+     {
+      "key": "system.pericias.refl.outros",
+      "value": 5,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     },
+     {
+      "key": "system.pericias.vont.outros",
+      "value": 5,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     }
+    ],
+    "onuse": false,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 0,
+     "names": [],
+     "types": []
+    }
+   },
+   "description": "<p>Vale também para um aliado adjacente.</p>",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!Uhtnbqy4S8WmQaqk.IRVNM9dW7Z9BGcar"
+  }
+ ],
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>Parceiro especial.</p><p><strong>Iniciante:</strong> +2 na Defesa, testes de resistência e redução de dano.</p><p><strong>Veterano:</strong> o bônus passa a +3.</p><p><strong>Mestre:</strong> o bônus passa a +5 (RD +10) e um aliado adjacente também recebe os benefícios.</p><p><em>Ative na ficha apenas o efeito do nível atual do parceiro.</em></p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 229, p. 27",
+  "ativacao": {
+   "execucao": "passive",
+   "custo": 0,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "geral",
+  "subtipo": "Parceiros",
+  "chatFlavor": "",
+  "origin": "",
+  "tags": [],
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_id": "Uhtnbqy4S8WmQaqk",
+ "folder": "oRJom27f7Kc5ku1J",
+ "sort": 0,
+ "_key": "!items!Uhtnbqy4S8WmQaqk"
+}

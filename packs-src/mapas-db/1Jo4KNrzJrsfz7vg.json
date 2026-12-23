@@ -1,0 +1,35 @@
+{
+ "_id": "1Jo4KNrzJrsfz7vg",
+ "name": "DB 229 — Vectora, o Mercado nas Nuvens",
+ "thumb": "modules/dragao-brasil-t20/assets/mapas/vectora.webp",
+ "width": 2576,
+ "height": 1756,
+ "padding": 0,
+ "grid": {
+  "type": 0,
+  "size": 110,
+  "distance": 250,
+  "units": "m",
+  "alpha": 0
+ },
+ "tokenVision": false,
+ "fog": {
+  "mode": 1
+ },
+ "initialLevel": "defaultLevel0000",
+ "levels": [
+  {
+   "_id": "defaultLevel0000",
+   "name": "Level",
+   "background": {
+    "src": "modules/dragao-brasil-t20/assets/mapas/vectora.webp"
+   },
+   "_key": "!scenes.levels!1Jo4KNrzJrsfz7vg.defaultLevel0000"
+  }
+ ],
+ "folder": null,
+ "sort": 229,
+ "flags": {},
+ "navigation": false,
+ "_key": "!scenes!1Jo4KNrzJrsfz7vg"
+}

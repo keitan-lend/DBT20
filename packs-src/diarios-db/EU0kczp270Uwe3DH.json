@@ -1,0 +1,27 @@
+{
+ "_id": "EU0kczp270Uwe3DH",
+ "name": "DB 232 — Gazeta do Reinado",
+ "pages": [
+  {
+   "_id": "yRBbfIr4QoEtlaAl",
+   "name": "Gazeta do Reinado",
+   "type": "text",
+   "title": {
+    "show": false,
+    "level": 1
+   },
+   "text": {
+    "content": "<div style=\"background:#f1e7cf;color:#231c12;padding:18px;font-family:Georgia,serif\"><div style=\"text-align:center;border-top:4px double #231c12;border-bottom:4px double #231c12;padding:6px\"><h1 style=\"color:#231c12;border:none;margin:0\">GAZETA DO REINADO</h1><p style=\"margin:0\"><em>Notícias do Mundo de Arton • Edição 164 • Goblins de Valkaria</em></p></div><h2 style=\"color:#6b1410;border-bottom:1px solid #6b1410\">A Herança que Ninguém Reivindica</h2><p style=\"text-align:justify\">Cartas do mercador Ervath Moldenn prometem joias nos túneis de Altrim. Mais de uma dezena de pessoas desapareceu procurando.</p><h2 style=\"color:#6b1410;border-bottom:1px solid #6b1410\">Monstro Foge em Deheon</h2><p style=\"text-align:justify\">Um lagarto perseguidor trazido de Ubani escapou perto de Arvendhal. O caçador Kiaran Kormakk divide o lucro com quem o recapturar e escoltar até Valkaria.</p><h2 style=\"color:#6b1410;border-bottom:1px solid #6b1410\">Escolta para Krat’karr</h2><p style=\"text-align:justify\">O nezumi Keerk Kensei, condenado à morte, será executado entre os seus. O Templo da Justiça contrata escolta, pois ele tem muitos inimigos.</p><p style=\"font-size:.85em\"><em>Resumo da Gazeta publicada na Dragão Brasil 232.</em></p></div>",
+    "format": 1
+   },
+   "sort": 100000,
+   "flags": {},
+   "_key": "!journal.pages!EU0kczp270Uwe3DH.yRBbfIr4QoEtlaAl"
+  }
+ ],
+ "categories": [],
+ "folder": null,
+ "sort": 232,
+ "flags": {},
+ "_key": "!journal!EU0kczp270Uwe3DH"
+}

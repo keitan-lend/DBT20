@@ -1,0 +1,149 @@
+{
+  "folder": "M4dqSH3Eljd9swIR",
+  "name": "Lança de Falange",
+  "type": "arma",
+  "img": "icons/weapons/polearms/spear-hooked-double-engraved.webp",
+  "system": {
+    "description": {
+      "value": "<p>Esta longa lança de infantaria é muito empregada por tropas de elite treinadas para lutar em formação fechada. Ela é uma arma <em>alongada</em> que pode ser arremessada. Entretanto, é muito grande para ser usada com uma mão sem treinamento especial; por isso é uma arma exótica. Ela pode ser usada como uma arma marcial de duas mãos.</p>",
+      "unidentified": ""
+    },
+    "source": "T20 - Heróis de Arton (pág. 220)",
+    "equipado": 0,
+    "equipado2": {
+      "slot": 0,
+      "type": "hand"
+    },
+    "carregado": true,
+    "peso": 0,
+    "espacos": 1,
+    "qtd": 1,
+    "preco": 15,
+    "pv": {
+      "value": 5,
+      "max": 5
+    },
+    "rd": 10,
+    "rolls": [
+      {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+          [
+            "1d20",
+            "",
+            ""
+          ],
+          [
+            "luta",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            ""
+          ]
+        ],
+        "versatil": "",
+        "adaptavel": ""
+      },
+      {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+          [
+            "1d8",
+            "perfuracao",
+            ""
+          ],
+          [
+            "@for",
+            "",
+            ""
+          ]
+        ],
+        "versatil": "",
+        "adaptavel": ""
+      }
+    ],
+    "criticoM": 20,
+    "criticoX": 3,
+    "alcance": "short",
+    "tipoUso": "sim",
+    "propriedades": {
+      "ada": false,
+      "agi": false,
+      "alo": false,
+      "des": false,
+      "dup": false,
+      "ver": false,
+      "hib": false
+    },
+    "origin": "",
+    "tags": [],
+    "rolltags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "ativacao": {
+      "custo": 0,
+      "condicao": "",
+      "execucao": "",
+      "qtd": "",
+      "special": ""
+    },
+    "consume": {
+      "amount": 0,
+      "mpMultiplier": false,
+      "target": "",
+      "type": ""
+    },
+    "upgrades": {
+      "melhoria1": "",
+      "melhoria2": "",
+      "melhoria3": "",
+      "melhoria4": "",
+      "material": [],
+      "encanto1": "",
+      "encanto2": "",
+      "encanto3": "",
+      "itemType": [],
+      "improvement": [],
+      "enchantment": [],
+      "curse": [],
+      "innovation": [],
+      "materialEspecial1": "",
+      "enableAutoUpgrades": true
+    },
+    "ataques": 0,
+    "proficiencia": "exotica",
+    "proposito": "corpo-a-corpo-arremesso",
+    "empunhadura": "uma",
+    "size": "normal",
+    "automationtags": []
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "compendiumSource": "Compendium.suplementos-de-arton.herois-de-arton.Item.ql6ec9joLZVfa9v9",
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "alegrifes-e-rabujos",
+      "uuid": "Item.ql6ec9joLZVfa9v9",
+      "coreVersion": "14.370",
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7"
+    },
+    "coreVersion": "14.370",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "createdTime": 1798024830511,
+    "modifiedTime": 1798024830511,
+    "lastModifiedBy": "1WNZ7mCupvgn9L4S"
+  },
+  "ownership": {
+    "default": 0
+  }
+}

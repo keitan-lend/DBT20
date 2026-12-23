@@ -1,0 +1,170 @@
+{
+ "name": "Ayla (Parceira)",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+ "effects": [
+  {
+   "_id": "paQP5JgS0SkZZur2",
+   "name": "Iniciante",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": true,
+   "disabled": true,
+   "system": {
+    "changes": [
+     {
+      "key": "system.pericias.enga.outros",
+      "value": 2,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     },
+     {
+      "key": "system.pericias.ladi.outros",
+      "value": 2,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     }
+    ],
+    "onuse": false,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 0,
+     "names": [],
+     "types": []
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!4FnOOlkd4FDRZodh.paQP5JgS0SkZZur2"
+  },
+  {
+   "_id": "Id4bwMJA8ijNs3Jr",
+   "name": "Veterano",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": true,
+   "disabled": true,
+   "system": {
+    "changes": [
+     {
+      "key": "system.pericias.enga.outros",
+      "value": 3,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     },
+     {
+      "key": "system.pericias.ladi.outros",
+      "value": 3,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     }
+    ],
+    "onuse": false,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 0,
+     "names": [],
+     "types": []
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!4FnOOlkd4FDRZodh.Id4bwMJA8ijNs3Jr"
+  },
+  {
+   "_id": "LTdp2jBq3fBSADav",
+   "name": "Mestre",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": true,
+   "disabled": true,
+   "system": {
+    "changes": [
+     {
+      "key": "system.pericias.enga.outros",
+      "value": 4,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     },
+     {
+      "key": "system.pericias.ladi.outros",
+      "value": 4,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     }
+    ],
+    "onuse": false,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 0,
+     "names": [],
+     "types": []
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!4FnOOlkd4FDRZodh.LTdp2jBq3fBSADav"
+  }
+ ],
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>Parceiro especial.</p><p><strong>Iniciante:</strong> +2 em Enganação e Ladinagem; uma vez por aventura, um preparado alquímico de até T$ 150.</p><p><strong>Veterano:</strong> o bônus passa a +3; pode receber também uma poção de até T$ 300.</p><p><strong>Mestre:</strong> o bônus passa a +4; magias de ilusão custam −1 PM (acumula); preparados e poções mudam 20% de preço a seu favor (30% para itens do encarte Empório Purpúrea).</p><p><em>Ative na ficha apenas o efeito do nível atual do parceiro.</em></p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 229, p. 26",
+  "ativacao": {
+   "execucao": "passive",
+   "custo": 0,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "geral",
+  "subtipo": "Parceiros",
+  "chatFlavor": "",
+  "origin": "",
+  "tags": [],
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_id": "4FnOOlkd4FDRZodh",
+ "folder": "oRJom27f7Kc5ku1J",
+ "sort": 0,
+ "_key": "!items!4FnOOlkd4FDRZodh"
+}

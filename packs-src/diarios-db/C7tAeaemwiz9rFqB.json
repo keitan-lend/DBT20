@@ -1,0 +1,27 @@
+{
+ "_id": "C7tAeaemwiz9rFqB",
+ "name": "DB 228 — Gazeta do Reinado",
+ "pages": [
+  {
+   "_id": "tKO1xqY1K8k8Sn4z",
+   "name": "Gazeta do Reinado",
+   "type": "text",
+   "title": {
+    "show": false,
+    "level": 1
+   },
+   "text": {
+    "content": "<div style=\"background:#f1e7cf;color:#231c12;padding:18px;font-family:Georgia,serif\"><div style=\"text-align:center;border-top:4px double #231c12;border-bottom:4px double #231c12;padding:6px\"><h1 style=\"color:#231c12;border:none;margin:0\">GAZETA DO REINADO</h1><p style=\"margin:0\"><em>Notícias do Mundo de Arton • Edição 160 • Goblins de Valkaria</em></p></div><h2 style=\"color:#6b1410;border-bottom:1px solid #6b1410\">Estirges na Garganta</h2><p style=\"text-align:justify\">Revoadas de estirges atacam quem passa pela Garganta do Troll. Separadas são pouco perigosas, mas em enxame ameaçam cidades. O castelão Lovhar Ghastis organiza extermínios a partir de Villent e paga T$ 1 por cabeça. Anões agem nas profundezas, perto das ruínas ao sul, sem explicar o motivo.</p><h2 style=\"color:#6b1410;border-bottom:1px solid #6b1410\">Artefato Divino Desaparecido</h2><p style=\"text-align:justify\">A Ânfora da Ganância sumiu da Catedral da Pureza, em Gallien. Nada foi arrombado, o que sugere um traidor. A Sumo-Purificadora Izanna Krazden paga recompensa pela peça, em dobro se o ladrão for entregue.</p><h2 style=\"color:#6b1410;border-bottom:1px solid #6b1410\">Fogo na Coroa do Dragão</h2><p style=\"text-align:justify\">Alguém reacendeu, com magia, a lareira da taverna Coroa do Dragão, antigo ponto dos rebeldes Lâminas em Sckharshantallas. Os aliados de Sckhar fingem desdém, mas fecharam o local.</p><p style=\"font-size:.85em\"><em>Resumo da Gazeta publicada na Dragão Brasil 228.</em></p></div>",
+    "format": 1
+   },
+   "sort": 100000,
+   "flags": {},
+   "_key": "!journal.pages!C7tAeaemwiz9rFqB.tKO1xqY1K8k8Sn4z"
+  }
+ ],
+ "categories": [],
+ "folder": null,
+ "sort": 228,
+ "flags": {},
+ "_key": "!journal!C7tAeaemwiz9rFqB"
+}

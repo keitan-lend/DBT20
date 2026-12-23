@@ -1,0 +1,35 @@
+{
+ "_id": "MtPQUKzR392p53dm",
+ "name": "DB 234 — Peregrinações — mapa numerado",
+ "thumb": "modules/dragao-brasil-t20/assets/mapas/peregrinacoes.webp",
+ "width": 4035,
+ "height": 2839,
+ "padding": 0,
+ "grid": {
+  "type": 0,
+  "size": 100,
+  "distance": 1,
+  "units": "",
+  "alpha": 0
+ },
+ "tokenVision": false,
+ "fog": {
+  "mode": 1
+ },
+ "initialLevel": "defaultLevel0000",
+ "levels": [
+  {
+   "_id": "defaultLevel0000",
+   "name": "Level",
+   "background": {
+    "src": "modules/dragao-brasil-t20/assets/mapas/peregrinacoes.webp"
+   },
+   "_key": "!scenes.levels!MtPQUKzR392p53dm.defaultLevel0000"
+  }
+ ],
+ "folder": null,
+ "sort": 234,
+ "flags": {},
+ "navigation": false,
+ "_key": "!scenes!MtPQUKzR392p53dm"
+}

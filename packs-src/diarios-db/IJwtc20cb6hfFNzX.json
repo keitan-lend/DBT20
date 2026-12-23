@@ -1,0 +1,27 @@
+{
+ "_id": "IJwtc20cb6hfFNzX",
+ "name": "DB 231 — Gazeta do Reinado",
+ "pages": [
+  {
+   "_id": "BOHZA0gP4qsCRQxW",
+   "name": "Gazeta do Reinado",
+   "type": "text",
+   "title": {
+    "show": false,
+    "level": 1
+   },
+   "text": {
+    "content": "<div style=\"background:#f1e7cf;color:#231c12;padding:18px;font-family:Georgia,serif\"><div style=\"text-align:center;border-top:4px double #231c12;border-bottom:4px double #231c12;padding:6px\"><h1 style=\"color:#231c12;border:none;margin:0\">GAZETA DO REINADO</h1><p style=\"margin:0\"><em>Notícias do Mundo de Arton • Edição 163 • Goblins de Valkaria</em></p></div><h2 style=\"color:#6b1410;border-bottom:1px solid #6b1410\">Cicatrizes nos Ermos</h2><p style=\"text-align:justify\">Bandos de fiéis do derrotado Keenn, as Cicatrizes de Keenn, saqueiam os ermos de Deheon. A nobreza de fronteira contrata mercenários.</p><h2 style=\"color:#6b1410;border-bottom:1px solid #6b1410\">Os Certames da Tarvica</h2><p style=\"text-align:justify\">Em Calacala, Caius Pyrrhorn e Ossel, o Velho, disputam uma cadeira no Senado em provas sobre o código táurico. Os clãs contratam campeões.</p><h2 style=\"color:#6b1410;border-bottom:1px solid #6b1410\">O Barro que Testemunha</h2><p style=\"text-align:justify\">O escultor Maren Vitt, de Thartann, foi assassinado. Suas estatuetas revelavam segredos dos clientes, e a guarda quer ajuda antes que sejam destruídas.</p><p style=\"font-size:.85em\"><em>Resumo da Gazeta publicada na Dragão Brasil 231.</em></p></div>",
+    "format": 1
+   },
+   "sort": 100000,
+   "flags": {},
+   "_key": "!journal.pages!IJwtc20cb6hfFNzX.BOHZA0gP4qsCRQxW"
+  }
+ ],
+ "categories": [],
+ "folder": null,
+ "sort": 231,
+ "flags": {},
+ "_key": "!journal!IJwtc20cb6hfFNzX"
+}

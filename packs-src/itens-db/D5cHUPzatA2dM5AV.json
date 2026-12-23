@@ -14,14 +14,14 @@
    "system": {
     "changes": [
      {
-      "key": "system.pericias.ladi.bonus",
+      "key": "system.pericias.ladi.outros",
       "value": 10,
       "type": "add",
       "phase": "initial",
       "priority": null
      },
      {
-      "key": "system.pericias.furt.bonus",
+      "key": "system.pericias.furt.outros",
       "value": -2,
       "type": "add",
       "phase": "initial",
@@ -44,7 +44,7 @@
    "_key": "!items.effects!D5cHUPzatA2dM5AV.3chiCb5w4nHmm1co"
   }
  ],
- "folder": "6lrG50HaeDMEtwrL",
+ "folder": "7bJcIRtQwOhF8I71",
  "sort": 1100000,
  "flags": {},
  "system": {
