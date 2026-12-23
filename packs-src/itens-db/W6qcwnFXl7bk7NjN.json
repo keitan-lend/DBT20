@@ -1,0 +1,64 @@
+{
+ "_id": "W6qcwnFXl7bk7NjN",
+ "name": "Âncora Naufragista",
+ "type": "equipamento",
+ "img": "systems/tormenta20/icons/itens/itens-magicos/anel-refletor.webp",
+ "effects": [],
+ "folder": "6lrG50HaeDMEtwrL",
+ "sort": 1100000,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>Acessório menor. Enquanto seguir as Obrigações &amp; Restrições de Oceano, ofereça à água do mar um item de T$ 100 ou mais e escolha um benefício por 1 dia:</p><p>• deslocamento de natação igual ao terrestre;<br>• +5 em Pilotagem;<br>• resistência a frio e eletricidade 10.</p><p>Se recuperar o tributo, o item perde os efeitos e evapora como água do mar.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 228, p. 22",
+  "equipado": false,
+  "equipado2": {
+   "slot": 0,
+   "type": "body"
+  },
+  "carregado": true,
+  "peso": 0,
+  "espacos": 1,
+  "qtd": 1,
+  "preco": 3000,
+  "pv": {
+   "value": 0,
+   "max": 0
+  },
+  "rd": 0,
+  "tipo": "acessorio",
+  "armadura": {
+   "value": 0,
+   "penalidade": 0,
+   "maxAtr": 0
+  },
+  "rolls": [],
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "ativacao": {
+   "custo": 0,
+   "condicao": "",
+   "execucao": "",
+   "qtd": "",
+   "special": ""
+  },
+  "upgrades": {
+   "melhoria1": "",
+   "melhoria2": "",
+   "melhoria3": "",
+   "melhoria4": "",
+   "material": "",
+   "encanto1": "",
+   "encanto2": "",
+   "encanto3": ""
+  },
+  "rolltags": [],
+  "automationtags": [],
+  "enableAutoUpgrades": true
+ },
+ "_key": "!items!W6qcwnFXl7bk7NjN"
+}

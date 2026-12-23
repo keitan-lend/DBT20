@@ -1,0 +1,64 @@
+{
+ "name": "Alma de Dragão",
+ "type": "equipamento",
+ "img": "systems/tormenta20/icons/itens/gerais/costela-de-lich.webp",
+ "effects": [],
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>Item esotérico: pedra translúcida em forma de escama.</p><p>Ao sofrer dano de luz, ácido, trevas, fogo, frio ou eletricidade, você pode usar uma reação para reduzir o dano em um dado. A pedra armazena a energia.</p><p>Ao lançar uma magia do mesmo tipo de dano, pode descarregar a energia (ação livre) para aumentar o dano em um dado. Depois precisa armazenar de novo.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 228, p. 20",
+  "equipado": false,
+  "equipado2": {
+   "slot": 0,
+   "type": "hand"
+  },
+  "carregado": true,
+  "peso": 0,
+  "espacos": 1,
+  "qtd": 1,
+  "preco": 250,
+  "pv": {
+   "value": 0,
+   "max": 0
+  },
+  "rd": 0,
+  "tipo": "esoterico",
+  "armadura": {
+   "value": 0,
+   "penalidade": 0,
+   "maxAtr": 0
+  },
+  "rolls": [],
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "ativacao": {
+   "custo": null,
+   "condicao": "",
+   "execucao": "",
+   "qtd": "",
+   "special": ""
+  },
+  "chatGif": "",
+  "upgrades": {
+   "melhoria1": "",
+   "melhoria2": "",
+   "melhoria3": "",
+   "melhoria4": "",
+   "material": "",
+   "encanto1": "",
+   "encanto2": "",
+   "encanto3": ""
+  },
+  "rolltags": [],
+  "automationtags": [],
+  "enableAutoUpgrades": true
+ },
+ "_id": "PDFhPCopCAFKJwOn",
+ "folder": "8Qn0BMXt3XOcctLo",
+ "sort": 125000,
+ "_key": "!items!PDFhPCopCAFKJwOn"
+}

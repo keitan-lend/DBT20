@@ -1,0 +1,52 @@
+{
+ "name": "Reabilitador (Parceiro)",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+ "effects": [],
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>Parceiro especial, contratado na Casa dos Desgarrados por T$ 1.000; acompanha o grupo até o fim da aventura.</p><p>Em uma cena escolhida pelos jogadores, todos os modificadores passam a ser iguais à média dos modificadores das criaturas presentes. Ao fim da cena, ele vai embora.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 228, p. 14",
+  "ativacao": {
+   "execucao": "passive",
+   "custo": 0,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "geral",
+  "subtipo": "Parceiros",
+  "chatFlavor": "",
+  "origin": "",
+  "tags": [],
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_id": "mpyuZkgb2a2IRPeY",
+ "folder": "6ArYf3GE43XF93kz",
+ "sort": 0,
+ "_key": "!items!mpyuZkgb2a2IRPeY"
+}

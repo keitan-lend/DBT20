@@ -1,0 +1,11 @@
+{
+  "name": "dbt20",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "pack": "node scripts/pack.mjs"
+  },
+  "devDependencies": {
+    "@foundryvtt/foundryvtt-cli": "3.0.5"
+  }
+}

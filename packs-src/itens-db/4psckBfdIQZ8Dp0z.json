@@ -1,0 +1,52 @@
+{
+ "name": "Guaxininjas (Parceiro)",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+ "effects": [],
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>Parceiro capanga especial. Uma vez por aventura, gaste uma ação de movimento e 2 PM para chamar 1d4+1 guaxininjas em espaços desocupados em alcance curto.</p><p>Deslocamento 9m, Defesa 17, dano 1d4 de corte, Ataque Furtivo +1d6. Somem ao morrer ou no fim da cena (capangas: Heróis de Arton, p. 240).</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 228, p. 21",
+  "ativacao": {
+   "execucao": "passive",
+   "custo": 0,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "geral",
+  "subtipo": "Parceiros",
+  "chatFlavor": "",
+  "origin": "",
+  "tags": [],
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_id": "4psckBfdIQZ8Dp0z",
+ "folder": "6ArYf3GE43XF93kz",
+ "sort": 0,
+ "_key": "!items!4psckBfdIQZ8Dp0z"
+}

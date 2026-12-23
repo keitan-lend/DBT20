@@ -1,0 +1,5 @@
+node_modules/
+packs/
+*.pdf
+*.zip
+tmp.json

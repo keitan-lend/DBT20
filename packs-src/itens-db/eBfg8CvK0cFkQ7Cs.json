@@ -1,0 +1,135 @@
+{
+ "_id": "eBfg8CvK0cFkQ7Cs",
+ "name": "Arma Silente (Lança montada)",
+ "type": "arma",
+ "img": "systems/tormenta20/icons/itens/equipamentos/lanca-montada.webp",
+ "effects": [],
+ "folder": "SURHGKjvhNQ1oPf5",
+ "sort": 800000,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>Arma específica menor: certeira, equilibrada, formidável, de adamante.</p><p>+5 em Conhecimento, Guerra e Nobreza em testes para perpetuar a guerra.</p><p><em>Aplique material e encantos arrastando-os do compêndio de efeitos do sistema.</em></p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 228, p. 23",
+  "equipado": 0,
+  "equipado2": {
+   "slot": 0,
+   "type": "hand"
+  },
+  "carregado": true,
+  "peso": 6,
+  "espacos": 2,
+  "qtd": 1,
+  "preco": 31000,
+  "pv": {
+   "value": 0,
+   "max": 0
+  },
+  "rd": 0,
+  "rolls": [
+   {
+    "name": "Ataque",
+    "key": "ataque0",
+    "type": "ataque",
+    "parts": [
+     [
+      "1d20",
+      "",
+      ""
+     ],
+     [
+      "luta",
+      "",
+      ""
+     ],
+     [
+      "0",
+      "",
+      ""
+     ]
+    ],
+    "adaptavel": "",
+    "versatil": ""
+   },
+   {
+    "name": "Dano",
+    "key": "dano1",
+    "type": "dano",
+    "parts": [
+     [
+      "1d8",
+      "perfuracao",
+      ""
+     ],
+     [
+      "@for",
+      "",
+      ""
+     ]
+    ],
+    "versatil": "",
+    "adaptavel": ""
+   }
+  ],
+  "criticoM": 20,
+  "criticoX": 3,
+  "alcance": "",
+  "tipoUso": "sim",
+  "propriedades": {
+   "ada": false,
+   "agi": false,
+   "alo": false,
+   "dup": false,
+   "ver": false,
+   "adaptavel": false,
+   "agil": false,
+   "alongada": false,
+   "arremesso": false,
+   "ataqueDistancia": false,
+   "duasMaos": true,
+   "dupla": false,
+   "leve": false,
+   "municao": false,
+   "versatil": false,
+   "des": false
+  },
+  "ativacao": {
+   "custo": null,
+   "condicao": "",
+   "execucao": "",
+   "qtd": "",
+   "special": ""
+  },
+  "chatFlavor": "",
+  "consume": {
+   "type": "",
+   "target": "",
+   "amount": null,
+   "mpMultiplier": false
+  },
+  "origin": "",
+  "tags": [],
+  "chatGif": "",
+  "upgrades": {
+   "melhoria1": "",
+   "melhoria2": "",
+   "melhoria3": "",
+   "melhoria4": "",
+   "material": "",
+   "encanto1": "",
+   "encanto2": "",
+   "encanto3": ""
+  },
+  "ataques": 0,
+  "proficiencia": "marcial",
+  "proposito": "corpo-a-corpo",
+  "empunhadura": "duas",
+  "size": "normal",
+  "rolltags": [],
+  "automationtags": [],
+  "enableAutoUpgrades": true
+ },
+ "_key": "!items!eBfg8CvK0cFkQ7Cs"
+}

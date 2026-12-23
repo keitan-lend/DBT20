@@ -1,0 +1,85 @@
+{
+ "_id": "gqfrBdvidCMFUMyz",
+ "name": "Certificado de Conclusão",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [
+  {
+   "_id": "5GBl1v8KDaL7Hupo",
+   "name": "Certificado de Conclusão (+1 PM)",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": true,
+   "disabled": false,
+   "system": {
+    "changes": [
+     {
+      "key": "system.attributes.pm.bonus.total",
+      "value": 1,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     }
+    ],
+    "onuse": false,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 0,
+     "names": [],
+     "types": []
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!gqfrBdvidCMFUMyz.5GBl1v8KDaL7Hupo"
+  }
+ ],
+ "folder": "5n1Ytl1mpiejKh1o",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p><strong>Pré-requisito:</strong> passar um mês estudando na Caravana das Três Chamas (única forma de obter).</p><p>Você recebe +1 PM e pode lançar uma magia à escolha (Inteligência): Alarme, Aviso, Criar Elementos ou Luz, sem aprimoramentos.</p><p>Se aprender essa magia de novo, o custo diminui em 1 PM e você pode aplicar aprimoramentos.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 228, p. 13",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "geral",
+  "subtipo": "Destino",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!gqfrBdvidCMFUMyz"
+}

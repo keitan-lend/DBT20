@@ -1,0 +1,52 @@
+{
+ "name": "Allihennali (Parceiro)",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+ "effects": [],
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p><strong>Iniciante:</strong> uma vez por rodada, gaste 1 PM para curar 2d6 PV de uma criatura em alcance curto.</p><p><strong>Veterano:</strong> também reduz em 2 PM o custo de magias que geram efeitos mágicos de cura.</p><p><strong>Mestre:</strong> também pode gastar 3 PM para curar 6d6 PV.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 228, p. 19",
+  "ativacao": {
+   "execucao": "passive",
+   "custo": 0,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "geral",
+  "subtipo": "Parceiros",
+  "chatFlavor": "",
+  "origin": "",
+  "tags": [],
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_id": "mExa5JQs4ewyKJWw",
+ "folder": "6ArYf3GE43XF93kz",
+ "sort": 0,
+ "_key": "!items!mExa5JQs4ewyKJWw"
+}

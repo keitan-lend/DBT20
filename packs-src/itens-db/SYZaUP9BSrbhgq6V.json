@@ -1,0 +1,138 @@
+{
+ "_id": "SYZaUP9BSrbhgq6V",
+ "name": "Arco dos Arautos",
+ "type": "arma",
+ "img": "systems/tormenta20/icons/itens/equipamentos/arco-longo.webp",
+ "effects": [],
+ "folder": "6lrG50HaeDMEtwrL",
+ "sort": 300000,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>Arma específica média: arco longo cruel preciso caçador.</p><p>Você recebe Marca da Presa (caçador), usável só com esta arma. Se já a possui, o custo com esta arma diminui em 1 PM.</p><p><em>Aplique os encantos arrastando-os do compêndio de efeitos do sistema.</em></p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 228, p. 12",
+  "equipado": 0,
+  "equipado2": {
+   "slot": 0,
+   "type": "hand"
+  },
+  "carregado": true,
+  "peso": 1.5,
+  "espacos": 2,
+  "qtd": 1,
+  "preco": 39100,
+  "pv": {
+   "value": 0,
+   "max": 0
+  },
+  "rd": 0,
+  "rolls": [
+   {
+    "name": "Ataque",
+    "key": "ataque0",
+    "type": "ataque",
+    "parts": [
+     [
+      "1d20",
+      "",
+      ""
+     ],
+     [
+      "pont",
+      "",
+      ""
+     ],
+     [
+      "0",
+      "",
+      ""
+     ]
+    ],
+    "adaptavel": "",
+    "versatil": ""
+   },
+   {
+    "name": "Dano",
+    "key": "dano1",
+    "type": "dano",
+    "parts": [
+     [
+      "1d8",
+      "perfuracao",
+      ""
+     ],
+     [
+      "@for",
+      "",
+      ""
+     ]
+    ],
+    "versatil": "",
+    "adaptavel": ""
+   }
+  ],
+  "criticoM": 20,
+  "criticoX": 3,
+  "alcance": "medium",
+  "tipoUso": "sim",
+  "propriedades": {
+   "ada": false,
+   "agi": false,
+   "alo": false,
+   "arr": false,
+   "dst": true,
+   "dup": false,
+   "mun": true,
+   "ver": false,
+   "adaptavel": false,
+   "agil": false,
+   "alongada": false,
+   "arremesso": false,
+   "ataqueDistancia": true,
+   "duasMaos": true,
+   "dupla": false,
+   "leve": false,
+   "municao": true,
+   "versatil": false,
+   "des": false
+  },
+  "ativacao": {
+   "custo": null,
+   "condicao": "",
+   "execucao": "",
+   "qtd": "",
+   "special": ""
+  },
+  "chatFlavor": "",
+  "consume": {
+   "type": "ammo",
+   "target": "",
+   "amount": null,
+   "mpMultiplier": false
+  },
+  "proposito": "disparo",
+  "origin": "",
+  "tags": [],
+  "chatGif": "",
+  "upgrades": {
+   "melhoria1": "",
+   "melhoria2": "",
+   "melhoria3": "",
+   "melhoria4": "",
+   "material": "",
+   "encanto1": "",
+   "encanto2": "",
+   "encanto3": ""
+  },
+  "ataques": 0,
+  "proficiencia": "marcial",
+  "empunhadura": "duas",
+  "size": "normal",
+  "rolltags": [],
+  "automationtags": [],
+  "enableAutoUpgrades": true
+ },
+ "_key": "!items!SYZaUP9BSrbhgq6V"
+}

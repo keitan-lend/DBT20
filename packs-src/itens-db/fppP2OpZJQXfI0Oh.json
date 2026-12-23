@@ -1,0 +1,80 @@
+{
+ "name": "Bomba de Tinta",
+ "type": "consumivel",
+ "img": "systems/tormenta20/icons/itens/gerais/couro-de-dragao.webp",
+ "system": {
+  "description": {
+   "value": "<p>Preparado alquímico. Segue as regras da bomba (Tormenta20, p. 180), mas não causa dano.</p><p>Cria uma esfera de 6m de raio com o efeito de Área Escorregadia até o fim da cena.</p><p>Quem estiver na área na explosão também fica lento (Reflexos CD Des evita). Uma ação de movimento e um teste de Força (CD Des) recuperam da condição.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 228, p. 31",
+  "carregado": true,
+  "peso": 0,
+  "espacos": 1,
+  "qtd": 1,
+  "preco": 35,
+  "pv": {
+   "value": 0,
+   "max": 0
+  },
+  "rd": 0,
+  "ativacao": {
+   "execucao": "",
+   "custo": 0,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "consume": {
+   "type": "",
+   "target": "",
+   "amount": null,
+   "mpMultiplier": false
+  },
+  "efeito": "",
+  "alcance": "none",
+  "alvo": "",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "alchemy",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "subtipo": "",
+  "chatGif": "",
+  "upgrades": {
+   "melhoria1": "",
+   "melhoria2": "",
+   "melhoria3": "",
+   "melhoria4": "",
+   "material": "",
+   "encanto1": "",
+   "encanto2": "",
+   "encanto3": ""
+  },
+  "rolltags": [],
+  "automationtags": [],
+  "enableAutoUpgrades": true
+ },
+ "effects": [],
+ "flags": {},
+ "_id": "fppP2OpZJQXfI0Oh",
+ "folder": "8Qn0BMXt3XOcctLo",
+ "sort": 300000,
+ "_key": "!items!fppP2OpZJQXfI0Oh"
+}

@@ -1,0 +1,64 @@
+{
+ "_id": "RqTd99Fp1yAE81ME",
+ "name": "Bilhete de Valluk Delsori",
+ "type": "equipamento",
+ "img": "systems/tormenta20/icons/itens/itens-magicos/anel-refletor.webp",
+ "effects": [],
+ "folder": "6lrG50HaeDMEtwrL",
+ "sort": 1100000,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>Item mágico de uso único, obtido ao assistir cinco apresentações seguidas da companhia.</p><p>Ao rasgar o bilhete, você assume a aparência de uma grande figura de Arton, com um detalhe diferente do original. Funciona como Disfarce Ilusório com o aprimoramento de +20 em Enganação e duração de 1 dia.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 228, p. 16",
+  "equipado": false,
+  "equipado2": {
+   "slot": 0,
+   "type": "body"
+  },
+  "carregado": true,
+  "peso": 0,
+  "espacos": 1,
+  "qtd": 1,
+  "preco": 300,
+  "pv": {
+   "value": 0,
+   "max": 0
+  },
+  "rd": 0,
+  "tipo": "acessorio",
+  "armadura": {
+   "value": 0,
+   "penalidade": 0,
+   "maxAtr": 0
+  },
+  "rolls": [],
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "ativacao": {
+   "custo": 0,
+   "condicao": "",
+   "execucao": "",
+   "qtd": "",
+   "special": ""
+  },
+  "upgrades": {
+   "melhoria1": "",
+   "melhoria2": "",
+   "melhoria3": "",
+   "melhoria4": "",
+   "material": "",
+   "encanto1": "",
+   "encanto2": "",
+   "encanto3": ""
+  },
+  "rolltags": [],
+  "automationtags": [],
+  "enableAutoUpgrades": true
+ },
+ "_key": "!items!RqTd99Fp1yAE81ME"
+}

@@ -1,0 +1,104 @@
+{
+ "_id": "D5cHUPzatA2dM5AV",
+ "name": "Máscara do Sol Dourado",
+ "type": "equipamento",
+ "img": "systems/tormenta20/icons/itens/itens-magicos/anel-refletor.webp",
+ "effects": [
+  {
+   "_id": "3chiCb5w4nHmm1co",
+   "name": "Máscara do Sol Dourado",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": true,
+   "disabled": false,
+   "system": {
+    "changes": [
+     {
+      "key": "system.pericias.ladi.bonus",
+      "value": 10,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     },
+     {
+      "key": "system.pericias.furt.bonus",
+      "value": -2,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     }
+    ],
+    "onuse": false,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 0,
+     "names": [],
+     "types": []
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!D5cHUPzatA2dM5AV.3chiCb5w4nHmm1co"
+  }
+ ],
+ "folder": "6lrG50HaeDMEtwrL",
+ "sort": 1100000,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>Acessório menor. Enquanto seguir as Obrigações &amp; Restrições de Azgher, você recebe +10 em Ladinagem.</p><p>A máscara é chamativa: −2 em Furtividade.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 228, p. 17",
+  "equipado": false,
+  "equipado2": {
+   "slot": 0,
+   "type": "body"
+  },
+  "carregado": true,
+  "peso": 0,
+  "espacos": 1,
+  "qtd": 1,
+  "preco": 9000,
+  "pv": {
+   "value": 0,
+   "max": 0
+  },
+  "rd": 0,
+  "tipo": "acessorio",
+  "armadura": {
+   "value": 0,
+   "penalidade": 0,
+   "maxAtr": 0
+  },
+  "rolls": [],
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "ativacao": {
+   "custo": 0,
+   "condicao": "",
+   "execucao": "",
+   "qtd": "",
+   "special": ""
+  },
+  "upgrades": {
+   "melhoria1": "",
+   "melhoria2": "",
+   "melhoria3": "",
+   "melhoria4": "",
+   "material": "",
+   "encanto1": "",
+   "encanto2": "",
+   "encanto3": ""
+  },
+  "rolltags": [],
+  "automationtags": [],
+  "enableAutoUpgrades": true
+ },
+ "_key": "!items!D5cHUPzatA2dM5AV"
+}

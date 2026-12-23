@@ -1,0 +1,92 @@
+{
+ "_id": "RWfqDbPbG5IpXSE0",
+ "name": "Memorizar Conhecimento",
+ "type": "magia",
+ "img": "systems/tormenta20/icons/magias/resistencia-a-energia.webp",
+ "effects": [
+  {
+   "_id": "xW0vQ4SSzVpo4MGp",
+   "name": "Memorizar Conhecimento (+10)",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": false,
+   "disabled": true,
+   "system": {
+    "changes": [],
+    "onuse": true,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 3,
+     "names": [],
+     "types": [
+      "self"
+     ]
+    }
+   },
+   "description": "<p>Muda o bônus em testes para +10. Requer 4º círculo.</p>",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!RWfqDbPbG5IpXSE0.xW0vQ4SSzVpo4MGp"
+  }
+ ],
+ "folder": "FpJgJbYAuC6gZPOp",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>Universal 2 (adivinhação). Execução padrão; alcance pessoal; alvo você; duração permanente até ser descarregada.</p><p>Grava na mente os detalhes de uma cena: +5 em testes ligados a informações dela (o mestre decide se o bônus se aplica).</p><p>Máximo de memórias: 1 por patamar + atributo-chave. No limite, é preciso esquecer uma antes de gravar outra.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 228, p. 24",
+  "ativacao": {
+   "execucao": "action",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "perm",
+   "special": "até ser descarregada"
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "consume": {
+   "type": "",
+   "target": "",
+   "amount": null,
+   "mpMultiplier": false
+  },
+  "efeito": "",
+  "alcance": "self",
+  "alvo": "você",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "int",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "uni",
+  "circulo": 2,
+  "preparada": false,
+  "escola": "adv",
+  "chatFlavor": "",
+  "origin": "",
+  "tags": [],
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": [],
+  "equipado2": {
+   "slot": 0,
+   "type": ""
+  }
+ },
+ "_key": "!items!RWfqDbPbG5IpXSE0"
+}

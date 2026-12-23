@@ -1,0 +1,52 @@
+{
+ "_id": "r8K7ePi3uldGSXnq",
+ "name": "Percepção de Masmorra",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [],
+ "folder": "5n1Ytl1mpiejKh1o",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>Poder concedido de Hyninn. Uma vez por cena, sucesso automático em um teste de Investigação para encontrar armadilhas no subterrâneo ou em masmorras.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 228, p. 26",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "concedido",
+  "subtipo": "Trapaça",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!r8K7ePi3uldGSXnq"
+}
