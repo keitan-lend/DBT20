@@ -1,0 +1,92 @@
+{
+ "_id": "wYaJUXvntwufG63M",
+ "name": "Nômade Ferani",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [
+  {
+   "_id": "SY5T9hCfh3fEi1NE",
+   "name": "Nômade Ferani",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": true,
+   "disabled": false,
+   "system": {
+    "changes": [
+     {
+      "key": "system.pericias.fort.outros",
+      "value": 2,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     },
+     {
+      "key": "system.pericias.furt.outros",
+      "value": 2,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     }
+    ],
+    "onuse": false,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 0,
+     "names": [],
+     "types": []
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!wYaJUXvntwufG63M.SY5T9hCfh3fEi1NE"
+  }
+ ],
+ "folder": "5CkNYtKfnGL7VHRB",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>Origem regional de Halak-Tûr. Se já for treinado em uma perícia concedida, treine outra perícia de classe.</p><p><strong>Benefício:</strong> +2 em Fortitude e Furtividade e no dano contra desprevenidos. Atravessa terreno difícil sem perder deslocamento (se já puder, +3m de deslocamento).</p><p><strong>Itens:</strong> lança, manto camuflado (deserto), 10 rações de viagem.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 231, p. 17",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "origem",
+  "subtipo": "Nômade Ferani",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!wYaJUXvntwufG63M"
+}

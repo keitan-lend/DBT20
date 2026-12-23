@@ -1,0 +1,77 @@
+{
+ "_id": "R4JZQaWoC3rzBTOa",
+ "name": "Proteção da Terra",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [
+  {
+   "_id": "aRvUtUwD5SvDcdwS",
+   "name": "Proteção da Terra",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": false,
+   "disabled": true,
+   "system": {
+    "changes": [],
+    "onuse": true,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 1,
+     "names": [],
+     "types": []
+    }
+   },
+   "description": "<p>Reduz o dano em 5.</p>",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!R4JZQaWoC3rzBTOa.aRvUtUwD5SvDcdwS"
+  }
+ ],
+ "folder": "QftSZdqPErAHXtMb",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>Ao sofrer dano em contato com terra ou pedra, gaste 1 PM para reduzi-lo em 5.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 231, p. 29",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "racial",
+  "subtipo": "Sahiri",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!R4JZQaWoC3rzBTOa"
+}

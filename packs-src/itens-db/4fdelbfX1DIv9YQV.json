@@ -1,0 +1,223 @@
+{
+ "_id": "4fdelbfX1DIv9YQV",
+ "name": "Dança da Areia",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [
+  {
+   "_id": "xQkS3piRUZ6LDzmh",
+   "name": "Dança da Areia +1d4 (1 PM)",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": false,
+   "disabled": true,
+   "system": {
+    "changes": [
+     {
+      "key": "dano",
+      "value": "1d4",
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     }
+    ],
+    "onuse": true,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 1,
+     "names": [],
+     "types": [
+      "damage"
+     ]
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!4fdelbfX1DIv9YQV.xQkS3piRUZ6LDzmh"
+  },
+  {
+   "_id": "fGuFTXZzTt7jro11",
+   "name": "Dança da Areia +1d6 (2 PM)",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": false,
+   "disabled": true,
+   "system": {
+    "changes": [
+     {
+      "key": "dano",
+      "value": "1d6",
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     }
+    ],
+    "onuse": true,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 2,
+     "names": [],
+     "types": [
+      "damage"
+     ]
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!4fdelbfX1DIv9YQV.fGuFTXZzTt7jro11"
+  },
+  {
+   "_id": "5qrTyn37tPTPBqv7",
+   "name": "Dança da Areia +1d8 (3 PM)",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": false,
+   "disabled": true,
+   "system": {
+    "changes": [
+     {
+      "key": "dano",
+      "value": "1d8",
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     }
+    ],
+    "onuse": true,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 3,
+     "names": [],
+     "types": [
+      "damage"
+     ]
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!4fdelbfX1DIv9YQV.5qrTyn37tPTPBqv7"
+  },
+  {
+   "_id": "VlhAAAfThUzkKtAR",
+   "name": "Dança da Areia +1d10 (4 PM)",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": false,
+   "disabled": true,
+   "system": {
+    "changes": [
+     {
+      "key": "dano",
+      "value": "1d10",
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     }
+    ],
+    "onuse": true,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 4,
+     "names": [],
+     "types": [
+      "damage"
+     ]
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!4fdelbfX1DIv9YQV.VlhAAAfThUzkKtAR"
+  },
+  {
+   "_id": "fuJpHqcKQiOSMl64",
+   "name": "Dança da Areia +1d12 (5 PM)",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": false,
+   "disabled": true,
+   "system": {
+    "changes": [
+     {
+      "key": "dano",
+      "value": "1d12",
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     }
+    ],
+    "onuse": true,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 5,
+     "names": [],
+     "types": [
+      "damage"
+     ]
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!4fdelbfX1DIv9YQV.fuJpHqcKQiOSMl64"
+  }
+ ],
+ "folder": "xJOrIWMhbNgLUvoF",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>Gaste 1 PM para dançar: +1d4 no dano com armas contra alvos em alcance curto. A cada quatro níveis, pode gastar +1 PM para subir o dado em um passo.</p><p>Termina no fim da cena ou se passar uma rodada sem percorrer 6m sem repetir espaço. Não funciona com armadura pesada nem imóvel.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 231, p. 13",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "ability",
+  "subtipo": "Miragem (Oficial)",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!4fdelbfX1DIv9YQV"
+}

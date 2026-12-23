@@ -1,0 +1,79 @@
+{
+ "_id": "ScbzEAO1PC1EEbbV",
+ "name": "Passo Duplo",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [
+  {
+   "_id": "fGaQQkLbIHq8uGNd",
+   "name": "Passo Duplo",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": false,
+   "disabled": true,
+   "system": {
+    "changes": [],
+    "onuse": true,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 2,
+     "names": [],
+     "types": [
+      "attack"
+     ]
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!ScbzEAO1PC1EEbbV.fGaQQkLbIHq8uGNd"
+  }
+ ],
+ "folder": "xJOrIWMhbNgLUvoF",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p><strong>Pré-requisito:</strong> Dança da Areia ou Escaramuça, 5º nível de caçador.</p><p>Uma vez por rodada, durante uma delas, ao agredir corpo a corpo com arma leve, gaste 2 PM para um ataque adicional.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 231, p. 14",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "classe",
+  "subtipo": "Miragem (Oficial)",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!ScbzEAO1PC1EEbbV"
+}

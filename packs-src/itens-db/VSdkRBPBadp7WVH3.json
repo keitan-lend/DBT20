@@ -1,0 +1,77 @@
+{
+ "_id": "VSdkRBPBadp7WVH3",
+ "name": "Cortina de Poeira",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [
+  {
+   "_id": "20CvAj7hu1ILCkJi",
+   "name": "Cortina de Poeira",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": false,
+   "disabled": true,
+   "system": {
+    "changes": [],
+    "onuse": true,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 3,
+     "names": [],
+     "types": []
+    }
+   },
+   "description": "<p>Camuflagem leve durante a dança.</p>",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!VSdkRBPBadp7WVH3.20CvAj7hu1ILCkJi"
+  }
+ ],
+ "folder": "xJOrIWMhbNgLUvoF",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>7º nível. Ao usar Dança da Areia, gaste +3 PM para ter camuflagem leve enquanto a dança durar.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 231, p. 14",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "ability",
+  "subtipo": "Miragem (Oficial)",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!VSdkRBPBadp7WVH3"
+}

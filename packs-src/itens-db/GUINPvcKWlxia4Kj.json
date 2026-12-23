@@ -1,0 +1,52 @@
+{
+ "_id": "GUINPvcKWlxia4Kj",
+ "name": "Canção da Pedra",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [],
+ "folder": "309WPro5MAMuySS3",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>Poder concedido de Allihanna e Megalokk. Apenas druidas.</p><p>Use Religião no lugar de Ofício em testes sobre grandes estruturas de pedra (veículos e construções) e no lugar de Pilotagem para conduzir veículos de pedra.</p><p>Aprende Transmutar Objetos (só objetos de pedra) e, se lançar magias divinas de 3º círculo, Controlar Terra. Se já as conhecer, o custo diminui em 1 PM.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 231, p. 12",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "concedido",
+  "subtipo": "Natureza",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!GUINPvcKWlxia4Kj"
+}

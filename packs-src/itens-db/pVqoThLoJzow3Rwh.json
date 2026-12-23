@@ -1,0 +1,56 @@
+{
+ "name": "Sahiri",
+ "type": "race",
+ "img": "systems/tormenta20/icons/racas/dahllan.webp",
+ "system": {
+  "description": {
+   "value": "<p>Variante de dahllan, filha de anshira. Use as habilidades de dahllan, trocando Amiga das Plantas e Armadura de Allihanna por Animar Rochas e Proteção da Terra.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 231, p. 29",
+  "origin": "",
+  "tags": [],
+  "rolltags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "atributos": {
+   "for": 0,
+   "des": 1,
+   "con": 0,
+   "int": -1,
+   "sab": 2,
+   "car": 0
+  },
+  "atributosDinamicos": {
+   "value": [],
+   "description": "+1 em Três Atributos Diferentes"
+  },
+  "grants": [
+   {
+    "title": "",
+    "desc": "",
+    "type": "multi",
+    "choices": [
+     {
+      "uuid": "Compendium.tormenta20.poderes.Item.CqQidKBaMloCcYbp"
+     },
+     {
+      "uuid": "Compendium.dragao-brasil-t20.itens-db.Item.J8H443suZ2OZNF33"
+     },
+     {
+      "uuid": "Compendium.dragao-brasil-t20.itens-db.Item.R4JZQaWoC3rzBTOa"
+     }
+    ]
+   }
+  ],
+  "automationtags": [],
+  "skills": [],
+  "rolls": []
+ },
+ "effects": [],
+ "folder": "QftSZdqPErAHXtMb",
+ "flags": {},
+ "_id": "pVqoThLoJzow3Rwh",
+ "sort": 1800000,
+ "_key": "!items!pVqoThLoJzow3Rwh"
+}

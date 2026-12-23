@@ -1,0 +1,33 @@
+{
+ "_id": "CQK07kTK9BTVMSWJ",
+ "name": "Miragem (Oficial)",
+ "type": "classe",
+ "img": "systems/tormenta20/icons/classes/cacador.webp",
+ "effects": [],
+ "folder": "xJOrIWMhbNgLUvoF",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>Classe variante de caçador. PV como o caçador; 3 PM por nível; proficiências do caçador.</p><p><strong>Perícias:</strong> Luta ou Pontaria, Sobrevivência, mais 4 entre Acrobacia, Atletismo, Fortitude, Furtividade, Guerra, Iniciativa, Intimidação, Luta, Ofício, Percepção, Pontaria e Reflexos.</p><p><strong>Níveis:</strong> 1º Dança da Areia +1d4 e Rastreador; 2º Poder de caçador (e em todos os seguintes); 3º Explorador; 5º Caminho do Explorador e Dança +1d6; 7º Cortina de Poeira; 9º Dança +1d8 e Passo do Deserto; 13º Dança +1d10; 17º Dança +1d12; 20º Mestre do Deserto.</p><p>Rastreador, Explorador, Caminho do Explorador e os poderes de caçador vêm da classe Caçador (não pode escolher Escaramuça nem Escaramuça Superior).</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 231, p. 13",
+  "niveis": 1,
+  "pvPorNivel": 4,
+  "pmPorNivel": 3,
+  "inicial": false,
+  "rolls": [],
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "pericias": {
+   "numero": 4,
+   "inatas": "Luta (For) ou Pontaria (Des), Sobrevivência, mais 4 à sua escolha."
+  },
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!CQK07kTK9BTVMSWJ"
+}

@@ -1,0 +1,2005 @@
+{
+ "_id": "vwBia3OnJkgOsxsn",
+ "name": "Mestre do Pesadelo",
+ "type": "npc",
+ "img": "systems/tormenta20/icons/ameacas/lobo-crocodilo.png",
+ "items": [
+  {
+   "folder": null,
+   "name": "Mordida",
+   "type": "arma",
+   "img": "icons/creatures/abilities/mouth-teeth-long-red.webp",
+   "system": {
+    "description": {
+     "value": "<section class=\"secret\">Mordida</section>",
+     "unidentified": ""
+    },
+    "equipado": 0,
+    "equipado2": {
+     "slot": 0,
+     "type": "hand"
+    },
+    "carregado": true,
+    "peso": 0,
+    "espacos": 0,
+    "qtd": 0,
+    "preco": 0,
+    "pv": {
+     "value": 0,
+     "max": 0
+    },
+    "rd": 0,
+    "rolls": [
+     {
+      "name": "Ataque",
+      "key": "ataque0",
+      "type": "ataque",
+      "parts": [
+       [
+        "1d20",
+        "",
+        ""
+       ],
+       [
+        "luta",
+        "",
+        ""
+       ],
+       [
+        "0",
+        "",
+        ""
+       ]
+      ],
+      "versatil": "",
+      "adaptavel": ""
+     },
+     {
+      "name": "Dano",
+      "key": "dano1",
+      "type": "dano",
+      "parts": [
+       [
+        "4d8+20",
+        "perfuracao",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ]
+      ],
+      "versatil": "",
+      "adaptavel": ""
+     }
+    ],
+    "criticoM": 20,
+    "criticoX": 2,
+    "alcance": "",
+    "tipoUso": "sim",
+    "propriedades": {
+     "ada": false,
+     "agi": false,
+     "alo": false,
+     "arr": false,
+     "dst": false,
+     "dms": false,
+     "dup": false,
+     "lev": false,
+     "mun": false,
+     "ver": false,
+     "des": false,
+     "hib": false
+    },
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "ativacao": {
+     "custo": null,
+     "condicao": "",
+     "execucao": "",
+     "qtd": "",
+     "special": ""
+    },
+    "consume": {
+     "amount": null,
+     "mpMultiplier": false,
+     "type": "",
+     "target": ""
+    },
+    "chatGif": "",
+    "upgrades": {
+     "melhoria1": "",
+     "melhoria2": "",
+     "melhoria3": "",
+     "melhoria4": "",
+     "material": "",
+     "encanto1": "",
+     "encanto2": "",
+     "encanto3": ""
+    },
+    "proficiencia": "natural",
+    "proposito": "corpo-a-corpo",
+    "empunhadura": "leve",
+    "size": "normal",
+    "ataques": 0,
+    "rolltags": [],
+    "automationtags": [],
+    "enableAutoUpgrades": true
+   },
+   "effects": [],
+   "sort": 0,
+   "flags": {},
+   "_id": "uWV0RSFhG81fkCti",
+   "_key": "!actors.items!vwBia3OnJkgOsxsn.uWV0RSFhG81fkCti"
+  },
+  {
+   "folder": null,
+   "name": "Garra",
+   "type": "arma",
+   "img": "icons/creatures/abilities/mouth-teeth-long-red.webp",
+   "system": {
+    "description": {
+     "value": "<section class=\"secret\">Mordida</section>",
+     "unidentified": ""
+    },
+    "equipado": 0,
+    "equipado2": {
+     "slot": 0,
+     "type": "hand"
+    },
+    "carregado": true,
+    "peso": 0,
+    "espacos": 0,
+    "qtd": 0,
+    "preco": 0,
+    "pv": {
+     "value": 0,
+     "max": 0
+    },
+    "rd": 0,
+    "rolls": [
+     {
+      "name": "Ataque",
+      "key": "ataque0",
+      "type": "ataque",
+      "parts": [
+       [
+        "1d20",
+        "",
+        ""
+       ],
+       [
+        "luta",
+        "",
+        ""
+       ],
+       [
+        "0",
+        "",
+        ""
+       ]
+      ],
+      "versatil": "",
+      "adaptavel": ""
+     },
+     {
+      "name": "Dano",
+      "key": "dano1",
+      "type": "dano",
+      "parts": [
+       [
+        "2d8+10",
+        "corte",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ]
+      ],
+      "versatil": "",
+      "adaptavel": ""
+     }
+    ],
+    "criticoM": 20,
+    "criticoX": 2,
+    "alcance": "",
+    "tipoUso": "sim",
+    "propriedades": {
+     "ada": false,
+     "agi": false,
+     "alo": false,
+     "arr": false,
+     "dst": false,
+     "dms": false,
+     "dup": false,
+     "lev": false,
+     "mun": false,
+     "ver": false,
+     "des": false,
+     "hib": false
+    },
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "ativacao": {
+     "custo": null,
+     "condicao": "",
+     "execucao": "",
+     "qtd": "",
+     "special": ""
+    },
+    "consume": {
+     "amount": null,
+     "mpMultiplier": false,
+     "type": "",
+     "target": ""
+    },
+    "chatGif": "",
+    "upgrades": {
+     "melhoria1": "",
+     "melhoria2": "",
+     "melhoria3": "",
+     "melhoria4": "",
+     "material": "",
+     "encanto1": "",
+     "encanto2": "",
+     "encanto3": ""
+    },
+    "proficiencia": "natural",
+    "proposito": "corpo-a-corpo",
+    "empunhadura": "leve",
+    "size": "normal",
+    "ataques": 0,
+    "rolltags": [],
+    "automationtags": [],
+    "enableAutoUpgrades": true
+   },
+   "effects": [],
+   "sort": 0,
+   "flags": {},
+   "_id": "9l9WrDgGoJkBw14y",
+   "_key": "!actors.items!vwBia3OnJkgOsxsn.9l9WrDgGoJkBw14y"
+  },
+  {
+   "folder": null,
+   "name": "Cauda-espinho",
+   "type": "arma",
+   "img": "icons/creatures/abilities/mouth-teeth-long-red.webp",
+   "system": {
+    "description": {
+     "value": "<section class=\"secret\">Mordida</section>",
+     "unidentified": ""
+    },
+    "equipado": 0,
+    "equipado2": {
+     "slot": 0,
+     "type": "hand"
+    },
+    "carregado": true,
+    "peso": 0,
+    "espacos": 0,
+    "qtd": 0,
+    "preco": 0,
+    "pv": {
+     "value": 0,
+     "max": 0
+    },
+    "rd": 0,
+    "rolls": [
+     {
+      "name": "Ataque",
+      "key": "ataque0",
+      "type": "ataque",
+      "parts": [
+       [
+        "1d20",
+        "",
+        ""
+       ],
+       [
+        "luta",
+        "",
+        ""
+       ],
+       [
+        "0",
+        "",
+        ""
+       ]
+      ],
+      "versatil": "",
+      "adaptavel": ""
+     },
+     {
+      "name": "Dano",
+      "key": "dano1",
+      "type": "dano",
+      "parts": [
+       [
+        "3d4+20",
+        "perfuracao",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ]
+      ],
+      "versatil": "",
+      "adaptavel": ""
+     }
+    ],
+    "criticoM": 20,
+    "criticoX": 2,
+    "alcance": "",
+    "tipoUso": "sim",
+    "propriedades": {
+     "ada": false,
+     "agi": false,
+     "alo": false,
+     "arr": false,
+     "dst": false,
+     "dms": false,
+     "dup": false,
+     "lev": false,
+     "mun": false,
+     "ver": false,
+     "des": false,
+     "hib": false
+    },
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "ativacao": {
+     "custo": null,
+     "condicao": "",
+     "execucao": "",
+     "qtd": "",
+     "special": ""
+    },
+    "consume": {
+     "amount": null,
+     "mpMultiplier": false,
+     "type": "",
+     "target": ""
+    },
+    "chatGif": "",
+    "upgrades": {
+     "melhoria1": "",
+     "melhoria2": "",
+     "melhoria3": "",
+     "melhoria4": "",
+     "material": "",
+     "encanto1": "",
+     "encanto2": "",
+     "encanto3": ""
+    },
+    "proficiencia": "natural",
+    "proposito": "corpo-a-corpo",
+    "empunhadura": "leve",
+    "size": "normal",
+    "ataques": 0,
+    "rolltags": [],
+    "automationtags": [],
+    "enableAutoUpgrades": true
+   },
+   "effects": [],
+   "sort": 0,
+   "flags": {},
+   "_id": "U5o0CnIdHWtQSPGt",
+   "_key": "!actors.items!vwBia3OnJkgOsxsn.U5o0CnIdHWtQSPGt"
+  },
+  {
+   "folder": null,
+   "name": "Cauda-ferrão",
+   "type": "arma",
+   "img": "icons/creatures/abilities/mouth-teeth-long-red.webp",
+   "system": {
+    "description": {
+     "value": "<section class=\"secret\">Mordida</section>",
+     "unidentified": ""
+    },
+    "equipado": 0,
+    "equipado2": {
+     "slot": 0,
+     "type": "hand"
+    },
+    "carregado": true,
+    "peso": 0,
+    "espacos": 0,
+    "qtd": 0,
+    "preco": 0,
+    "pv": {
+     "value": 0,
+     "max": 0
+    },
+    "rd": 0,
+    "rolls": [
+     {
+      "name": "Ataque",
+      "key": "ataque0",
+      "type": "ataque",
+      "parts": [
+       [
+        "1d20",
+        "",
+        ""
+       ],
+       [
+        "luta",
+        "",
+        ""
+       ],
+       [
+        "0",
+        "",
+        ""
+       ]
+      ],
+      "versatil": "",
+      "adaptavel": ""
+     },
+     {
+      "name": "Dano",
+      "key": "dano1",
+      "type": "dano",
+      "parts": [
+       [
+        "3d4+10",
+        "perfuracao",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ]
+      ],
+      "versatil": "",
+      "adaptavel": ""
+     }
+    ],
+    "criticoM": 20,
+    "criticoX": 2,
+    "alcance": "",
+    "tipoUso": "sim",
+    "propriedades": {
+     "ada": false,
+     "agi": false,
+     "alo": false,
+     "arr": false,
+     "dst": false,
+     "dms": false,
+     "dup": false,
+     "lev": false,
+     "mun": false,
+     "ver": false,
+     "des": false,
+     "hib": false
+    },
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "ativacao": {
+     "custo": null,
+     "condicao": "",
+     "execucao": "",
+     "qtd": "",
+     "special": ""
+    },
+    "consume": {
+     "amount": null,
+     "mpMultiplier": false,
+     "type": "",
+     "target": ""
+    },
+    "chatGif": "",
+    "upgrades": {
+     "melhoria1": "",
+     "melhoria2": "",
+     "melhoria3": "",
+     "melhoria4": "",
+     "material": "",
+     "encanto1": "",
+     "encanto2": "",
+     "encanto3": ""
+    },
+    "proficiencia": "natural",
+    "proposito": "corpo-a-corpo",
+    "empunhadura": "leve",
+    "size": "normal",
+    "ataques": 0,
+    "rolltags": [],
+    "automationtags": [],
+    "enableAutoUpgrades": true
+   },
+   "effects": [],
+   "sort": 0,
+   "flags": {},
+   "_id": "ltQ3m0y11POQufsh",
+   "_key": "!actors.items!vwBia3OnJkgOsxsn.ltQ3m0y11POQufsh"
+  },
+  {
+   "folder": null,
+   "name": "Cauda-lâmina",
+   "type": "arma",
+   "img": "icons/creatures/abilities/mouth-teeth-long-red.webp",
+   "system": {
+    "description": {
+     "value": "<section class=\"secret\">Mordida</section>",
+     "unidentified": ""
+    },
+    "equipado": 0,
+    "equipado2": {
+     "slot": 0,
+     "type": "hand"
+    },
+    "carregado": true,
+    "peso": 0,
+    "espacos": 0,
+    "qtd": 0,
+    "preco": 0,
+    "pv": {
+     "value": 0,
+     "max": 0
+    },
+    "rd": 0,
+    "rolls": [
+     {
+      "name": "Ataque",
+      "key": "ataque0",
+      "type": "ataque",
+      "parts": [
+       [
+        "1d20",
+        "",
+        ""
+       ],
+       [
+        "luta",
+        "",
+        ""
+       ],
+       [
+        "0",
+        "",
+        ""
+       ]
+      ],
+      "versatil": "",
+      "adaptavel": ""
+     },
+     {
+      "name": "Dano",
+      "key": "dano1",
+      "type": "dano",
+      "parts": [
+       [
+        "3d6+20",
+        "corte",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ]
+      ],
+      "versatil": "",
+      "adaptavel": ""
+     }
+    ],
+    "criticoM": 18,
+    "criticoX": 3,
+    "alcance": "",
+    "tipoUso": "sim",
+    "propriedades": {
+     "ada": false,
+     "agi": false,
+     "alo": false,
+     "arr": false,
+     "dst": false,
+     "dms": false,
+     "dup": false,
+     "lev": false,
+     "mun": false,
+     "ver": false,
+     "des": false,
+     "hib": false
+    },
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "ativacao": {
+     "custo": null,
+     "condicao": "",
+     "execucao": "",
+     "qtd": "",
+     "special": ""
+    },
+    "consume": {
+     "amount": null,
+     "mpMultiplier": false,
+     "type": "",
+     "target": ""
+    },
+    "chatGif": "",
+    "upgrades": {
+     "melhoria1": "",
+     "melhoria2": "",
+     "melhoria3": "",
+     "melhoria4": "",
+     "material": "",
+     "encanto1": "",
+     "encanto2": "",
+     "encanto3": ""
+    },
+    "proficiencia": "natural",
+    "proposito": "corpo-a-corpo",
+    "empunhadura": "leve",
+    "size": "normal",
+    "ataques": 0,
+    "rolltags": [],
+    "automationtags": [],
+    "enableAutoUpgrades": true
+   },
+   "effects": [],
+   "sort": 0,
+   "flags": {},
+   "_id": "455qmYTEZKAbB7Zu",
+   "_key": "!actors.items!vwBia3OnJkgOsxsn.455qmYTEZKAbB7Zu"
+  },
+  {
+   "folder": null,
+   "name": "Cauda-tentáculo",
+   "type": "arma",
+   "img": "icons/creatures/abilities/mouth-teeth-long-red.webp",
+   "system": {
+    "description": {
+     "value": "<section class=\"secret\">Mordida</section>",
+     "unidentified": ""
+    },
+    "equipado": 0,
+    "equipado2": {
+     "slot": 0,
+     "type": "hand"
+    },
+    "carregado": true,
+    "peso": 0,
+    "espacos": 0,
+    "qtd": 0,
+    "preco": 0,
+    "pv": {
+     "value": 0,
+     "max": 0
+    },
+    "rd": 0,
+    "rolls": [
+     {
+      "name": "Ataque",
+      "key": "ataque0",
+      "type": "ataque",
+      "parts": [
+       [
+        "1d20",
+        "",
+        ""
+       ],
+       [
+        "luta",
+        "",
+        ""
+       ],
+       [
+        "0",
+        "",
+        ""
+       ]
+      ],
+      "versatil": "",
+      "adaptavel": ""
+     },
+     {
+      "name": "Dano",
+      "key": "dano1",
+      "type": "dano",
+      "parts": [
+       [
+        "1d6+10",
+        "impacto",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ]
+      ],
+      "versatil": "",
+      "adaptavel": ""
+     }
+    ],
+    "criticoM": 20,
+    "criticoX": 2,
+    "alcance": "",
+    "tipoUso": "sim",
+    "propriedades": {
+     "ada": false,
+     "agi": false,
+     "alo": false,
+     "arr": false,
+     "dst": false,
+     "dms": false,
+     "dup": false,
+     "lev": false,
+     "mun": false,
+     "ver": false,
+     "des": false,
+     "hib": false
+    },
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "ativacao": {
+     "custo": null,
+     "condicao": "",
+     "execucao": "",
+     "qtd": "",
+     "special": ""
+    },
+    "consume": {
+     "amount": null,
+     "mpMultiplier": false,
+     "type": "",
+     "target": ""
+    },
+    "chatGif": "",
+    "upgrades": {
+     "melhoria1": "",
+     "melhoria2": "",
+     "melhoria3": "",
+     "melhoria4": "",
+     "material": "",
+     "encanto1": "",
+     "encanto2": "",
+     "encanto3": ""
+    },
+    "proficiencia": "natural",
+    "proposito": "corpo-a-corpo",
+    "empunhadura": "leve",
+    "size": "normal",
+    "ataques": 0,
+    "rolltags": [],
+    "automationtags": [],
+    "enableAutoUpgrades": true
+   },
+   "effects": [],
+   "sort": 0,
+   "flags": {},
+   "_id": "foW9fXGcY9Lb68yx",
+   "_key": "!actors.items!vwBia3OnJkgOsxsn.foW9fXGcY9Lb68yx"
+  },
+  {
+   "folder": null,
+   "name": "Ataques",
+   "type": "poder",
+   "img": "icons/svg/aura.svg",
+   "system": {
+    "description": {
+     "value": "<p>Mordida, duas garras e uma de cada cauda. Ferrão: peçonha anciã 3d12 PV por 3 rodadas, ignora imunidade (Fort CD 40). Tentáculo: agarrar aprimorado (+50).</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 230, p. 18",
+    "ativacao": {
+     "execucao": "",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "ability",
+    "subtipo": "",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   },
+   "effects": [],
+   "sort": 200000,
+   "flags": {},
+   "_id": "UGZilvnYqMfdm8oP",
+   "_key": "!actors.items!vwBia3OnJkgOsxsn.UGZilvnYqMfdm8oP"
+  },
+  {
+   "folder": null,
+   "name": "Manifestar Pesadelo",
+   "type": "poder",
+   "img": "icons/svg/aura.svg",
+   "system": {
+    "description": {
+     "value": "<p>Lança Sonho e magias de ilusão como feiticeiro de 15º nível sem gastar PM (CD 40, limite 15 PM).</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 230, p. 18",
+    "ativacao": {
+     "execucao": "",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "ability",
+    "subtipo": "",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   },
+   "effects": [],
+   "sort": 200000,
+   "flags": {},
+   "_id": "cHM1lrUPxjYcN08T",
+   "_key": "!actors.items!vwBia3OnJkgOsxsn.cHM1lrUPxjYcN08T"
+  },
+  {
+   "folder": null,
+   "name": "Natureza Onírica",
+   "type": "poder",
+   "img": "icons/svg/aura.svg",
+   "system": {
+    "description": {
+     "value": "<p>50% de chance de ignorar dano, condições e penalidades de fontes não mágicas.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 230, p. 18",
+    "ativacao": {
+     "execucao": "",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "ability",
+    "subtipo": "",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   },
+   "effects": [],
+   "sort": 200000,
+   "flags": {},
+   "_id": "8Hm3o98PD6JqKjYS",
+   "_key": "!actors.items!vwBia3OnJkgOsxsn.8Hm3o98PD6JqKjYS"
+  },
+  {
+   "folder": null,
+   "name": "Partilhar Pesadelo",
+   "type": "poder",
+   "img": "icons/svg/aura.svg",
+   "system": {
+    "description": {
+     "value": "<p>Aura de 30m: criaturas do pesadelo podem usar a Natureza do Mestre.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 230, p. 18",
+    "ativacao": {
+     "execucao": "",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "ability",
+    "subtipo": "",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   },
+   "effects": [],
+   "sort": 200000,
+   "flags": {},
+   "_id": "KBpz6SunCuokcgkL",
+   "_key": "!actors.items!vwBia3OnJkgOsxsn.KBpz6SunCuokcgkL"
+  },
+  {
+   "folder": null,
+   "name": "Pesadelo Primordial",
+   "type": "poder",
+   "img": "icons/svg/aura.svg",
+   "system": {
+    "description": {
+     "value": "<p>Tem a Natureza do tipo que representa (Arquean: desastre; Zulfahar: fracasso; Daennya: perseguição; Tolzir: morte) e a usa também com as garras.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 230, p. 18",
+    "ativacao": {
+     "execucao": "",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "ability",
+    "subtipo": "",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   },
+   "effects": [],
+   "sort": 200000,
+   "flags": {},
+   "_id": "DhTHFZw2kV9Ov5z0",
+   "_key": "!actors.items!vwBia3OnJkgOsxsn.DhTHFZw2kV9Ov5z0"
+  },
+  {
+   "folder": null,
+   "name": "Mente Alienígena",
+   "type": "poder",
+   "img": "icons/svg/aura.svg",
+   "system": {
+    "description": {
+     "value": "<p>Quem usar efeito mental ou de encantamento contra ele sofre 12d6 psíquico e fica atordoado por 1 rodada e abalado (Von CD 40 reduz à metade e evita as condições).</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 230, p. 18",
+    "ativacao": {
+     "execucao": "",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "ability",
+    "subtipo": "",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   },
+   "effects": [],
+   "sort": 200000,
+   "flags": {},
+   "_id": "EUxTht1sijpBtaB6",
+   "_key": "!actors.items!vwBia3OnJkgOsxsn.EUxTht1sijpBtaB6"
+  },
+  {
+   "folder": null,
+   "name": "Cura Acelerada",
+   "type": "poder",
+   "img": "icons/svg/aura.svg",
+   "system": {
+    "description": {
+     "value": "<p>Cura acelerada 20. Redução de dano não vale contra ataques mágicos.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 230, p. 18",
+    "ativacao": {
+     "execucao": "",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "ability",
+    "subtipo": "",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   },
+   "effects": [],
+   "sort": 200000,
+   "flags": {},
+   "_id": "HaugLVxFeTsnfgYS",
+   "_key": "!actors.items!vwBia3OnJkgOsxsn.HaugLVxFeTsnfgYS"
+  },
+  {
+   "folder": null,
+   "name": "Natureza do Pesadelo",
+   "type": "poder",
+   "img": "icons/svg/aura.svg",
+   "system": {
+    "description": {
+     "value": "<p>Escolha ou role 1d4 (CD igual à da Mente Alienígena). 1 Desastre: a mordida deixa confuso (Von evita, 1/cena). 2 Fracasso: a mordida tira 1d6 PM e deixa esmorecido (Von evita). 3 Perseguição: falha em Von faz tratar aliados como inimigos até o fim da cena. 4 Morte: quem leva a mordida não recupera PV por 1 rodada.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 230, p. 18",
+    "ativacao": {
+     "execucao": "",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "ability",
+    "subtipo": "",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   },
+   "effects": [],
+   "sort": 200000,
+   "flags": {},
+   "_id": "EbYTgD6n0FQE6uVe",
+   "_key": "!actors.items!vwBia3OnJkgOsxsn.EbYTgD6n0FQE6uVe"
+  }
+ ],
+ "effects": [],
+ "sort": 100001,
+ "flags": {},
+ "system": {
+  "atributos": {
+   "for": {
+    "value": 0,
+    "bonus": 0,
+    "base": 11,
+    "racial": 0
+   },
+   "des": {
+    "value": 0,
+    "bonus": 0,
+    "base": 3,
+    "racial": 0
+   },
+   "con": {
+    "value": 0,
+    "bonus": 0,
+    "base": 6,
+    "racial": 0
+   },
+   "int": {
+    "value": 0,
+    "bonus": 0,
+    "base": 4,
+    "racial": 0
+   },
+   "sab": {
+    "value": 0,
+    "bonus": 0,
+    "base": 3,
+    "racial": 0
+   },
+   "car": {
+    "value": 0,
+    "bonus": 0,
+    "base": 5,
+    "racial": 0
+   }
+  },
+  "attributes": {
+   "cd": 10,
+   "pv": {
+    "value": 780,
+    "min": -500,
+    "max": 780,
+    "temp": 0
+   },
+   "pm": {
+    "value": 0,
+    "min": 0,
+    "max": 0,
+    "temp": 0
+   },
+   "movement": {
+    "burrow": {
+     "base": 0,
+     "bonus": []
+    },
+    "climb": {
+     "base": 0,
+     "bonus": []
+    },
+    "fly": {
+     "base": 0,
+     "bonus": []
+    },
+    "swim": {
+     "base": 0,
+     "bonus": []
+    },
+    "walk": {
+     "base": 15,
+     "bonus": []
+    },
+    "unit": "m",
+    "hover": false,
+    "tags": []
+   },
+   "defesa": {
+    "base": 48,
+    "value": 0,
+    "outros": 0,
+    "atributo": "des",
+    "pda": 0,
+    "bonus": [],
+    "condi": 0
+   },
+   "sentidos": {
+    "value": [
+     "escuro",
+     "faro"
+    ],
+    "custom": ""
+   },
+   "conjuracao": "int",
+   "nivel": {
+    "value": 15,
+    "xp": {
+     "value": 0,
+     "pct": 0,
+     "proximo": 0
+    }
+   },
+   "nd": "15",
+   "carga": {
+    "value": 0,
+    "base": 10,
+    "bonus": [],
+    "max": 0,
+    "pct": 0,
+    "encumbered": false,
+    "atributo": "for",
+    "limit": 0
+   },
+   "treino": 0
+  },
+  "detalhes": {
+   "biography": {
+    "value": "<p>Dragão Brasil 230, p. 18.</p>",
+    "public": ""
+   },
+   "raca": "",
+   "tipo": "con",
+   "divindade": "",
+   "equipamento": "",
+   "resistencias": "",
+   "tesouro": "Centelha onírica (CD 30): permite lançar uma magia de ilusão de até 2º círculo (Carisma).",
+   "role": "solo",
+   "origem": "",
+   "ataquescac": "Mordida +43 (4d8+20), Garra +43 (2d8+10), Cauda-espinho +43 (3d4+20), Cauda-ferrão +43 (3d4+10), Cauda-lâmina +43 (3d6+20), Cauda-tentáculo +43 (1d6+10)",
+   "movimento": "",
+   "ataquesad": ""
+  },
+  "tracos": {
+   "tamanho": "eno",
+   "resistencias": {
+    "perda": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "acido": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": true,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "corte": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "eletricidade": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": true,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "essencia": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "fogo": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "frio": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "impacto": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "luz": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "psiquico": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "perfuracao": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "trevas": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": true,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "dano": {
+     "value": 20,
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "base": 20,
+     "bonus": [],
+     "excecao": 0,
+     "danoPorDado": false
+    }
+   },
+   "ic": {
+    "value": [],
+    "custom": "efeitos mentais, encantamento, medo"
+   },
+   "idiomas": {
+    "value": [
+     "comum"
+    ]
+   },
+   "profArmaduras": {
+    "value": []
+   },
+   "profArmas": {
+    "value": []
+   }
+  },
+  "dinheiro": {
+   "tl": 0,
+   "to": 0,
+   "tp": 0,
+   "tc": 0
+  },
+  "resources": {
+   "primary": {
+    "value": 0,
+    "max": 0,
+    "label": "Recurso 1"
+   },
+   "secondary": {
+    "value": 0,
+    "max": 0,
+    "label": "Recurso 2"
+   },
+   "tertiary": {
+    "value": 0,
+    "max": 0,
+    "label": "Recurso 3"
+   },
+   "deathsave": {
+    "value": 0,
+    "max": 3,
+    "label": "Falha na Morte"
+   },
+   "shadow": {
+    "value": 0,
+    "max": 5,
+    "label": "Pontos de Sombra"
+   },
+   "catarse": {
+    "value": 0,
+    "max": 3,
+    "label": "Catarse"
+   }
+  },
+  "pericias": {
+   "acro": {
+    "atributo": "des",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "custom": false,
+    "label": ""
+   },
+   "ades": {
+    "atributo": "car",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "custom": false,
+    "label": ""
+   },
+   "atle": {
+    "atributo": "for",
+    "outros": 2,
+    "treinado": true,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "custom": false,
+    "label": ""
+   },
+   "atua": {
+    "atributo": "car",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "custom": false,
+    "label": ""
+   },
+   "cava": {
+    "atributo": "des",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "custom": false,
+    "label": ""
+   },
+   "conh": {
+    "atributo": "int",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "custom": false,
+    "label": ""
+   },
+   "cura": {
+    "atributo": "sab",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "custom": false,
+    "label": ""
+   },
+   "dipl": {
+    "atributo": "car",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "custom": false,
+    "label": ""
+   },
+   "enga": {
+    "atributo": "car",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "custom": false,
+    "label": ""
+   },
+   "fort": {
+    "atributo": "con",
+    "outros": 3,
+    "treinado": true,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "custom": false,
+    "label": ""
+   },
+   "furt": {
+    "atributo": "des",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "custom": false,
+    "label": ""
+   },
+   "guer": {
+    "atributo": "int",
+    "outros": 2,
+    "treinado": true,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "custom": false,
+    "label": ""
+   },
+   "inic": {
+    "atributo": "des",
+    "outros": 0,
+    "treinado": true,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "custom": false,
+    "label": ""
+   },
+   "inti": {
+    "atributo": "car",
+    "outros": 5,
+    "treinado": true,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "custom": false,
+    "label": ""
+   },
+   "intu": {
+    "atributo": "sab",
+    "outros": 2,
+    "treinado": true,
+    "label": "",
+    "st": false,
+    "pda": false,
+    "size": false,
+    "custom": false
+   },
+   "inve": {
+    "atributo": "int",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "custom": false,
+    "label": ""
+   },
+   "joga": {
+    "atributo": "car",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "custom": false,
+    "label": ""
+   },
+   "ladi": {
+    "atributo": "des",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "custom": false,
+    "label": ""
+   },
+   "luta": {
+    "atributo": "for",
+    "outros": 19,
+    "treinado": true,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "custom": false,
+    "label": ""
+   },
+   "mist": {
+    "atributo": "int",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "custom": false,
+    "label": ""
+   },
+   "nobr": {
+    "atributo": "int",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "custom": false,
+    "label": ""
+   },
+   "ofi0": {
+    "atributo": "int",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "custom": false,
+    "label": ""
+   },
+   "perc": {
+    "atributo": "sab",
+    "outros": 2,
+    "treinado": true,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "custom": false,
+    "label": ""
+   },
+   "pilo": {
+    "atributo": "des",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "custom": false,
+    "label": ""
+   },
+   "pont": {
+    "atributo": "des",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "custom": false,
+    "label": ""
+   },
+   "refl": {
+    "atributo": "des",
+    "outros": 12,
+    "treinado": true,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "custom": false,
+    "label": ""
+   },
+   "reli": {
+    "atributo": "sab",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "custom": false,
+    "label": ""
+   },
+   "sobr": {
+    "atributo": "sab",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "custom": false,
+    "label": ""
+   },
+   "vont": {
+    "atributo": "sab",
+    "outros": -1,
+    "treinado": true,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "custom": false,
+    "label": ""
+   },
+   "_pc0": {
+    "atributo": "for",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "custom": false,
+    "label": ""
+   }
+  },
+  "modificadores": {
+   "atributos": {
+    "geral": [
+     ""
+    ],
+    "fisicos": [
+     ""
+    ],
+    "mentais": [
+     ""
+    ],
+    "for": [
+     ""
+    ],
+    "des": [
+     ""
+    ],
+    "con": [
+     ""
+    ],
+    "int": [
+     ""
+    ],
+    "sab": [
+     ""
+    ],
+    "car": [
+     ""
+    ]
+   },
+   "dano": {
+    "geral": [
+     ""
+    ],
+    "cac": [
+     ""
+    ],
+    "ad": [
+     ""
+    ],
+    "mag": [
+     ""
+    ],
+    "alq": [
+     ""
+    ]
+   },
+   "custoPM": 0,
+   "pericias": {
+    "geral": [
+     ""
+    ],
+    "semataque": [
+     ""
+    ],
+    "ataque": [
+     ""
+    ],
+    "resistencia": [
+     ""
+    ],
+    "atr": {
+     "for": [
+      ""
+     ],
+     "des": [
+      ""
+     ],
+     "con": [
+      ""
+     ],
+     "int": [
+      ""
+     ],
+     "sab": [
+      ""
+     ],
+     "car": [
+      ""
+     ]
+    }
+   },
+   "ataque": {
+    "geral": [],
+    "cac": [],
+    "ad": []
+   },
+   "cura": {
+    "geral": [],
+    "mag": [],
+    "alq": []
+   }
+  }
+ },
+ "prototypeToken": {
+  "flags": {},
+  "name": "Mestre do Pesadelo",
+  "displayName": 0,
+  "width": 3,
+  "height": 3,
+  "lockRotation": false,
+  "rotation": 0,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 0,
+  "bar1": {
+   "attribute": "attributes.pv"
+  },
+  "bar2": {
+   "attribute": "attributes.pm"
+  },
+  "randomImg": false,
+  "alpha": 1,
+  "light": {
+   "dim": 0,
+   "bright": 0,
+   "angle": 360,
+   "color": null,
+   "alpha": 1,
+   "animation": {
+    "speed": 5,
+    "intensity": 5,
+    "type": null,
+    "reverse": false
+   },
+   "coloration": 1,
+   "attenuation": 0.5,
+   "luminosity": 0.5,
+   "saturation": 0,
+   "contrast": 0,
+   "shadows": 0,
+   "darkness": {
+    "min": 0,
+    "max": 1
+   },
+   "negative": false,
+   "priority": 0
+  },
+  "texture": {
+   "src": "systems/tormenta20/icons/ameacas/lobo-crocodilo.png",
+   "tint": "#ffffff",
+   "scaleX": 1.4,
+   "scaleY": 1.4,
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "alphaThreshold": 0.75
+  },
+  "sight": {
+   "angle": 360,
+   "enabled": true,
+   "range": 9,
+   "brightness": 1,
+   "visionMode": "basic",
+   "color": null,
+   "attenuation": 0.1,
+   "saturation": 0,
+   "contrast": 0
+  },
+  "detectionModes": {},
+  "appendNumber": false,
+  "prependAdjective": false,
+  "occludable": {
+   "radius": 0
+  },
+  "ring": {
+   "enabled": false,
+   "colors": {
+    "ring": null,
+    "background": null
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": null
+   }
+  },
+  "turnMarker": {
+   "mode": 1,
+   "animation": null,
+   "src": null,
+   "disposition": false
+  },
+  "movementAction": null,
+  "depth": 2
+ },
+ "_key": "!actors!vwBia3OnJkgOsxsn",
+ "folder": null
+}

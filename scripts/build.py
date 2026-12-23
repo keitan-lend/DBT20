@@ -33,8 +33,8 @@ def effect(item,name,changes,desc='',onuse=False,cost=0,aumenta=False,types=None
       'system':{'changes':[{'key':k,'value':v,'type':t,'phase':'initial','priority':None} for k,v,t in changes],'onuse':onuse,
       'abilityUse':{'description':'','automatic':False,'aumenta':aumenta,'custo':cost,'names':[],'types':types if types is not None else (['self'] if onuse else [])}},
       'description':desc,'statuses':[],'flags':{},'_key':f'!items.effects!{item}.{e}'}
-def make(tpl,name,page,fold,desc,effects=(),img=None,keep_rolls=False,**system):
-    d=copy.deepcopy(T[tpl] if isinstance(tpl,str) else tpl); i=nid(ED+name)
+def make(tpl,name,page,fold,desc,effects=(),img=None,keep_rolls=False,idname=None,**system):
+    d=copy.deepcopy(T[tpl] if isinstance(tpl,str) else tpl); i=nid(ED+(idname or name))
     for k in ('_stats','ownership','prototypeToken'): d.pop(k,None)
     d.update(_id=i,name=name,folder=folder(fold),_key='!items!'+i,flags={})
     if img: d['img']=img
@@ -113,6 +113,40 @@ parc('Kiki (Parceira)',28,'',esp('+2 em Atuação, Investigação e Ofício (coz
 rex=[lvl('Iniciante',sk(('luta',),2),''),lvl('Veterano',sk(('luta','furt','perc'),3),''),lvl('Mestre',sk(('luta','furt','perc'),4),'<p>Você não fica surpreendido nem pode ser flanqueado.</p>'),
      use('Dano extra +1d8',0,'<p>Uma vez por rodada.</p>',['attack'],[('dano','1d8','add')])]
 parc('Rexthor (Parceiro)',29,'',esp('+2 em Luta; uma vez por rodada, +1d8 em uma rolagem de dano.','o bônus passa a +3 e vale também para Furtividade e Percepção.','o bônus passa a +4; você não fica surpreendido nem pode ser flanqueado.'),rex)
+ED='231'
+CLS='Miragem (Oficial)'
+def pw(n,pg,desc,tipo='ability',sub=CLS,fx=(),fold='Classe variante Miragem'): make('poder',n,pg,fold,desc,fx,tipo=tipo,subtipo=sub)
+cac=load('classes/classe_Cacador_*.json')
+make(cac,CLS,13,'Classe variante Miragem',idname='Miragem (DB)',desc=p('Classe variante de caçador. PV como o caçador; 3 PM por nível; proficiências do caçador.','<strong>Perícias:</strong> Luta ou Pontaria, Sobrevivência, mais 4 entre Acrobacia, Atletismo, Fortitude, Furtividade, Guerra, Iniciativa, Intimidação, Luta, Ofício, Percepção, Pontaria e Reflexos.','<strong>Níveis:</strong> 1º Dança da Areia +1d4 e Rastreador; 2º Poder de caçador (e em todos os seguintes); 3º Explorador; 5º Caminho do Explorador e Dança +1d6; 7º Cortina de Poeira; 9º Dança +1d8 e Passo do Deserto; 13º Dança +1d10; 17º Dança +1d12; 20º Mestre do Deserto.','Rastreador, Explorador, Caminho do Explorador e os poderes de caçador vêm da classe Caçador (não pode escolher Escaramuça nem Escaramuça Superior).'),
+     pvPorNivel=cac['system']['pvPorNivel'],pmPorNivel=3,pericias={'numero':4,'inatas':'Luta (For) ou Pontaria (Des), Sobrevivência, mais 4 à sua escolha.'})
+pw('Dança da Areia',13,p('Gaste 1 PM para dançar: +1d4 no dano com armas contra alvos em alcance curto. A cada quatro níveis, pode gastar +1 PM para subir o dado em um passo.','Termina no fim da cena ou se passar uma rodada sem percorrer 6m sem repetir espaço. Não funciona com armadura pesada nem imóvel.'),
+   fx=[use(f'Dança da Areia +{d} ({c} PM)',c,'',['damage'],[('dano',d,'add')]) for c,d in enumerate(('1d4','1d6','1d8','1d10','1d12'),1)])
+pw('Cortina de Poeira',14,p('7º nível. Ao usar Dança da Areia, gaste +3 PM para ter camuflagem leve enquanto a dança durar.'),fx=[use('Cortina de Poeira',3,'<p>Camuflagem leve durante a dança.</p>')])
+pw('Passo do Deserto',14,p('9º nível. Uma vez por rodada, gaste 3 PM para entrar no solo e sair em espaço desocupado em alcance curto. Os dois pontos precisam ser de solo macio (areia, terra) e conectados.'),fx=[use('Passo do Deserto',3,'')])
+pw('Mestre do Deserto',14,p('20º nível. Durante a Dança da Areia, ao sofrer dano gaste 2 PM para ter RD 20 contra ele; ao usar agredir, gaste 2 PM para um ataque adicional.'),fx=[use('RD 20',2,''),use('Ataque adicional',2,'',['attack'])])
+pw('Arsenal do Deserto',14,p('+2 no dano com azagaias, cimitarras e lanças, que passam a contar como armas leves.'),'classe',fx=[use('+2 no dano (azagaia, cimitarra, lança)',0,'',['damage'],[('dano','2','add')])])
+pw('Escaramuça Distante',14,p('Escaramuça e Dança da Areia funcionam contra alvos em alcance médio.'),'classe')
+pw('Passo Duplo',14,p('<strong>Pré-requisito:</strong> Dança da Areia ou Escaramuça, 5º nível de caçador.','Uma vez por rodada, durante uma delas, ao agredir corpo a corpo com arma leve, gaste 2 PM para um ataque adicional.'),'classe',fx=[use('Passo Duplo',2,'',['attack'])])
+pw('Passos Precisos',14,p('Durante Escaramuça ou Dança da Areia, +2 na margem de ameaça.'),'classe')
+pw('Tesouros da Natureza',14,p('Ao montar acampamento com sucesso em terreno natural, cada personagem acampado recupera 1 PM por patamar seu.'),'classe')
+make('poder','Canção da Pedra',12,POD,p('Poder concedido de Allihanna e Megalokk. Apenas druidas.','Use Religião no lugar de Ofício em testes sobre grandes estruturas de pedra (veículos e construções) e no lugar de Pilotagem para conduzir veículos de pedra.','Aprende Transmutar Objetos (só objetos de pedra) e, se lançar magias divinas de 3º círculo, Controlar Terra. Se já as conhecer, o custo diminui em 1 PM.'),tipo='concedido',subtipo='Natureza')
+def origem(n,desc,fx=()): make('poder',n,17,'Origens de Halak-Tûr',desc,fx,tipo='origem',subtipo=n)
+ORG='Origem regional de Halak-Tûr. Se já for treinado em uma perícia concedida, treine outra perícia de classe.'
+origem('Criança do Crepúsculo',p(ORG,'<strong>Benefício:</strong> escolha duas habilidades com custo em PM, uma de dia e outra de noite. Sob luz solar, a de dia custa −1 PM e a outra +1 PM; no escuro, o inverso; no crepúsculo, ambas −1 PM. Uma vez por patamar acima de iniciante, pode trocá-las. Não pode ser escolhida por construtos ou mortos-vivos.','<strong>Itens:</strong> poção de 1º círculo (1 PM).'))
+origem('Nascido nas Estepes',p(ORG,'<strong>Benefício:</strong> +2 em Cavalgar e Vontade e no dano com arcos curtos e katanas.','<strong>Itens:</strong> arco curto, cavalo de guerra, 20 flechas, veste de seda.'),[E('Nascido nas Estepes',sk(('cava','vont'),2))])
+origem('Nômade Ferani',p(ORG,'<strong>Benefício:</strong> +2 em Fortitude e Furtividade e no dano contra desprevenidos. Atravessa terreno difícil sem perder deslocamento (se já puder, +3m de deslocamento).','<strong>Itens:</strong> lança, manto camuflado (deserto), 10 rações de viagem.'),[E('Nômade Ferani',sk(('fort','furt'),2))])
+RAC='Raça Sahiri'
+make('poder','Animar Rochas',29,RAC,p('Funciona como Conjurar Monstro, mas exige porção de terra ou rocha equivalente a uma criatura Pequena. Se aprender a magia, o custo diminui em 1 PM.'),tipo='racial',subtipo='Sahiri')
+make('poder','Proteção da Terra',29,RAC,p('Ao sofrer dano em contato com terra ou pedra, gaste 1 PM para reduzi-lo em 5.'),[use('Proteção da Terra',1,'<p>Reduz o dano em 5.</p>')],tipo='racial',subtipo='Sahiri')
+dah=load('racas/race_Dahllan_*.json')
+nomes={}
+for f in glob.glob(SYS+'/poderes/**/*.json',recursive=True):
+    x=json.load(open(f)); nomes[x.get('_id')]=x.get('name')
+gr=copy.deepcopy(dah['system']['grants'])
+gr[0]['choices']=[c for c in gr[0]['choices'] if nomes.get(c['uuid'].split('.')[-1]) not in ('Amiga das Plantas','Armadura de Allihanna','Armadura da Natureza')]
+gr[0]['choices']+=[{'uuid':f'Compendium.dragao-brasil-t20.itens-db.Item.{nid(ED+n)}'} for n in ('Animar Rochas','Proteção da Terra')]
+print('grants Sahiri:',[nomes.get(c['uuid'].split('.')[-1],c['uuid'][-16:]) for c in gr[0]['choices']])
+make(dah,'Sahiri',29,RAC,p('Variante de dahllan, filha de anshira. Use as habilidades de dahllan, trocando Amiga das Plantas e Armadura de Allihanna por Animar Rochas e Proteção da Terra.'),grants=gr)
 for f in glob.glob(OUT+'/*.json'):
     d=json.load(open(f))
     for n in ('Arius','Ayla','Ignis','Kiki','Rexthor'):

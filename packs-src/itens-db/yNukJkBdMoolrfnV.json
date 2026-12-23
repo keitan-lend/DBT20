@@ -1,0 +1,92 @@
+{
+ "_id": "yNukJkBdMoolrfnV",
+ "name": "Nascido nas Estepes",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [
+  {
+   "_id": "HNqwxbShguyLNKGo",
+   "name": "Nascido nas Estepes",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": true,
+   "disabled": false,
+   "system": {
+    "changes": [
+     {
+      "key": "system.pericias.cava.outros",
+      "value": 2,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     },
+     {
+      "key": "system.pericias.vont.outros",
+      "value": 2,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     }
+    ],
+    "onuse": false,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 0,
+     "names": [],
+     "types": []
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!yNukJkBdMoolrfnV.HNqwxbShguyLNKGo"
+  }
+ ],
+ "folder": "5CkNYtKfnGL7VHRB",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>Origem regional de Halak-Tûr. Se já for treinado em uma perícia concedida, treine outra perícia de classe.</p><p><strong>Benefício:</strong> +2 em Cavalgar e Vontade e no dano com arcos curtos e katanas.</p><p><strong>Itens:</strong> arco curto, cavalo de guerra, 20 flechas, veste de seda.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 231, p. 17",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "origem",
+  "subtipo": "Nascido nas Estepes",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!yNukJkBdMoolrfnV"
+}

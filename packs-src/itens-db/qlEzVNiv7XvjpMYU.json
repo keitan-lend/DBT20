@@ -1,0 +1,52 @@
+{
+ "_id": "qlEzVNiv7XvjpMYU",
+ "name": "Criança do Crepúsculo",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [],
+ "folder": "5CkNYtKfnGL7VHRB",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>Origem regional de Halak-Tûr. Se já for treinado em uma perícia concedida, treine outra perícia de classe.</p><p><strong>Benefício:</strong> escolha duas habilidades com custo em PM, uma de dia e outra de noite. Sob luz solar, a de dia custa −1 PM e a outra +1 PM; no escuro, o inverso; no crepúsculo, ambas −1 PM. Uma vez por patamar acima de iniciante, pode trocá-las. Não pode ser escolhida por construtos ou mortos-vivos.</p><p><strong>Itens:</strong> poção de 1º círculo (1 PM).</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 231, p. 17",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "origem",
+  "subtipo": "Criança do Crepúsculo",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!qlEzVNiv7XvjpMYU"
+}

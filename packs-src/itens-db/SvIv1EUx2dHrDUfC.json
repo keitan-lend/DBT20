@@ -1,0 +1,77 @@
+{
+ "_id": "SvIv1EUx2dHrDUfC",
+ "name": "Passo do Deserto",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [
+  {
+   "_id": "UJFD3cghXjkU50L8",
+   "name": "Passo do Deserto",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": false,
+   "disabled": true,
+   "system": {
+    "changes": [],
+    "onuse": true,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 3,
+     "names": [],
+     "types": []
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!SvIv1EUx2dHrDUfC.UJFD3cghXjkU50L8"
+  }
+ ],
+ "folder": "xJOrIWMhbNgLUvoF",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>9º nível. Uma vez por rodada, gaste 3 PM para entrar no solo e sair em espaço desocupado em alcance curto. Os dois pontos precisam ser de solo macio (areia, terra) e conectados.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 231, p. 14",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "ability",
+  "subtipo": "Miragem (Oficial)",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!SvIv1EUx2dHrDUfC"
+}

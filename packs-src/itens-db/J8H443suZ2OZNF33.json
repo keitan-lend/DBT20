@@ -1,0 +1,52 @@
+{
+ "_id": "J8H443suZ2OZNF33",
+ "name": "Animar Rochas",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [],
+ "folder": "QftSZdqPErAHXtMb",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>Funciona como Conjurar Monstro, mas exige porção de terra ou rocha equivalente a uma criatura Pequena. Se aprender a magia, o custo diminui em 1 PM.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 231, p. 29",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "racial",
+  "subtipo": "Sahiri",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!J8H443suZ2OZNF33"
+}
