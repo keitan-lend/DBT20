@@ -1,0 +1,52 @@
+{
+ "_id": "TpQEshr6QE5WaC1n",
+ "name": "Caçador Noturno",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [],
+ "folder": "9npzzRCqBZnRzqNd",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p><strong>Pré-requisito:</strong> Licantropo Verdadeiro.</p><p>Recebe Marca da Presa como caçador de nível igual a 4 x seus poderes da distinção (se já tiver, −1 PM).</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 232, p. 33",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "distincao",
+  "subtipo": "Andarilho do Ocaso",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!TpQEshr6QE5WaC1n"
+}

@@ -1,0 +1,52 @@
+{
+ "_id": "yNl5YAxzo3Il3Jml",
+ "name": "Moldar Elemento",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [],
+ "folder": "ScT8xB0wfliWto8x",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>3º nível. Em contato com expressão natural do elemento, movimento para +1 no limite de PM de magias dele (Grande); 8º: Médio, +2; 15º: Pequeno, +3.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 233, p. 29",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "ability",
+  "subtipo": "Místico (Oficial)",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!yNl5YAxzo3Il3Jml"
+}

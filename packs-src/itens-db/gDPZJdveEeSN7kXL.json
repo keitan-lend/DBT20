@@ -1,0 +1,92 @@
+{
+ "_id": "gDPZJdveEeSN7kXL",
+ "name": "Bori Enredado",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [
+  {
+   "_id": "w3WrozELXse9AaEA",
+   "name": "Bori Enredado",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": true,
+   "disabled": false,
+   "system": {
+    "changes": [
+     {
+      "key": "system.attributes.pm.bonus.total",
+      "value": 3,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     },
+     {
+      "key": "system.pericias.mist.outros",
+      "value": 2,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     }
+    ],
+    "onuse": false,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 0,
+     "names": [],
+     "types": []
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!gDPZJdveEeSN7kXL.w3WrozELXse9AaEA"
+  }
+ ],
+ "folder": "629hw5o0ZDiYXKrK",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>Origem regional de Ubani. Se já for treinado em uma perícia concedida, treine outra de classe.</p><p><strong>Benefício:</strong> +3 PM, +2 em Misticismo e +1 na CD das magias; porém 2 ou 3 no d20 também é falha automática.</p><p><strong>Itens:</strong> essência de mana e um esotérico (até T$ 500) ou uma zipana.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 233, p. 20",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "origem",
+  "subtipo": "Bori Enredado",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!gDPZJdveEeSN7kXL"
+}

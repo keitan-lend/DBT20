@@ -1,0 +1,79 @@
+{
+ "_id": "6Jb7wWvgUUKte9Qy",
+ "name": "Tradição Oral",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [
+  {
+   "_id": "ct0L7RvcuSLQcy4h",
+   "name": "Rolar novamente",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": false,
+   "disabled": true,
+   "system": {
+    "changes": [],
+    "onuse": true,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 1,
+     "names": [],
+     "types": [
+      "skill"
+     ]
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!6Jb7wWvgUUKte9Qy.ct0L7RvcuSLQcy4h"
+  }
+ ],
+ "folder": "ScT8xB0wfliWto8x",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>3º nível. Testa Conhecimento sem treino; 1 PM para rolar de novo Conhecimento ou Misticismo.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 233, p. 29",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "ability",
+  "subtipo": "Místico (Oficial)",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!6Jb7wWvgUUKte9Qy"
+}

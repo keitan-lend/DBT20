@@ -1,0 +1,77 @@
+{
+ "_id": "MeDlNjQlCNuWjcj1",
+ "name": "Propulsão",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [
+  {
+   "_id": "j6nb1AiAzZp2VvRs",
+   "name": "Propulsão",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": false,
+   "disabled": true,
+   "system": {
+    "changes": [],
+    "onuse": true,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 1,
+     "names": [],
+     "types": []
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!MeDlNjQlCNuWjcj1.j6nb1AiAzZp2VvRs"
+  }
+ ],
+ "folder": "33lMBRoq8elM8TKc",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p><strong>Pré-requisito:</strong> Afinidade (ar ou fogo). 1 PM: voo 12m, caindo se não terminar apoiado. No 10º, aprende Voo.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 233, p. 28",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "classe",
+  "subtipo": "Místico (Oficial)",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!MeDlNjQlCNuWjcj1"
+}

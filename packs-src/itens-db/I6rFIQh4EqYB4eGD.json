@@ -1,0 +1,52 @@
+{
+ "_id": "I6rFIQh4EqYB4eGD",
+ "name": "Ditame da Cura",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [],
+ "folder": "33lMBRoq8elM8TKc",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p><strong>Pré-requisito:</strong> Afinidade (luz). Curar Ferimentos; 6º, Purificação; 10º, Sopro da Salvação.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 233, p. 26",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "classe",
+  "subtipo": "Místico (Oficial)",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!I6rFIQh4EqYB4eGD"
+}

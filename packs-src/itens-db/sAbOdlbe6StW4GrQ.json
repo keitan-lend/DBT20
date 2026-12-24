@@ -1,0 +1,77 @@
+{
+ "_id": "sAbOdlbe6StW4GrQ",
+ "name": "Controlar Licantropia",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [
+  {
+   "_id": "lGyOnj0JsiXWFnI0",
+   "name": "Assumir forma",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": false,
+   "disabled": true,
+   "system": {
+    "changes": [],
+    "onuse": true,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 3,
+     "names": [],
+     "types": []
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!sAbOdlbe6StW4GrQ.lGyOnj0JsiXWFnI0"
+  }
+ ],
+ "folder": "F6NmOqBa4jW1jEvc",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p><strong>Pré-requisito:</strong> saber que contraiu licantropia.</p><p>No teste para evitar a transformação, rola dois dados e usa o melhor. Fora da maldição, ação completa e 3 PM para assumir a forma híbrida ou de fera com controle, pelo tempo que quiser. Efeitos de Forma Selvagem afetam essas formas.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 232, p. 17",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "geral",
+  "subtipo": "Destino",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!sAbOdlbe6StW4GrQ"
+}

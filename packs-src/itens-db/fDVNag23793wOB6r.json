@@ -1,0 +1,109 @@
+{
+ "name": "Guia Elemental: Ar (Parceiro)",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+ "effects": [
+  {
+   "_id": "ELdNMzNmaBtdY3SS",
+   "name": "Planar",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": false,
+   "disabled": true,
+   "system": {
+    "changes": [],
+    "onuse": true,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 2,
+     "names": [],
+     "types": []
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!fDVNag23793wOB6r.ELdNMzNmaBtdY3SS"
+  },
+  {
+   "_id": "eigtOiBLUblGsOkc",
+   "name": "Barreira Eólica",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": false,
+   "disabled": true,
+   "system": {
+    "changes": [
+     {
+      "key": "system.pericias.refl.outros",
+      "value": 2,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     }
+    ],
+    "onuse": true,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 0,
+     "names": [],
+     "types": []
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!fDVNag23793wOB6r.eigtOiBLUblGsOkc"
+  }
+ ],
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>Guia de Pacto Elemental: atua como parceiro iniciante (ajudante, guardião ou médico), ou veterano e mestre conforme a invocação.</p><p>Barreira Eólica: camuflagem contra ataques à distância e +2 em Reflexos.</p><p>Bons Ventos: reação, Queda Suave em você.</p><p>Planar (2 PM): voo 12m por uma rodada.</p><p>Ordens usam ação de movimento; bônus acumulam com os do guia.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 233, p. 31",
+  "ativacao": {
+   "execucao": "passive",
+   "custo": 0,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "geral",
+  "subtipo": "Parceiros",
+  "chatFlavor": "",
+  "origin": "",
+  "tags": [],
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_id": "fDVNag23793wOB6r",
+ "folder": "X2Qmtn8eThrSdd0C",
+ "sort": 0,
+ "_key": "!items!fDVNag23793wOB6r"
+}

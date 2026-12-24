@@ -1,0 +1,109 @@
+{
+ "_id": "UaB1QGi3CccxG9Rt",
+ "name": "Linhagem Kipane: Água",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [
+  {
+   "_id": "hqmjIlqkoURWRM8v",
+   "name": "Linhagem (Água)",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": true,
+   "disabled": false,
+   "system": {
+    "changes": [
+     {
+      "key": "system.pericias.acro.outros",
+      "value": 2,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     }
+    ],
+    "onuse": false,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 0,
+     "names": [],
+     "types": []
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!UaB1QGi3CccxG9Rt.hqmjIlqkoURWRM8v"
+  },
+  {
+   "_id": "2UJEUeeDGHjaIbTK",
+   "name": "Mover 6m",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": false,
+   "disabled": true,
+   "system": {
+    "changes": [],
+    "onuse": true,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 1,
+     "names": [],
+     "types": []
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!UaB1QGi3CccxG9Rt.2UJEUeeDGHjaIbTK"
+  }
+ ],
+ "folder": "2YymikTDrzKz9wRZ",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>+2 em Acrobacia; 1/rodada, 1 PM para mover 6m como ação livre.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 233, p. 17",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "racial",
+  "subtipo": "Qareen Ubaneri",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!UaB1QGi3CccxG9Rt"
+}

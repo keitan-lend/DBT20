@@ -1,0 +1,52 @@
+{
+ "_id": "gLml4tZXYuct3XcI",
+ "name": "Maldição da Licantropia",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [],
+ "folder": "WUJmRXufTV70QonM",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>Humanoide que sofra dano da sua mordida contrai licantropia (Fort CD Con evita).</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 232, p. 14",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "ability",
+  "subtipo": "Licantropo",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!gLml4tZXYuct3XcI"
+}

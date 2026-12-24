@@ -1,0 +1,77 @@
+{
+ "name": "Guia Elemental: Trevas (Parceiro)",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+ "effects": [
+  {
+   "_id": "s2eoeumpQLwFXxsy",
+   "name": "Tentáculo Obscuro",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": false,
+   "disabled": true,
+   "system": {
+    "changes": [],
+    "onuse": true,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 2,
+     "names": [],
+     "types": []
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!h9ePwfg0clxKz8OA.s2eoeumpQLwFXxsy"
+  }
+ ],
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>Guia de Pacto Elemental: atua como parceiro iniciante (assassino, magivocador ou perseguidor), ou veterano e mestre conforme a invocação.</p><p>Manto Sombrio: +10 em Furtividade para se esconder.</p><p>Tentáculo Obscuro (2 PM): agarra em alcance médio.</p><p>Apavorar: abalado (Von evita).</p><p>Ordens usam ação de movimento; bônus acumulam com os do guia.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 233, p. 32",
+  "ativacao": {
+   "execucao": "passive",
+   "custo": 0,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "geral",
+  "subtipo": "Parceiros",
+  "chatFlavor": "",
+  "origin": "",
+  "tags": [],
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_id": "h9ePwfg0clxKz8OA",
+ "folder": "X2Qmtn8eThrSdd0C",
+ "sort": 0,
+ "_key": "!items!h9ePwfg0clxKz8OA"
+}

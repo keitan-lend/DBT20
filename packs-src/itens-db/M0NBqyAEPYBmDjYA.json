@@ -1,0 +1,109 @@
+{
+ "name": "Guia Elemental: Água (Parceiro)",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+ "effects": [
+  {
+   "_id": "PJ48b7sHjp9kiASM",
+   "name": "Jato Hidráulico",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": false,
+   "disabled": true,
+   "system": {
+    "changes": [],
+    "onuse": true,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 1,
+     "names": [],
+     "types": []
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!M0NBqyAEPYBmDjYA.PJ48b7sHjp9kiASM"
+  },
+  {
+   "_id": "vcho19Uf3chTIF2v",
+   "name": "Escudo Hídrico",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": false,
+   "disabled": true,
+   "system": {
+    "changes": [
+     {
+      "key": "system.attributes.defesa.bonus",
+      "value": 2,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     }
+    ],
+    "onuse": true,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 0,
+     "names": [],
+     "types": []
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!M0NBqyAEPYBmDjYA.vcho19Uf3chTIF2v"
+  }
+ ],
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>Guia de Pacto Elemental: atua como parceiro iniciante (assassino, perseguidor ou vigilante), ou veterano e mestre conforme a invocação.</p><p>Bolha: raio Sab x3 m com ar, até o fim da cena; move 9m de natação (+3m por PM).</p><p>Escudo Hídrico: +2 na Defesa; 1 PM para empurrar quem acertar corpo a corpo.</p><p>Jato (1 PM): 3d6 de impacto (+1d6 por patamar) e caído (Fort), ou empurra voluntário 6m.</p><p>Ordens usam ação de movimento; bônus acumulam com os do guia.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 233, p. 31",
+  "ativacao": {
+   "execucao": "passive",
+   "custo": 0,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "geral",
+  "subtipo": "Parceiros",
+  "chatFlavor": "",
+  "origin": "",
+  "tags": [],
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_id": "M0NBqyAEPYBmDjYA",
+ "folder": "X2Qmtn8eThrSdd0C",
+ "sort": 0,
+ "_key": "!items!M0NBqyAEPYBmDjYA"
+}

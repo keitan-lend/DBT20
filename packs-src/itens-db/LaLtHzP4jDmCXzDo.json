@@ -1,0 +1,113 @@
+{
+ "_id": "LaLtHzP4jDmCXzDo",
+ "name": "Labaredas",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [
+  {
+   "_id": "tOwpYXyOw0rAxmGx",
+   "name": "Armas flamejantes",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": false,
+   "disabled": true,
+   "system": {
+    "changes": [
+     {
+      "key": "dano",
+      "value": "1d6",
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     }
+    ],
+    "onuse": true,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 1,
+     "names": [],
+     "types": [
+      "damage"
+     ]
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!LaLtHzP4jDmCXzDo.tOwpYXyOw0rAxmGx"
+  },
+  {
+   "_id": "91n5ne9VEMKX8hcB",
+   "name": "Rajadas de fogo",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": false,
+   "disabled": true,
+   "system": {
+    "changes": [],
+    "onuse": true,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 1,
+     "names": [],
+     "types": [
+      "attack"
+     ]
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!LaLtHzP4jDmCXzDo.91n5ne9VEMKX8hcB"
+  }
+ ],
+ "folder": "sKFAWNYhKw99WytX",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p><strong>Requisitos:</strong> treinado em Fortitude e Sobrevivência.</p><p>1 PM: encanto flamejante em armas e desarmado na cena; o dado de labareda (d6) sobe um passo a cada dois outros poderes. Ao agredir, 1 PM para rajadas (alcance curto, dois dados). Movimento: cauteriza sangramento.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 233, p. 43",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "distincao",
+  "subtipo": "Senhor das Chamas",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!LaLtHzP4jDmCXzDo"
+}

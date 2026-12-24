@@ -1,0 +1,77 @@
+{
+ "_id": "KjPq17ygJrXi5T9K",
+ "name": "Escudo Cintilante",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [
+  {
+   "_id": "Er3uYHiP84qKh3Ju",
+   "name": "Campo de força",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": false,
+   "disabled": true,
+   "system": {
+    "changes": [],
+    "onuse": true,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 1,
+     "names": [],
+     "types": []
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!KjPq17ygJrXi5T9K.Er3uYHiP84qKh3Ju"
+  }
+ ],
+ "folder": "hayCL8ZNN4TwZU8z",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p><strong>Requisito:</strong> Dínamo Vivo.</p><p>+1 PM em Dínamo Vivo: +1 na Defesa por carga; quem o acerta fica ofuscado 1d4 rodadas (Fort) e você ganha uma carga. Livre: cada carga vira 5 PV temporários.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 233, p. 37",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "distincao",
+  "subtipo": "Gêmeo do Trovão",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!KjPq17ygJrXi5T9K"
+}

@@ -1,0 +1,79 @@
+{
+ "_id": "TzoQJliJcxzJUSnm",
+ "name": "Verdugo da Morte",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [
+  {
+   "_id": "lSrm1tYhSjSSaX8T",
+   "name": "Dado de dano extra",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": false,
+   "disabled": true,
+   "system": {
+    "changes": [],
+    "onuse": true,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 1,
+     "names": [],
+     "types": [
+      "attack"
+     ]
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!TzoQJliJcxzJUSnm.lSrm1tYhSjSSaX8T"
+  }
+ ],
+ "folder": "629hw5o0ZDiYXKrK",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>Origem regional de Ubani. Se já for treinado em uma perícia concedida, treine outra de classe.</p><p><strong>Benefício:</strong> treinado em Religião, proficiência com cimitarra e espada longa; 1/rodada, ao acertar com corte um alvo sangrando ou morto-vivo, 1 PM para um dado de dano extra.</p><p><strong>Itens:</strong> 2 águas bentas, cimitarra ou espada longa, símbolo sagrado, T$ 50.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 233, p. 20",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "origem",
+  "subtipo": "Verdugo da Morte",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!TzoQJliJcxzJUSnm"
+}

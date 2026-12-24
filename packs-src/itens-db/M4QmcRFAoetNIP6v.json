@@ -1,0 +1,77 @@
+{
+ "name": "Guia Elemental: Terra (Parceiro)",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+ "effects": [
+  {
+   "_id": "Cwl0Q6yg7y3XvLpm",
+   "name": "Arremesso de Rocha",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": false,
+   "disabled": true,
+   "system": {
+    "changes": [],
+    "onuse": true,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 2,
+     "names": [],
+     "types": []
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!M4QmcRFAoetNIP6v.Cwl0Q6yg7y3XvLpm"
+  }
+ ],
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>Guia de Pacto Elemental: atua como parceiro iniciante (combatente, guardião ou montaria), ou veterano e mestre conforme a invocação.</p><p>Arremesso de Rocha (2 PM): 5d6 de impacto em alcance médio (Ref evita).</p><p>Muralha: RD 10 contra corte, impacto e perfuração.</p><p>Tunelar: escalada 12m ou escavar 9m.</p><p>Ordens usam ação de movimento; bônus acumulam com os do guia.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 233, p. 32",
+  "ativacao": {
+   "execucao": "passive",
+   "custo": 0,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "geral",
+  "subtipo": "Parceiros",
+  "chatFlavor": "",
+  "origin": "",
+  "tags": [],
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_id": "M4QmcRFAoetNIP6v",
+ "folder": "X2Qmtn8eThrSdd0C",
+ "sort": 0,
+ "_key": "!items!M4QmcRFAoetNIP6v"
+}

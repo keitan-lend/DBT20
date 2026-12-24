@@ -1,0 +1,77 @@
+{
+ "_id": "AbG2YOqCtJ6gv4Gg",
+ "name": "Noite Imortal",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [
+  {
+   "_id": "VBQysdeI30CjKyYA",
+   "name": "Noite Imortal",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": false,
+   "disabled": true,
+   "system": {
+    "changes": [],
+    "onuse": true,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 2,
+     "names": [],
+     "types": []
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!AbG2YOqCtJ6gv4Gg.VBQysdeI30CjKyYA"
+  }
+ ],
+ "folder": "9npzzRCqBZnRzqNd",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p><strong>Pré-requisitos:</strong> Licantropo Verdadeiro e outro poder da distinção.</p><p>Ao assumir a forma, 2 PM para receber PV temporários iguais a 10 x poderes da distinção.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 232, p. 33",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "distincao",
+  "subtipo": "Andarilho do Ocaso",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!AbG2YOqCtJ6gv4Gg"
+}

@@ -147,6 +147,7 @@ gr[0]['choices']=[c for c in gr[0]['choices'] if nomes.get(c['uuid'].split('.')[
 gr[0]['choices']+=[{'uuid':f'Compendium.dragao-brasil-t20.itens-db.Item.{nid(ED+n)}'} for n in ('Animar Rochas','Proteção da Terra')]
 print('grants Sahiri:',[nomes.get(c['uuid'].split('.')[-1],c['uuid'][-16:]) for c in gr[0]['choices']])
 make(dah,'Sahiri',29,RAC,p('Variante de dahllan, filha de anshira. Use as habilidades de dahllan, trocando Amiga das Plantas e Armadura de Allihanna por Animar Rochas e Proteção da Terra.'),grants=gr)
+exec(open('scripts/ed232_233.py').read())
 for f in glob.glob(OUT+'/*.json'):
     d=json.load(open(f))
     for n in ('Arius','Ayla','Ignis','Kiki','Rexthor'):

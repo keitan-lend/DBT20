@@ -1,0 +1,109 @@
+{
+ "_id": "AjLd6psPXyWGDVYy",
+ "name": "Passo Instantâneo",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [
+  {
+   "_id": "tY1KFBf7TBA9AL23",
+   "name": "Passo Instantâneo",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": true,
+   "disabled": false,
+   "system": {
+    "changes": [
+     {
+      "key": "system.pericias.acro.outros",
+      "value": 2,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     }
+    ],
+    "onuse": false,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 0,
+     "names": [],
+     "types": []
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!AjLd6psPXyWGDVYy.tY1KFBf7TBA9AL23"
+  },
+  {
+   "_id": "K4TJDFgYstuCT6VS",
+   "name": "Finta livre",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": false,
+   "disabled": true,
+   "system": {
+    "changes": [],
+    "onuse": true,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 1,
+     "names": [],
+     "types": []
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!AjLd6psPXyWGDVYy.K4TJDFgYstuCT6VS"
+  }
+ ],
+ "folder": "lhrLiilZ7X6k1Gim",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p><strong>Requisitos:</strong> treinado em Acrobacia, Ardil da Lâmina.</p><p>+3m e +2 em Acrobacia; ao mover mais de 6m, 1 PM para fintar livre com Furtividade um inimigo em raio de 9m.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 233, p. 40",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "distincao",
+  "subtipo": "Retalhador Panzajiri",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!AjLd6psPXyWGDVYy"
+}

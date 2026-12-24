@@ -1,0 +1,52 @@
+{
+ "_id": "ptEjg8TjT31H0ui8",
+ "name": "Comunhão Suprema",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [],
+ "folder": "ScT8xB0wfliWto8x",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>20º nível. Imune ao dano do elemento; Moldar Elemento livre com expressão Minúscula (+4); 1/cena, movimento para receber três poderes de magia (1 PM cada para ignorar pré-requisitos); pode gastar o dobro de PM em Combate Elemental.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 233, p. 29",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "ability",
+  "subtipo": "Místico (Oficial)",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!ptEjg8TjT31H0ui8"
+}

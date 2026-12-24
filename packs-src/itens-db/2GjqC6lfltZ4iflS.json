@@ -1,0 +1,33 @@
+{
+ "_id": "2GjqC6lfltZ4iflS",
+ "name": "Místico (Oficial)",
+ "type": "classe",
+ "img": "systems/tormenta20/icons/classes/arcanista.webp",
+ "effects": [],
+ "folder": "ScT8xB0wfliWto8x",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>16 PV iniciais (+Con) e 4 por nível; 4 PM por nível, somando Sabedoria no total; armas marciais.</p><p><strong>Perícias:</strong> Misticismo e Vontade, mais 4 entre Atletismo, Conhecimento, Fortitude, Iniciativa, Luta, Ofício, Percepção, Pontaria e Reflexos.</p><p><strong>Magias:</strong> arcanas de evocação, da escola do elemento e de uma terceira à escolha; 1º círculo, 2º no 6º nível, 3º no 10º, 4º no 14º. Começa com Criar Elementos e duas de 1º círculo, mais uma a cada nível par. Atributo-chave Sabedoria; armadura leve sem teste.</p><p><strong>Níveis:</strong> 1º Afinidade, magias, Combate Elemental; 2º Língua Primordial e poder de místico (em todos os seguintes); 3º Moldar Elemento, Tradição Oral; 4º Sexto Sentido; 6º Afinidade Evoluída; 20º Comunhão Suprema.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 233, p. 24",
+  "niveis": 1,
+  "pvPorNivel": 4,
+  "pmPorNivel": 4,
+  "inicial": false,
+  "rolls": [],
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "pericias": {
+   "numero": 4,
+   "inatas": "Misticismo (Int), Vontade (Sab), mais 4 à sua escolha."
+  },
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!2GjqC6lfltZ4iflS"
+}

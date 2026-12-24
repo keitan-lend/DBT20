@@ -1,0 +1,87 @@
+{
+ "_id": "UPBWC9Y82Q9dTZUo",
+ "name": "Talho Tenebroso",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [
+  {
+   "_id": "AcsU78RgXkOVeJuc",
+   "name": "Talho Tenebroso",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": false,
+   "disabled": true,
+   "system": {
+    "changes": [
+     {
+      "key": "dano",
+      "value": "1d8",
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     }
+    ],
+    "onuse": true,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 1,
+     "names": [],
+     "types": [
+      "attack"
+     ]
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!UPBWC9Y82Q9dTZUo.AcsU78RgXkOVeJuc"
+  }
+ ],
+ "folder": "lhrLiilZ7X6k1Gim",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p><strong>Requisitos:</strong> arma de corte marcial, treinado em Furtividade e Luta.</p><p>1 PM: +1d8 de trevas (multiplica em crítico; sobe um passo a cada dois poderes); o alvo não cura PV por 1 rodada.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 233, p. 40",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "distincao",
+  "subtipo": "Retalhador Panzajiri",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!UPBWC9Y82Q9dTZUo"
+}

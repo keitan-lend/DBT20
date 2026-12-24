@@ -1,0 +1,52 @@
+{
+ "_id": "PJgt7DQnVKgpJwWo",
+ "name": "Ardil da Lâmina",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [],
+ "folder": "lhrLiilZ7X6k1Gim",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p><strong>Requisito:</strong> Talho Tenebroso.</p><p>Crítico ou acerto em desprevenido com corte: camuflagem leve contra o alvo até seu próximo turno.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 233, p. 40",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "distincao",
+  "subtipo": "Retalhador Panzajiri",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!PJgt7DQnVKgpJwWo"
+}

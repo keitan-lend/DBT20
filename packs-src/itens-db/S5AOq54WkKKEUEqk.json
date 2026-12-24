@@ -1,0 +1,92 @@
+{
+ "_id": "S5AOq54WkKKEUEqk",
+ "name": "Controlar Ar",
+ "type": "magia",
+ "img": "systems/tormenta20/icons/magias/resistencia-a-energia.webp",
+ "effects": [
+  {
+   "_id": "Z4yqzc6A3d9ceUlC",
+   "name": "+2 PM: tamanho maior",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": false,
+   "disabled": true,
+   "system": {
+    "changes": [],
+    "onuse": true,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 2,
+     "names": [],
+     "types": [
+      "spell"
+     ]
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!S5AOq54WkKKEUEqk.Z4yqzc6A3d9ceUlC"
+  }
+ ],
+ "folder": "lAi6P9ieUIdnrfE7",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>Divina 2 (transmutação). Padrão; alcance médio; cena.</p><p><strong>Ascender:</strong> ergue alvo Médio (movimento: até 6m por rodada, máx. 30m), que fica vulnerável e −2 em ataque; Fort evita. Pode derrubar voadores.</p><p><strong>Sopro:</strong> cone de 4,5m, empurrar com atributo-chave em criaturas Médias ou menores.</p><p><strong>Vento:</strong> cria, aumenta ou reduz área de vento forte.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 233, p. 33",
+  "ativacao": {
+   "execucao": "action",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "scene",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "consume": {
+   "type": "",
+   "target": "",
+   "amount": null,
+   "mpMultiplier": false
+  },
+  "efeito": "",
+  "alcance": "medium",
+  "alvo": "",
+  "area": "veja texto",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": "veja texto"
+  },
+  "rolls": [],
+  "tipo": "div",
+  "circulo": 2,
+  "preparada": false,
+  "escola": "tra",
+  "chatFlavor": "",
+  "origin": "",
+  "tags": [],
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": [],
+  "equipado2": {
+   "slot": 0,
+   "type": ""
+  }
+ },
+ "_key": "!items!S5AOq54WkKKEUEqk"
+}

@@ -1,0 +1,52 @@
+{
+ "_id": "Msnjz2mgN1L9o21y",
+ "name": "Empatia com Feras",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [],
+ "folder": "WUJmRXufTV70QonM",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>+5 em Adestramento com a espécie do seu tipo de licantropia (inclusive primitivas, reais e gigantes) e pode usar a perícia para mudar atitude e persuasão com elas.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 232, p. 14",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "ability",
+  "subtipo": "Licantropo",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!Msnjz2mgN1L9o21y"
+}

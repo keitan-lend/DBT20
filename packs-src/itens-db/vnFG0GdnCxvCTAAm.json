@@ -1,0 +1,52 @@
+{
+ "_id": "vnFG0GdnCxvCTAAm",
+ "name": "Afinidade Elemental",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [],
+ "folder": "ScT8xB0wfliWto8x",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>Escolha permanente de água, ar, fogo, luz, terra ou trevas. RD 5 contra o dano do elemento por círculo de magia que lança; ganha a perícia dele como de classe.</p><p>Água: frio, encantamento, Diplomacia, deixa lento. Ar: eletricidade, ilusão, Enganação, ofuscado. Fogo: fogo, transmutação, Acrobacia, em chamas (sem limite de 1 rodada). Luz: luz, abjuração, Cura, ofuscado. Terra: ácido, convocação, Investigação, vulnerável. Trevas: trevas, necromancia, Intimidação, não cura PV.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 233, p. 24",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "ability",
+  "subtipo": "Místico (Oficial)",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!vnFG0GdnCxvCTAAm"
+}

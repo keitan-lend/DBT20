@@ -18,7 +18,7 @@ for e in range(228,235):
 # ---------- criaturas
 T=json.load(open(glob.glob(SYS+'/ameacas/**/npc_LoboCrocodilo_*.json',recursive=True)[0]))
 ARMA=next(i for i in T['items'] if i['type']=='arma'); HAB=next(i for i in T['items'] if i['type']=='poder')
-SK={'acro':'des','atle':'for','furt':'des','inic':'des','inti':'car','perc':'sab','fort':'con','refl':'des','vont':'sab','luta':'for','pont':'des','cava':'des','guer':'int','ades':'car','dipl':'car','intu':'sab','mist':'int','reli':'sab','sobr':'sab','atua':'car','enga':'car','ladi':'des'}
+SK={'acro':'des','atle':'for','furt':'des','inic':'des','inti':'car','perc':'sab','fort':'con','refl':'des','vont':'sab','luta':'for','pont':'des','cava':'des','guer':'int','ades':'car','dipl':'car','intu':'sab','mist':'int','reli':'sab','sobr':'sab','atua':'car','enga':'car','ladi':'des','pilo':'des','inve':'int','conh':'int','intu':'sab'}
 ACT={'Livre':'free','Padrão':'action','Movimento':'move','Completa':'full','Reação':'reaction'}
 def actor(ed,page,name,nd,tipo,tam,sk,defesa,pv,mov,attrs,atks,habs,tes,sentidos=(),imune=(),rd={},ic=''):
     d=copy.deepcopy(T); i=nid(ed+'npc'+name)
@@ -147,6 +147,9 @@ c(47,'Mantícora Zumbi',3,'mor','gra',S(4,3,14,4,9),20,27,{'walk':6,'fly':9},(6,
  [('Ataques','','Duas garras.'),('Espinhos Putrefatos','Padrão','1/cena: 1d4 espinhos em alcance médio, 1d6+3 perfuração +1d6 trevas cada (Ref CD 17 metade).'),('Fraqueza Zumbi','','Dobro de dano de críticos ou de ataques no cérebro (Defesa 30).')],'Nenhum.')
 c(47,'Morrise',3,'hum','med',S(5,5,2,10,15,acro=3,ades=3,atua=3,mist=3,reli=3),20,70,{'walk':9},(1,2,0,3,2,5),atk(12,M('Chicote','1d4+8','corte')),
  [('Chicote sombrio','','Soma 2d6 de trevas. 23 PM.'),('Estalo do Chicote','Padrão','2 PM: ele e aliados em alcance curto, +2 em perícias na cena.'),('Passo Sombrio','Livre','2 PM: teletransporte em alcance curto.'),('Transferir Sofrimento','Reação','1/rodada, passa condição ou dano para a mantícora.'),('Magias','Padrão','CD 20, 3 PM cada: Amedrontar, Escuridão, Infligir Ferimentos (3d8+3), Raio do Enfraquecimento, Vitalidade Fantasma (3d10 PV temp.).')],'Dobro.')
+exec(open('scripts/criaturas_232_233.py').read())
+for _,d in A:
+    if d['system']['attributes']['nd'] in ('0.5',0.5): d['system']['attributes']['nd']='1/2'; d['system']['attributes']['nivel']['value']=1; save('criaturas-db',d)
 # ---------- diários
 G=json.load(open('scripts/gazetas.json'))
 J={}

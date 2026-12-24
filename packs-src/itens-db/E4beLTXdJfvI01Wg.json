@@ -1,0 +1,52 @@
+{
+ "_id": "E4beLTXdJfvI01Wg",
+ "name": "Ajudante Nato",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [],
+ "folder": "629hw5o0ZDiYXKrK",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>Origem regional de Ubani. Se já for treinado em uma perícia concedida, treine outra de classe.</p><p><strong>Benefício:</strong> +10 em testes para ajudar (mesmo sem treino), treinamento em uma perícia e um alikunhá.</p><p><strong>Itens:</strong> 2 essências de mana, pergaminho de 1º círculo, lança.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 233, p. 20",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "origem",
+  "subtipo": "Ajudante Nato",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!E4beLTXdJfvI01Wg"
+}

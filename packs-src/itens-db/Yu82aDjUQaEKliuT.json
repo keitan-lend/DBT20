@@ -1,0 +1,77 @@
+{
+ "_id": "Yu82aDjUQaEKliuT",
+ "name": "Em Chamas",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [
+  {
+   "_id": "LCnyOxdpnjkVGXjQ",
+   "name": "Imolar",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": false,
+   "disabled": true,
+   "system": {
+    "changes": [],
+    "onuse": true,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 2,
+     "names": [],
+     "types": []
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!Yu82aDjUQaEKliuT.LCnyOxdpnjkVGXjQ"
+  }
+ ],
+ "folder": "sKFAWNYhKw99WytX",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p><strong>Requisito:</strong> Labaredas.</p><p>Movimento e 2 PM: envolto em chamas na cena, voo igual ao deslocamento, rerrola 1 e 2 no dado de labareda; quem começa o turno a 1,5m sofre o dado e fica em chamas (Ref).</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 233, p. 43",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "distincao",
+  "subtipo": "Senhor das Chamas",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!Yu82aDjUQaEKliuT"
+}

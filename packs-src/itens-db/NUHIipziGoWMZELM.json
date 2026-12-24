@@ -1,0 +1,85 @@
+{
+ "_id": "NUHIipziGoWMZELM",
+ "name": "Linhagem Kipane: Trevas",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [
+  {
+   "_id": "QrT3ipEFGYmzoiyE",
+   "name": "Linhagem (Trevas)",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": true,
+   "disabled": false,
+   "system": {
+    "changes": [
+     {
+      "key": "system.pericias.furt.outros",
+      "value": 2,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     }
+    ],
+    "onuse": false,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 0,
+     "names": [],
+     "types": []
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!NUHIipziGoWMZELM.QrT3ipEFGYmzoiyE"
+  }
+ ],
+ "folder": "2YymikTDrzKz9wRZ",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>+2 em Furtividade e em resistência contra venenos.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 233, p. 17",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "racial",
+  "subtipo": "Qareen Ubaneri",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!NUHIipziGoWMZELM"
+}

@@ -1,0 +1,52 @@
+{
+ "_id": "36LiQJ0nAhZtkLeg",
+ "name": "Celebrante da Vida",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [],
+ "folder": "629hw5o0ZDiYXKrK",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>Origem regional de Ubani. Se já for treinado em uma perícia concedida, treine outra de classe.</p><p><strong>Benefício:</strong> treinado em Diplomacia e Religião; de traje da corte, +5 em Diplomacia para mudar atitude de ubaneris.</p><p><strong>Itens:</strong> pergaminho de Bênção, poção de Santuário, símbolo sagrado, traje da corte.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 233, p. 20",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "origem",
+  "subtipo": "Celebrante da Vida",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!36LiQJ0nAhZtkLeg"
+}

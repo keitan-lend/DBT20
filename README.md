@@ -15,14 +15,15 @@ Pasta **Dragão Brasil** nos compêndios: Materiais (por edição), Criaturas, G
 | 229 | parceiros e Breves Jornadas | sim | Vectora |
 | 230 | criaturas do Pesadelo e Breves Jornadas | sim | — |
 | 231 | classe variante Miragem (Oficial), raça Sahiri, origens, poderes e criaturas | sim | — |
-| 232–233 | pendente | sim | — |
+| 232 | licantropia, Andarilho do Ocaso e criaturas | sim | — |
+| 233 | Místico (Oficial), qareen ubaneri, origens, zipana, magia, 3 distinções e criaturas | sim | — |
 | 234 | pendente | sim | Peregrinações |
 
 O Supremo Tribunal Regreiro (STR) e a narrativa das aventuras não entram.
 
 Ao importar uma edição, desmarque em **Conteúdo a importar** o que não quiser.
 
-**Com Suplementos de Arton:** a versão oficial da Miragem aparece como **Miragem (Oficial)**, para não se misturar com a da DB 199.
+**Com Suplementos de Arton:** as versões oficiais aparecem como **Miragem (Oficial)** e **Místico (Oficial)**, para não se misturar com a da DB 199.
 
 ## Instalação
 
@@ -38,10 +39,10 @@ Depois ative o módulo no mundo. Requer Foundry v14 e Tormenta20 1.6.7 ou superi
 
 ```
 git add -A
-git commit -m "v0.3.1"
+git commit -m "v0.4.0"
 git push
-git tag v0.3.1
-git push origin v0.3.1
+git tag v0.4.0
+git push origin v0.4.0
 ```
 
 O GitHub Actions compila o compêndio e cria a release. A versão vem da tag.

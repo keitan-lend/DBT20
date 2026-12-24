@@ -1,0 +1,52 @@
+{
+ "_id": "j3VzZo89yuKcxCg6",
+ "name": "Moldar Fogo",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [],
+ "folder": "sKFAWNYhKw99WytX",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p><strong>Requisito:</strong> Labaredas.</p><p>Explosão de Chamas e Bola de Fogo como magias simuladas; com cinco poderes, Muralha Elemental (fogo). Se já as conhecer, −1 PM.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 233, p. 43",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "distincao",
+  "subtipo": "Senhor das Chamas",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!j3VzZo89yuKcxCg6"
+}

@@ -1,0 +1,77 @@
+{
+ "_id": "lnEBOv7v6GhPEXk1",
+ "name": "Atração e Repulsão",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [
+  {
+   "_id": "dAB3ED1DI0axo19p",
+   "name": "Atrair ou repelir",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": false,
+   "disabled": true,
+   "system": {
+    "changes": [],
+    "onuse": true,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 1,
+     "names": [],
+     "types": []
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!lnEBOv7v6GhPEXk1.dAB3ED1DI0axo19p"
+  }
+ ],
+ "folder": "hayCL8ZNN4TwZU8z",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p><strong>Requisito:</strong> Dínamo Vivo.</p><p>Com carga, movimento e 1 PM: move metal ou criatura com metal em alcance curto (+1 PM para quem tem ferro no sangue). Padrão e cargas: onda de 1d6 e 1,5m de empurrão por carga (Ref).</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 233, p. 37",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "distincao",
+  "subtipo": "Gêmeo do Trovão",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!lnEBOv7v6GhPEXk1"
+}

@@ -1,0 +1,79 @@
+{
+ "_id": "FU8IpoROMn0JE6na",
+ "name": "Obliterar",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [
+  {
+   "_id": "93B5ZRjcXPQfJ1x3",
+   "name": "Obliterar (por PM)",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": false,
+   "disabled": true,
+   "system": {
+    "changes": [],
+    "onuse": true,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 1,
+     "names": [],
+     "types": [
+      "damage"
+     ]
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!FU8IpoROMn0JE6na.93B5ZRjcXPQfJ1x3"
+  }
+ ],
+ "folder": "sKFAWNYhKw99WytX",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p><strong>Requisito:</strong> Labaredas.</p><p>Cada PM dá um dado extra de fogo (máx. poderes da distinção); +1 PM ignora redução e +3 PM ignora imunidade.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 233, p. 43",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "distincao",
+  "subtipo": "Senhor das Chamas",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!FU8IpoROMn0JE6na"
+}

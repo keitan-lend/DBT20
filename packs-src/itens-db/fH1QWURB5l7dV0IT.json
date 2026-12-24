@@ -1,0 +1,77 @@
+{
+ "_id": "fH1QWURB5l7dV0IT",
+ "name": "Salto Trovejante",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [
+  {
+   "_id": "4irdnhT8mZTU7KTQ",
+   "name": "Voar 9m",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": false,
+   "disabled": true,
+   "system": {
+    "changes": [],
+    "onuse": true,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 1,
+     "names": [],
+     "types": []
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!fH1QWURB5l7dV0IT.4irdnhT8mZTU7KTQ"
+  }
+ ],
+ "folder": "hayCL8ZNN4TwZU8z",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p><strong>Requisito:</strong> Atração e Repulsão.</p><p>+1,5m de deslocamento por carga; 1 PM para voar 9m como ação livre. Uma carga na decolagem ou pouso atordoa a 1,5m (Fort, 1/cena).</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 233, p. 37",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "distincao",
+  "subtipo": "Gêmeo do Trovão",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!fH1QWURB5l7dV0IT"
+}

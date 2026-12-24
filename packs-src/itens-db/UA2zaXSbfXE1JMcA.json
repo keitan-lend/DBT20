@@ -1,0 +1,77 @@
+{
+ "_id": "UA2zaXSbfXE1JMcA",
+ "name": "Dínamo Vivo",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [
+  {
+   "_id": "fexJSgr0Y2KODdKZ",
+   "name": "Gerar carga (por PM)",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": false,
+   "disabled": true,
+   "system": {
+    "changes": [],
+    "onuse": true,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 1,
+     "names": [],
+     "types": []
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!UA2zaXSbfXE1JMcA.fexJSgr0Y2KODdKZ"
+  }
+ ],
+ "folder": "hayCL8ZNN4TwZU8z",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p><strong>Requisitos:</strong> treinado em Reflexos e Vontade.</p><p>Movimento: cada PM gera uma carga (máx. poderes + Con). Armas naturais ou de metal: +1 de eletricidade por carga. Ação padrão: raio em linha de 30m, 1d6 por carga e ofuscado 1d4 rodadas (Ref metade).</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 233, p. 35",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "distincao",
+  "subtipo": "Gêmeo do Trovão",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!UA2zaXSbfXE1JMcA"
+}

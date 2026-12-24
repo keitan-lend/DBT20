@@ -1,0 +1,52 @@
+{
+ "_id": "iV0bCxJp2GThryUj",
+ "name": "Transformação Incontrolável",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [],
+ "folder": "WUJmRXufTV70QonM",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>Ao presenciar dano letal, transforma-se na próxima noite até o amanhecer, sob controle do mestre, e não lembra de nada.</p><p>Se souber da condição, Vontade CD 25 (+5 por teste anterior bem-sucedido) evita; −5 se participou da violência. Falhar zera a CD para 25.</p><p>Cura: Purificação (aprimoramento contra encantamento, necromancia e transmutação) ou remoção de maldição.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 232, p. 14",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "ability",
+  "subtipo": "Licantropo",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!iV0bCxJp2GThryUj"
+}

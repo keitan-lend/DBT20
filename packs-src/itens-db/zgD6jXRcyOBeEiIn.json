@@ -1,0 +1,78 @@
+{
+ "name": "Qareen Ubaneri",
+ "type": "race",
+ "img": "systems/tormenta20/icons/racas/qareen.webp",
+ "system": {
+  "description": {
+   "value": "<p>Variante de qareen. Modificadores: Sabedoria +1 e +1 em outros dois atributos. Troca Desejos por uma Linhagem Kipane (escolha só uma).</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 233, p. 17",
+  "origin": "",
+  "tags": [],
+  "rolltags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "atributos": {
+   "for": 0,
+   "des": 0,
+   "con": 0,
+   "int": 0,
+   "sab": 1,
+   "car": 0
+  },
+  "atributosDinamicos": {
+   "value": [],
+   "description": "+1 em dois atributos"
+  },
+  "grants": [
+   {
+    "title": "",
+    "desc": "",
+    "type": "multi",
+    "choices": [
+     {
+      "uuid": "Compendium.tormenta20.poderes.Item.hpb7TnXraUY1qevb"
+     },
+     {
+      "uuid": "Compendium.tormenta20.poderes.Item.0xjrY8gMCz8uLT2M"
+     }
+    ]
+   },
+   {
+    "title": "Linhagem Kipane",
+    "desc": "Escolha uma",
+    "type": "multi",
+    "choices": [
+     {
+      "uuid": "Compendium.dragao-brasil-t20.itens-db.Item.UaB1QGi3CccxG9Rt"
+     },
+     {
+      "uuid": "Compendium.dragao-brasil-t20.itens-db.Item.Scese0Ot7sZ6PxAN"
+     },
+     {
+      "uuid": "Compendium.dragao-brasil-t20.itens-db.Item.wQKHOij4Ty9dnJNk"
+     },
+     {
+      "uuid": "Compendium.dragao-brasil-t20.itens-db.Item.UO401nzghBcUJcDC"
+     },
+     {
+      "uuid": "Compendium.dragao-brasil-t20.itens-db.Item.NUzs0Bz4EzTjet8V"
+     },
+     {
+      "uuid": "Compendium.dragao-brasil-t20.itens-db.Item.NUHIipziGoWMZELM"
+     }
+    ]
+   }
+  ],
+  "automationtags": [],
+  "skills": [],
+  "rolls": []
+ },
+ "effects": [],
+ "folder": "2YymikTDrzKz9wRZ",
+ "flags": {},
+ "_id": "zgD6jXRcyOBeEiIn",
+ "sort": 700000,
+ "_key": "!items!zgD6jXRcyOBeEiIn"
+}

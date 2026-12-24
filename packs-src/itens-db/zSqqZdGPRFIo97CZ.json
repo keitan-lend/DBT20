@@ -1,0 +1,85 @@
+{
+ "_id": "zSqqZdGPRFIo97CZ",
+ "name": "Comunhão Elétrica (Marca)",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [
+  {
+   "_id": "vC56h0pFHuRQY7Og",
+   "name": "Comunhão Elétrica",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": true,
+   "disabled": false,
+   "system": {
+    "changes": [
+     {
+      "key": "system.tracos.resistencias.eletricidade.bonus",
+      "value": 10,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     }
+    ],
+    "onuse": false,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 0,
+     "names": [],
+     "types": []
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!zSqqZdGPRFIo97CZ.vC56h0pFHuRQY7Og"
+  }
+ ],
+ "folder": "hayCL8ZNN4TwZU8z",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p><strong>Admissão:</strong> elo profundo com um elemental.</p><p>RD de eletricidade 10 (+5 por poder da distinção) e vulnerabilidade a ácido. CD pode usar o atributo-chave de magias.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 233, p. 35",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "distincao",
+  "subtipo": "Gêmeo do Trovão",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!zSqqZdGPRFIo97CZ"
+}

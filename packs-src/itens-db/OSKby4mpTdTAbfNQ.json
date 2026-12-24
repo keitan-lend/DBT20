@@ -1,0 +1,87 @@
+{
+ "_id": "OSKby4mpTdTAbfNQ",
+ "name": "Licantropo Verdadeiro",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [
+  {
+   "_id": "9iwBrBQ1XqExc0Lk",
+   "name": "Bônus na forma (+1, base)",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": false,
+   "disabled": true,
+   "system": {
+    "changes": [
+     {
+      "key": "ataque",
+      "value": "1",
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     }
+    ],
+    "onuse": true,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 0,
+     "names": [],
+     "types": [
+      "attack"
+     ]
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!OSKby4mpTdTAbfNQ.9iwBrBQ1XqExc0Lk"
+  }
+ ],
+ "folder": "9npzzRCqBZnRzqNd",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p><strong>Pré-requisitos:</strong> Controlar Licantropia, treinado em Percepção e Sobrevivência.</p><p>Na forma híbrida ou de fera: +1 em ataque, Percepção, Sobrevivência e Defesa, +1 a cada dois outros poderes da distinção.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 232, p. 33",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "distincao",
+  "subtipo": "Andarilho do Ocaso",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!OSKby4mpTdTAbfNQ"
+}

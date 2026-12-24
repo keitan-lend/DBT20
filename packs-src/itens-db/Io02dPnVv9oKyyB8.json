@@ -1,0 +1,77 @@
+{
+ "name": "Guia Elemental: Fogo (Parceiro)",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+ "effects": [
+  {
+   "_id": "QX86MQoklURKTvWW",
+   "name": "Chicote de Chamas",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": false,
+   "disabled": true,
+   "system": {
+    "changes": [],
+    "onuse": true,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 2,
+     "names": [],
+     "types": []
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!Io02dPnVv9oKyyB8.QX86MQoklURKTvWW"
+  }
+ ],
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>Guia de Pacto Elemental: atua como parceiro iniciante (atirador, combatente ou fortão), ou veterano e mestre conforme a invocação.</p><p>Aura de Calor: inimigos que terminem o turno adjacentes sofrem 2d6+2 de fogo.</p><p>Chicote (2 PM): 4d6 de fogo em alcance curto (Ref metade).</p><p>Labareda Propulsora: +10 em Atletismo para correr e saltar.</p><p>Ordens usam ação de movimento; bônus acumulam com os do guia.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 233, p. 31",
+  "ativacao": {
+   "execucao": "passive",
+   "custo": 0,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "geral",
+  "subtipo": "Parceiros",
+  "chatFlavor": "",
+  "origin": "",
+  "tags": [],
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_id": "Io02dPnVv9oKyyB8",
+ "folder": "X2Qmtn8eThrSdd0C",
+ "sort": 0,
+ "_key": "!items!Io02dPnVv9oKyyB8"
+}

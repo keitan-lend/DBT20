@@ -1,0 +1,85 @@
+{
+ "_id": "TVElsjvQdaTsYGnl",
+ "name": "Abraço da Chama (Marca)",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [
+  {
+   "_id": "1LVJQSWdZF6M9Q6p",
+   "name": "Abraço da Chama",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": true,
+   "disabled": false,
+   "system": {
+    "changes": [
+     {
+      "key": "system.tracos.resistencias.fogo.bonus",
+      "value": 10,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     }
+    ],
+    "onuse": false,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 0,
+     "names": [],
+     "types": []
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!TVElsjvQdaTsYGnl.1LVJQSWdZF6M9Q6p"
+  }
+ ],
+ "folder": "sKFAWNYhKw99WytX",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p><strong>Admissão:</strong> treino em clima extremo e provações em Pyra.</p><p>RD de fogo 10 (+5 por poder) e vulnerabilidade a frio. CD pode usar o atributo-chave de magias.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 233, p. 41",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "distincao",
+  "subtipo": "Senhor das Chamas",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!TVElsjvQdaTsYGnl"
+}

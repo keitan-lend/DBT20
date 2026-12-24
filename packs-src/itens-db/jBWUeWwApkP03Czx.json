@@ -1,0 +1,52 @@
+{
+ "_id": "jBWUeWwApkP03Czx",
+ "name": "Super Choque",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [],
+ "folder": "hayCL8ZNN4TwZU8z",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p><strong>Requisitos:</strong> Escudo Cintilante e Salto Trovejante.</p><p>Raios causam 1d12 por carga (+1 PM ignora redução); críticos atordoam (Fort, 1/cena); gera cargas como ação livre 1/rodada.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 233, p. 37",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "distincao",
+  "subtipo": "Gêmeo do Trovão",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!jBWUeWwApkP03Czx"
+}

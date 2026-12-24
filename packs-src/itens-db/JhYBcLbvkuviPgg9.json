@@ -1,0 +1,79 @@
+{
+ "_id": "JhYBcLbvkuviPgg9",
+ "name": "Licantropia: Rato",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [
+  {
+   "_id": "bxyPYED9Hxu9LBAG",
+   "name": "Mordida extra",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": false,
+   "disabled": true,
+   "system": {
+    "changes": [],
+    "onuse": true,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 1,
+     "names": [],
+     "types": [
+      "attack"
+     ]
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!JhYBcLbvkuviPgg9.bxyPYED9Hxu9LBAG"
+  }
+ ],
+ "folder": "WUJmRXufTV70QonM",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>Forma híbrida: mordida 1d6 (perfuração) e duas garras 1d6 (corte); 1/rodada, ao agredir com outra arma, 1 PM para um ataque extra de mordida e 1 PM para um de garra livre.</p><p><strong>Híbrida (Rato):</strong> Escalada igual a metade do deslocamento; crítico na mordida avaria a armadura (sem armadura, +1 no multiplicador).</p><p><strong>Fera:</strong> Minúsculo, 12m, escalada 6m, mordida; mesmo efeito de crítico.</p><p>Na forma de fera não fala, empunha itens nem lança magias; Enganação +10 para passar por animal comum. O equipamento vestido some, mas os efeitos continuam.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 232, p. 15",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "ability",
+  "subtipo": "Licantropo",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!JhYBcLbvkuviPgg9"
+}
