@@ -1147,12 +1147,18 @@
        "aumenta": false,
        "custo": 2,
        "names": [],
-       "types": []
+       "types": [
+        "self"
+       ]
       }
      },
      "description": "<p>Ação de movimento: chama 1d4+1 guaxininjas em alcance curto. Uma vez por aventura.</p>",
      "statuses": [],
-     "flags": {}
+     "flags": {
+      "tormenta20": {
+       "fonte": "parceiro"
+      }
+     }
     }
    ],
    "flags": {},
@@ -1222,12 +1228,18 @@
        "aumenta": false,
        "custo": 1,
        "names": [],
-       "types": []
+       "types": [
+        "self"
+       ]
       }
      },
      "description": "<p>Uma vez por rodada, cura 2d6 PV de uma criatura em alcance curto.</p>",
      "statuses": [],
-     "flags": {}
+     "flags": {
+      "tormenta20": {
+       "fonte": "parceiro"
+      }
+     }
     },
     {
      "_id": "R4XkwzbGQTWtnky9",
@@ -1252,7 +1264,11 @@
      },
      "description": "<p>Reduz em 2 PM o custo de magias que geram cura.</p>",
      "statuses": [],
-     "flags": {}
+     "flags": {
+      "tormenta20": {
+       "fonte": "parceiro"
+      }
+     }
     },
     {
      "_id": "OEj16SmDMrVNfO0M",
@@ -1270,12 +1286,18 @@
        "aumenta": false,
        "custo": 3,
        "names": [],
-       "types": []
+       "types": [
+        "self"
+       ]
       }
      },
      "description": "<p>Cura 6d6 PV de uma criatura em alcance curto.</p>",
      "statuses": [],
-     "flags": {}
+     "flags": {
+      "tormenta20": {
+       "fonte": "parceiro"
+      }
+     }
     }
    ],
    "flags": {},
@@ -3126,7 +3148,7 @@
       "treinado": true,
       "st": false,
       "pda": false,
-      "size": false,
+      "size": true,
       "custom": false,
       "label": ""
      },
@@ -4086,7 +4108,7 @@
       "treinado": false,
       "st": false,
       "pda": false,
-      "size": false,
+      "size": true,
       "custom": false,
       "label": ""
      },
@@ -5277,7 +5299,7 @@
       "treinado": false,
       "st": false,
       "pda": false,
-      "size": false,
+      "size": true,
       "custom": false,
       "label": ""
      },

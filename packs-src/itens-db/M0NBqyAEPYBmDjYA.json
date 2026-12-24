@@ -19,12 +19,18 @@
      "aumenta": false,
      "custo": 1,
      "names": [],
-     "types": []
+     "types": [
+      "self"
+     ]
     }
    },
    "description": "",
    "statuses": [],
-   "flags": {},
+   "flags": {
+    "tormenta20": {
+     "fonte": "parceiro"
+    }
+   },
    "_key": "!items.effects!M0NBqyAEPYBmDjYA.PJ48b7sHjp9kiASM"
   },
   {
@@ -51,12 +57,18 @@
      "aumenta": false,
      "custo": 0,
      "names": [],
-     "types": []
+     "types": [
+      "self"
+     ]
     }
    },
    "description": "",
    "statuses": [],
-   "flags": {},
+   "flags": {
+    "tormenta20": {
+     "fonte": "parceiro"
+    }
+   },
    "_key": "!items.effects!M0NBqyAEPYBmDjYA.vcho19Uf3chTIF2v"
   }
  ],

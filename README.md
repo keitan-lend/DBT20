@@ -39,10 +39,10 @@ Depois ative o módulo no mundo. Requer Foundry v14 e Tormenta20 1.6.7 ou superi
 
 ```
 git add -A
-git commit -m "v0.5.0"
+git commit -m "v0.5.1"
 git push
-git tag v0.5.0
-git push origin v0.5.0
+git tag v0.5.1
+git push origin v0.5.1
 ```
 
 O GitHub Actions compila o compêndio e cria a release. A versão vem da tag.

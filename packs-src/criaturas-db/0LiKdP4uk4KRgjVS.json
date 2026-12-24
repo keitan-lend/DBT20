@@ -760,7 +760,7 @@
   },
   {
    "folder": null,
-   "name": "Cura Acelerada",
+   "name": "Cura Acelerada 10",
    "type": "poder",
    "img": "icons/svg/aura.svg",
    "system": {
@@ -807,8 +807,8 @@
    "effects": [],
    "sort": 200000,
    "flags": {},
-   "_id": "auZv96eaLY7Cjz4G",
-   "_key": "!actors.items!0LiKdP4uk4KRgjVS.auZv96eaLY7Cjz4G"
+   "_id": "PzBqJCdXgUMzhH7K",
+   "_key": "!actors.items!0LiKdP4uk4KRgjVS.PzBqJCdXgUMzhH7K"
   },
   {
    "folder": null,
@@ -1329,11 +1329,11 @@
    },
    "furt": {
     "atributo": "des",
-    "outros": 2,
+    "outros": 4,
     "treinado": true,
     "st": false,
     "pda": false,
-    "size": false,
+    "size": true,
     "custom": false,
     "label": ""
    },

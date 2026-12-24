@@ -19,12 +19,18 @@
      "aumenta": false,
      "custo": 2,
      "names": [],
-     "types": []
+     "types": [
+      "self"
+     ]
     }
    },
    "description": "",
    "statuses": [],
-   "flags": {},
+   "flags": {
+    "tormenta20": {
+     "fonte": "parceiro"
+    }
+   },
    "_key": "!items.effects!mKKScWyvUe5rnnq4.3Z5B4hDJAcu7d7yC"
   }
  ],

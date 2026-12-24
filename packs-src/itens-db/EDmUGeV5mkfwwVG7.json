@@ -29,8 +29,7 @@
      "custo": 1,
      "names": [],
      "types": [
-      "attack",
-      "damage"
+      "attack"
      ]
     }
    },
@@ -64,8 +63,7 @@
      "custo": 2,
      "names": [],
      "types": [
-      "attack",
-      "damage"
+      "attack"
      ]
     }
    },
@@ -99,8 +97,7 @@
      "custo": 3,
      "names": [],
      "types": [
-      "attack",
-      "damage"
+      "attack"
      ]
     }
    },
@@ -134,8 +131,7 @@
      "custo": 4,
      "names": [],
      "types": [
-      "attack",
-      "damage"
+      "attack"
      ]
     }
    },

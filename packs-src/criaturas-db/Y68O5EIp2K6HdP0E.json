@@ -760,7 +760,7 @@
   },
   {
    "folder": null,
-   "name": "Cura Acelerada",
+   "name": "Cura Acelerada 5",
    "type": "poder",
    "img": "icons/svg/aura.svg",
    "system": {
@@ -807,8 +807,8 @@
    "effects": [],
    "sort": 200000,
    "flags": {},
-   "_id": "buqQLjkPmEEurH7z",
-   "_key": "!actors.items!Y68O5EIp2K6HdP0E.buqQLjkPmEEurH7z"
+   "_id": "yWsZs0o1ysmEXU2M",
+   "_key": "!actors.items!Y68O5EIp2K6HdP0E.yWsZs0o1ysmEXU2M"
   },
   {
    "folder": null,
@@ -1281,7 +1281,7 @@
     "treinado": true,
     "st": false,
     "pda": false,
-    "size": false,
+    "size": true,
     "custom": false,
     "label": ""
    },

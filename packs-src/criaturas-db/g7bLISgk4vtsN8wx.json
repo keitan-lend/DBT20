@@ -861,11 +861,11 @@
    },
    "furt": {
     "atributo": "des",
-    "outros": 2,
+    "outros": 4,
     "treinado": false,
     "st": false,
     "pda": false,
-    "size": false,
+    "size": true,
     "custom": false,
     "label": ""
    },

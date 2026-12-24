@@ -1073,7 +1073,7 @@
     "treinado": true,
     "st": false,
     "pda": false,
-    "size": false,
+    "size": true,
     "custom": false,
     "label": ""
    },

@@ -29,6 +29,7 @@ def folder(cat,i=0):
     return mkf(ED+cat,cat,top,len(folders))
 def effect(item,name,changes,desc='',onuse=False,cost=0,aumenta=False,types=None,off=False):
     e=nid(item+name)
+    if onuse and types is not None: types=list(dict.fromkeys('attack' if t=='damage' else t for t in types)) or ['self']
     return {'_id':e,'name':name,'type':'base','img':'icons/svg/upgrade.svg','transfer':not onuse,'disabled':onuse or off,
       'system':{'changes':[{'key':k,'value':v,'type':t,'phase':'initial','priority':None} for k,v,t in changes],'onuse':onuse,
       'abilityUse':{'description':'','automatic':False,'aumenta':aumenta,'custo':cost,'names':[],'types':types if types is not None else (['self'] if onuse else [])}},
@@ -149,6 +150,11 @@ print('grants Sahiri:',[nomes.get(c['uuid'].split('.')[-1],c['uuid'][-16:]) for 
 make(dah,'Sahiri',29,RAC,p('Variante de dahllan, filha de anshira. Use as habilidades de dahllan, trocando Amiga das Plantas e Armadura de Allihanna por Animar Rochas e Proteção da Terra.'),grants=gr)
 exec(open('scripts/ed232_233.py').read())
 exec(open('scripts/ed234.py').read())
+for f in glob.glob(OUT+'/*.json'):
+    d=json.load(open(f))
+    if d.get('type')=='poder' and d.get('system',{}).get('subtipo')=='Parceiros' and d.get('effects'):
+        for e in d['effects']: e['flags']={'tormenta20':{'fonte':'parceiro'}}
+        json.dump(d,open(f,'w'),ensure_ascii=False,indent=1)
 for f in glob.glob(OUT+'/*.json'):
     d=json.load(open(f))
     for n in ('Arius','Ayla','Ignis','Kiki','Rexthor'):

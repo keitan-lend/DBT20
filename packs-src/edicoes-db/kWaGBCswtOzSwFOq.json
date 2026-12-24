@@ -42,7 +42,11 @@
      },
      "description": "",
      "statuses": [],
-     "flags": {}
+     "flags": {
+      "tormenta20": {
+       "fonte": "parceiro"
+      }
+     }
     },
     {
      "_id": "nKu9KCPUozX0KUjP",
@@ -87,7 +91,11 @@
      },
      "description": "",
      "statuses": [],
-     "flags": {}
+     "flags": {
+      "tormenta20": {
+       "fonte": "parceiro"
+      }
+     }
     },
     {
      "_id": "9Jt8inYOzaoQstIG",
@@ -132,7 +140,11 @@
      },
      "description": "<p>Você não fica surpreendido nem pode ser flanqueado.</p>",
      "statuses": [],
-     "flags": {}
+     "flags": {
+      "tormenta20": {
+       "fonte": "parceiro"
+      }
+     }
     },
     {
      "_id": "toMgSzW6qKpME56H",
@@ -165,7 +177,11 @@
      },
      "description": "<p>Uma vez por rodada.</p>",
      "statuses": [],
-     "flags": {}
+     "flags": {
+      "tormenta20": {
+       "fonte": "parceiro"
+      }
+     }
     }
    ],
    "flags": {},
@@ -255,7 +271,11 @@
      },
      "description": "",
      "statuses": [],
-     "flags": {}
+     "flags": {
+      "tormenta20": {
+       "fonte": "parceiro"
+      }
+     }
     },
     {
      "_id": "Id4bwMJA8ijNs3Jr",
@@ -293,7 +313,11 @@
      },
      "description": "",
      "statuses": [],
-     "flags": {}
+     "flags": {
+      "tormenta20": {
+       "fonte": "parceiro"
+      }
+     }
     },
     {
      "_id": "LTdp2jBq3fBSADav",
@@ -331,7 +355,11 @@
      },
      "description": "",
      "statuses": [],
-     "flags": {}
+     "flags": {
+      "tormenta20": {
+       "fonte": "parceiro"
+      }
+     }
     }
    ],
    "flags": {},
@@ -435,7 +463,11 @@
      },
      "description": "",
      "statuses": [],
-     "flags": {}
+     "flags": {
+      "tormenta20": {
+       "fonte": "parceiro"
+      }
+     }
     },
     {
      "_id": "l8WN2GBMlsx0PLAA",
@@ -508,7 +540,11 @@
      },
      "description": "",
      "statuses": [],
-     "flags": {}
+     "flags": {
+      "tormenta20": {
+       "fonte": "parceiro"
+      }
+     }
     },
     {
      "_id": "nFRhQqIUzlpExLxq",
@@ -581,7 +617,11 @@
      },
      "description": "",
      "statuses": [],
-     "flags": {}
+     "flags": {
+      "tormenta20": {
+       "fonte": "parceiro"
+      }
+     }
     },
     {
      "_id": "JsuUJCa3YvZKZeUT",
@@ -614,7 +654,11 @@
      },
      "description": "",
      "statuses": [],
-     "flags": {}
+     "flags": {
+      "tormenta20": {
+       "fonte": "parceiro"
+      }
+     }
     }
    ],
    "flags": {},
@@ -704,7 +748,11 @@
      },
      "description": "<p>Some o mesmo bônus em Ofício (cozinheiro).</p>",
      "statuses": [],
-     "flags": {}
+     "flags": {
+      "tormenta20": {
+       "fonte": "parceiro"
+      }
+     }
     },
     {
      "_id": "k4KsBcqh9swpLYBG",
@@ -742,7 +790,11 @@
      },
      "description": "<p>Some o mesmo bônus em Ofício (cozinheiro).</p>",
      "statuses": [],
-     "flags": {}
+     "flags": {
+      "tormenta20": {
+       "fonte": "parceiro"
+      }
+     }
     },
     {
      "_id": "bEXOEQ6ByzMdqc5R",
@@ -780,7 +832,11 @@
      },
      "description": "<p>Some o mesmo bônus em Ofício (cozinheiro).</p>",
      "statuses": [],
-     "flags": {}
+     "flags": {
+      "tormenta20": {
+       "fonte": "parceiro"
+      }
+     }
     }
    ],
    "flags": {},
@@ -891,7 +947,11 @@
      },
      "description": "",
      "statuses": [],
-     "flags": {}
+     "flags": {
+      "tormenta20": {
+       "fonte": "parceiro"
+      }
+     }
     },
     {
      "_id": "ATa7LXC5mYruETN4",
@@ -950,7 +1010,11 @@
      },
      "description": "",
      "statuses": [],
-     "flags": {}
+     "flags": {
+      "tormenta20": {
+       "fonte": "parceiro"
+      }
+     }
     },
     {
      "_id": "IRVNM9dW7Z9BGcar",
@@ -1009,7 +1073,11 @@
      },
      "description": "<p>Vale também para um aliado adjacente.</p>",
      "statuses": [],
-     "flags": {}
+     "flags": {
+      "tormenta20": {
+       "fonte": "parceiro"
+      }
+     }
     }
    ],
    "flags": {},
@@ -1890,7 +1958,7 @@
       "treinado": false,
       "st": false,
       "pda": false,
-      "size": false,
+      "size": true,
       "custom": false,
       "label": ""
      },
@@ -3058,7 +3126,7 @@
       "treinado": false,
       "st": false,
       "pda": false,
-      "size": false,
+      "size": true,
       "custom": false,
       "label": ""
      },
@@ -4145,7 +4213,7 @@
       "treinado": false,
       "st": false,
       "pda": false,
-      "size": false,
+      "size": true,
       "custom": false,
       "label": ""
      },
@@ -5230,11 +5298,11 @@
      },
      "furt": {
       "atributo": "des",
-      "outros": 0,
+      "outros": 5,
       "treinado": true,
       "st": false,
       "pda": false,
-      "size": false,
+      "size": true,
       "custom": false,
       "label": ""
      },

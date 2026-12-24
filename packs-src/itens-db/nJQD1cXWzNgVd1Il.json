@@ -39,7 +39,11 @@
    },
    "description": "<p>Some o mesmo bônus em Ofício (cozinheiro).</p>",
    "statuses": [],
-   "flags": {},
+   "flags": {
+    "tormenta20": {
+     "fonte": "parceiro"
+    }
+   },
    "_key": "!items.effects!nJQD1cXWzNgVd1Il.Cd59deWv6gJZGq5V"
   },
   {
@@ -78,7 +82,11 @@
    },
    "description": "<p>Some o mesmo bônus em Ofício (cozinheiro).</p>",
    "statuses": [],
-   "flags": {},
+   "flags": {
+    "tormenta20": {
+     "fonte": "parceiro"
+    }
+   },
    "_key": "!items.effects!nJQD1cXWzNgVd1Il.k4KsBcqh9swpLYBG"
   },
   {
@@ -117,7 +125,11 @@
    },
    "description": "<p>Some o mesmo bônus em Ofício (cozinheiro).</p>",
    "statuses": [],
-   "flags": {},
+   "flags": {
+    "tormenta20": {
+     "fonte": "parceiro"
+    }
+   },
    "_key": "!items.effects!nJQD1cXWzNgVd1Il.bEXOEQ6ByzMdqc5R"
   }
  ],

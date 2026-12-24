@@ -19,12 +19,18 @@
      "aumenta": false,
      "custo": 2,
      "names": [],
-     "types": []
+     "types": [
+      "self"
+     ]
     }
    },
    "description": "<p>Ação de movimento: chama 1d4+1 guaxininjas em alcance curto. Uma vez por aventura.</p>",
    "statuses": [],
-   "flags": {},
+   "flags": {
+    "tormenta20": {
+     "fonte": "parceiro"
+    }
+   },
    "_key": "!items.effects!4psckBfdIQZ8Dp0z.Wap9KA66KB26Tikq"
   }
  ],

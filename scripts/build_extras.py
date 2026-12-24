@@ -45,6 +45,9 @@ def actor(ed,page,name,nd,tipo,tam,sk,defesa,pv,mov,attrs,atks,habs,tes,sentidos
     for k,val in sk.items():
         base=meio+(a[SK[k]] or 0); ct=base+tr; t=abs(ct-val)<abs(base-val) or val==ct
         s['pericias'][k].update(treinado=t,outros=val-(ct if t else base))
+    mod={'min':5,'peq':2,'med':0,'gra':-2,'eno':-5,'col':-10}[tam]
+    furt=s['pericias']['furt']; furt['size']=True
+    if 'furt' in sk: furt['outros']-=mod
     items=[]
     for n,b,dm,tp,cm,cx in atks:
         w=copy.deepcopy(ARMA); w.update(name=n,_id=nid(i+n))
@@ -89,7 +92,7 @@ def R(*k,v=0): return {x:v for x in k}
 IMP=['acido','eletricidade','trevas']
 IC='efeitos mentais, encantamento'
 MENTE=lambda d,cd:('Mente Alienígena','',f'Quem usar efeito mental ou de encantamento contra ele sofre {d} psíquico e fica atordoado por 1 rodada e abalado (Von CD {cd} reduz à metade e evita as condições).')
-CURA=lambda n:('Cura Acelerada','',f'Cura acelerada {n}. Redução de dano não vale contra ataques mágicos.')
+CURA=lambda n:(f'Cura Acelerada {n}','',f'Cura acelerada {n}. Redução de dano não vale contra ataques mágicos.')
 NAT=('Natureza do Pesadelo','','Escolha ou role 1d4 (CD igual à da Mente Alienígena). 1 Desastre: a mordida deixa confuso (Von evita, 1/cena). 2 Fracasso: a mordida tira 1d6 PM e deixa esmorecido (Von evita). 3 Perseguição: falha em Von faz tratar aliados como inimigos até o fim da cena. 4 Morte: quem leva a mordida não recupera PV por 1 rodada.')
 FOME=('Fome de Sonhos','','Ganha bônus no ataque e no dano igual aos PM que o alvo gastou desde seu turno anterior.')
 NEGA=('Negação da Morte','Reação','Outro mercenário onírico em alcance médio que cairia a 0 PV fica com 1 PV (1/cena por mercenário).')

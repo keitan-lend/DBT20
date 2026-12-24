@@ -826,7 +826,9 @@
        "aumenta": false,
        "custo": 0,
        "names": [],
-       "types": []
+       "types": [
+        "self"
+       ]
       }
      },
      "description": "",
@@ -3147,7 +3149,9 @@
        "aumenta": false,
        "custo": 0,
        "names": [],
-       "types": []
+       "types": [
+        "self"
+       ]
       }
      },
      "description": "",
@@ -4778,7 +4782,7 @@
       "treinado": false,
       "st": false,
       "pda": false,
-      "size": false,
+      "size": true,
       "custom": false,
       "label": ""
      },
@@ -5786,11 +5790,11 @@
      },
      "furt": {
       "atributo": "des",
-      "outros": 0,
+      "outros": 2,
       "treinado": true,
       "st": false,
       "pda": false,
-      "size": false,
+      "size": true,
       "custom": false,
       "label": ""
      },
@@ -7059,7 +7063,7 @@
       "treinado": false,
       "st": false,
       "pda": false,
-      "size": false,
+      "size": true,
       "custom": false,
       "label": ""
      },
@@ -8328,7 +8332,7 @@
       "treinado": false,
       "st": false,
       "pda": false,
-      "size": false,
+      "size": true,
       "custom": false,
       "label": ""
      },

@@ -19,12 +19,18 @@
      "aumenta": false,
      "custo": 1,
      "names": [],
-     "types": []
+     "types": [
+      "self"
+     ]
     }
    },
    "description": "<p>Uma vez por rodada, cura 2d6 PV de uma criatura em alcance curto.</p>",
    "statuses": [],
-   "flags": {},
+   "flags": {
+    "tormenta20": {
+     "fonte": "parceiro"
+    }
+   },
    "_key": "!items.effects!mExa5JQs4ewyKJWw.KpmdVtmwFIuU5N9S"
   },
   {
@@ -50,7 +56,11 @@
    },
    "description": "<p>Reduz em 2 PM o custo de magias que geram cura.</p>",
    "statuses": [],
-   "flags": {},
+   "flags": {
+    "tormenta20": {
+     "fonte": "parceiro"
+    }
+   },
    "_key": "!items.effects!mExa5JQs4ewyKJWw.R4XkwzbGQTWtnky9"
   },
   {
@@ -69,12 +79,18 @@
      "aumenta": false,
      "custo": 3,
      "names": [],
-     "types": []
+     "types": [
+      "self"
+     ]
     }
    },
    "description": "<p>Cura 6d6 PV de uma criatura em alcance curto.</p>",
    "statuses": [],
-   "flags": {},
+   "flags": {
+    "tormenta20": {
+     "fonte": "parceiro"
+    }
+   },
    "_key": "!items.effects!mExa5JQs4ewyKJWw.OEj16SmDMrVNfO0M"
   }
  ],

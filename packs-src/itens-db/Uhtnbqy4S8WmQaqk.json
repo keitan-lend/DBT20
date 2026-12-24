@@ -60,7 +60,11 @@
    },
    "description": "",
    "statuses": [],
-   "flags": {},
+   "flags": {
+    "tormenta20": {
+     "fonte": "parceiro"
+    }
+   },
    "_key": "!items.effects!Uhtnbqy4S8WmQaqk.CTXwxXjpTmNt9Vj3"
   },
   {
@@ -120,7 +124,11 @@
    },
    "description": "",
    "statuses": [],
-   "flags": {},
+   "flags": {
+    "tormenta20": {
+     "fonte": "parceiro"
+    }
+   },
    "_key": "!items.effects!Uhtnbqy4S8WmQaqk.ATa7LXC5mYruETN4"
   },
   {
@@ -180,7 +188,11 @@
    },
    "description": "<p>Vale também para um aliado adjacente.</p>",
    "statuses": [],
-   "flags": {},
+   "flags": {
+    "tormenta20": {
+     "fonte": "parceiro"
+    }
+   },
    "_key": "!items.effects!Uhtnbqy4S8WmQaqk.IRVNM9dW7Z9BGcar"
   }
  ],

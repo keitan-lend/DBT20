@@ -215,7 +215,9 @@
        "aumenta": false,
        "custo": 2,
        "names": [],
-       "types": []
+       "types": [
+        "self"
+       ]
       }
      },
      "description": "",
@@ -321,12 +323,18 @@
        "aumenta": false,
        "custo": 2,
        "names": [],
-       "types": []
+       "types": [
+        "self"
+       ]
       }
      },
      "description": "",
      "statuses": [],
-     "flags": {}
+     "flags": {
+      "tormenta20": {
+       "fonte": "parceiro"
+      }
+     }
     },
     {
      "_id": "eigtOiBLUblGsOkc",
@@ -352,12 +360,18 @@
        "aumenta": false,
        "custo": 0,
        "names": [],
-       "types": []
+       "types": [
+        "self"
+       ]
       }
      },
      "description": "",
      "statuses": [],
-     "flags": {}
+     "flags": {
+      "tormenta20": {
+       "fonte": "parceiro"
+      }
+     }
     }
    ],
    "flags": {},
@@ -606,12 +620,18 @@
        "aumenta": false,
        "custo": 2,
        "names": [],
-       "types": []
+       "types": [
+        "self"
+       ]
       }
      },
      "description": "",
      "statuses": [],
-     "flags": {}
+     "flags": {
+      "tormenta20": {
+       "fonte": "parceiro"
+      }
+     }
     }
    ],
    "flags": {},
@@ -869,7 +889,9 @@
        "aumenta": false,
        "custo": 1,
        "names": [],
-       "types": []
+       "types": [
+        "self"
+       ]
       }
      },
      "description": "",
@@ -953,8 +975,7 @@
        "custo": 1,
        "names": [],
        "types": [
-        "attack",
-        "damage"
+        "attack"
        ]
       }
      },
@@ -987,8 +1008,7 @@
        "custo": 2,
        "names": [],
        "types": [
-        "attack",
-        "damage"
+        "attack"
        ]
       }
      },
@@ -1021,8 +1041,7 @@
        "custo": 3,
        "names": [],
        "types": [
-        "attack",
-        "damage"
+        "attack"
        ]
       }
      },
@@ -1055,8 +1074,7 @@
        "custo": 4,
        "names": [],
        "types": [
-        "attack",
-        "damage"
+        "attack"
        ]
       }
      },
@@ -1192,7 +1210,7 @@
        "custo": 1,
        "names": [],
        "types": [
-        "damage"
+        "attack"
        ]
       }
      },
@@ -1293,7 +1311,9 @@
        "aumenta": false,
        "custo": 1,
        "names": [],
-       "types": []
+       "types": [
+        "self"
+       ]
       }
      },
      "description": "",
@@ -1367,12 +1387,18 @@
        "aumenta": false,
        "custo": 1,
        "names": [],
-       "types": []
+       "types": [
+        "self"
+       ]
       }
      },
      "description": "",
      "statuses": [],
-     "flags": {}
+     "flags": {
+      "tormenta20": {
+       "fonte": "parceiro"
+      }
+     }
     },
     {
      "_id": "vcho19Uf3chTIF2v",
@@ -1398,12 +1424,18 @@
        "aumenta": false,
        "custo": 0,
        "names": [],
-       "types": []
+       "types": [
+        "self"
+       ]
       }
      },
      "description": "",
      "statuses": [],
-     "flags": {}
+     "flags": {
+      "tormenta20": {
+       "fonte": "parceiro"
+      }
+     }
     }
    ],
    "flags": {},
@@ -1838,7 +1870,9 @@
        "aumenta": false,
        "custo": 1,
        "names": [],
-       "types": []
+       "types": [
+        "self"
+       ]
       }
      },
      "description": "",
@@ -2161,7 +2195,9 @@
        "aumenta": false,
        "custo": 1,
        "names": [],
-       "types": []
+       "types": [
+        "self"
+       ]
       }
      },
      "description": "",
@@ -2511,7 +2547,9 @@
        "aumenta": false,
        "custo": 1,
        "names": [],
-       "types": []
+       "types": [
+        "self"
+       ]
       }
      },
      "description": "",
@@ -2755,7 +2793,9 @@
        "aumenta": false,
        "custo": 1,
        "names": [],
-       "types": []
+       "types": [
+        "self"
+       ]
       }
      },
      "description": "",
@@ -2830,7 +2870,9 @@
        "aumenta": false,
        "custo": 1,
        "names": [],
-       "types": []
+       "types": [
+        "self"
+       ]
       }
      },
      "description": "",
@@ -2983,7 +3025,7 @@
        "custo": 1,
        "names": [],
        "types": [
-        "damage"
+        "attack"
        ]
       }
      },
@@ -3110,7 +3152,9 @@
        "aumenta": false,
        "custo": 1,
        "names": [],
-       "types": []
+       "types": [
+        "self"
+       ]
       }
      },
      "description": "",
@@ -3593,7 +3637,9 @@
        "aumenta": false,
        "custo": 1,
        "names": [],
-       "types": []
+       "types": [
+        "self"
+       ]
       }
      },
      "description": "",
@@ -3719,7 +3765,9 @@
        "aumenta": false,
        "custo": 1,
        "names": [],
-       "types": []
+       "types": [
+        "self"
+       ]
       }
      },
      "description": "",
@@ -3978,7 +4026,9 @@
        "aumenta": false,
        "custo": 1,
        "names": [],
-       "types": []
+       "types": [
+        "self"
+       ]
       }
      },
      "description": "",
@@ -4052,12 +4102,18 @@
        "aumenta": false,
        "custo": 2,
        "names": [],
-       "types": []
+       "types": [
+        "self"
+       ]
       }
      },
      "description": "",
      "statuses": [],
-     "flags": {}
+     "flags": {
+      "tormenta20": {
+       "fonte": "parceiro"
+      }
+     }
     }
    ],
    "flags": {},
@@ -4127,12 +4183,18 @@
        "aumenta": false,
        "custo": 2,
        "names": [],
-       "types": []
+       "types": [
+        "self"
+       ]
       }
      },
      "description": "",
      "statuses": [],
-     "flags": {}
+     "flags": {
+      "tormenta20": {
+       "fonte": "parceiro"
+      }
+     }
     }
    ],
    "flags": {},
@@ -4203,7 +4265,9 @@
        "aumenta": false,
        "custo": 2,
        "names": [],
-       "types": []
+       "types": [
+        "self"
+       ]
       }
      },
      "description": "",
@@ -4226,7 +4290,9 @@
        "aumenta": false,
        "custo": 3,
        "names": [],
-       "types": []
+       "types": [
+        "self"
+       ]
       }
      },
      "description": "",
@@ -4249,7 +4315,9 @@
        "aumenta": false,
        "custo": 4,
        "names": [],
-       "types": []
+       "types": [
+        "self"
+       ]
       }
      },
      "description": "",
@@ -4324,7 +4392,9 @@
        "aumenta": false,
        "custo": 2,
        "names": [],
-       "types": []
+       "types": [
+        "self"
+       ]
       }
      },
      "description": "",
@@ -5269,7 +5339,9 @@
        "aumenta": false,
        "custo": 1,
        "names": [],
-       "types": []
+       "types": [
+        "self"
+       ]
       }
      },
      "description": "",
@@ -5496,12 +5568,18 @@
        "aumenta": false,
        "custo": 2,
        "names": [],
-       "types": []
+       "types": [
+        "self"
+       ]
       }
      },
      "description": "",
      "statuses": [],
-     "flags": {}
+     "flags": {
+      "tormenta20": {
+       "fonte": "parceiro"
+      }
+     }
     }
    ],
    "flags": {},
@@ -5931,7 +6009,7 @@
        "custo": 1,
        "names": [],
        "types": [
-        "damage"
+        "attack"
        ]
       }
      },
@@ -7073,7 +7151,7 @@
       "treinado": false,
       "st": false,
       "pda": false,
-      "size": false,
+      "size": true,
       "custom": false,
       "label": ""
      },
@@ -8109,7 +8187,7 @@
       "treinado": false,
       "st": false,
       "pda": false,
-      "size": false,
+      "size": true,
       "custom": false,
       "label": ""
      },
@@ -9198,7 +9276,7 @@
       "treinado": false,
       "st": false,
       "pda": false,
-      "size": false,
+      "size": true,
       "custom": false,
       "label": ""
      },
@@ -10440,7 +10518,7 @@
       "treinado": false,
       "st": false,
       "pda": false,
-      "size": false,
+      "size": true,
       "custom": false,
       "label": ""
      },

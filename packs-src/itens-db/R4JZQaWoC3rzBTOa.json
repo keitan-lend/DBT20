@@ -20,7 +20,9 @@
      "aumenta": false,
      "custo": 1,
      "names": [],
-     "types": []
+     "types": [
+      "self"
+     ]
     }
    },
    "description": "<p>Reduz o dano em 5.</p>",

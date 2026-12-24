@@ -28,7 +28,9 @@
      "aumenta": false,
      "custo": 1,
      "names": [],
-     "types": []
+     "types": [
+      "self"
+     ]
     }
    },
    "description": "",

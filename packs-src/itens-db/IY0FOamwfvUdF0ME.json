@@ -53,7 +53,11 @@
    },
    "description": "",
    "statuses": [],
-   "flags": {},
+   "flags": {
+    "tormenta20": {
+     "fonte": "parceiro"
+    }
+   },
    "_key": "!items.effects!IY0FOamwfvUdF0ME.0DwkFNvPatN0I5H5"
   },
   {
@@ -127,7 +131,11 @@
    },
    "description": "",
    "statuses": [],
-   "flags": {},
+   "flags": {
+    "tormenta20": {
+     "fonte": "parceiro"
+    }
+   },
    "_key": "!items.effects!IY0FOamwfvUdF0ME.l8WN2GBMlsx0PLAA"
   },
   {
@@ -201,7 +209,11 @@
    },
    "description": "",
    "statuses": [],
-   "flags": {},
+   "flags": {
+    "tormenta20": {
+     "fonte": "parceiro"
+    }
+   },
    "_key": "!items.effects!IY0FOamwfvUdF0ME.nFRhQqIUzlpExLxq"
   },
   {
@@ -235,7 +247,11 @@
    },
    "description": "",
    "statuses": [],
-   "flags": {},
+   "flags": {
+    "tormenta20": {
+     "fonte": "parceiro"
+    }
+   },
    "_key": "!items.effects!IY0FOamwfvUdF0ME.JsuUJCa3YvZKZeUT"
   }
  ],

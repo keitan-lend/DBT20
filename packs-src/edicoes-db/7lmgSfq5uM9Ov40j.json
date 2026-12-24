@@ -39,7 +39,7 @@
        "custo": 0,
        "names": [],
        "types": [
-        "damage"
+        "attack"
        ]
       }
      },
@@ -345,7 +345,9 @@
        "aumenta": false,
        "custo": 1,
        "names": [],
-       "types": []
+       "types": [
+        "self"
+       ]
       }
      },
      "description": "<p>Reduz o dano em 5.</p>",
@@ -420,7 +422,9 @@
        "aumenta": false,
        "custo": 2,
        "names": [],
-       "types": []
+       "types": [
+        "self"
+       ]
       }
      },
      "description": "",
@@ -520,7 +524,9 @@
        "aumenta": false,
        "custo": 3,
        "names": [],
-       "types": []
+       "types": [
+        "self"
+       ]
       }
      },
      "description": "",
@@ -828,7 +834,7 @@
        "custo": 1,
        "names": [],
        "types": [
-        "damage"
+        "attack"
        ]
       }
      },
@@ -861,7 +867,7 @@
        "custo": 2,
        "names": [],
        "types": [
-        "damage"
+        "attack"
        ]
       }
      },
@@ -894,7 +900,7 @@
        "custo": 3,
        "names": [],
        "types": [
-        "damage"
+        "attack"
        ]
       }
      },
@@ -927,7 +933,7 @@
        "custo": 4,
        "names": [],
        "types": [
-        "damage"
+        "attack"
        ]
       }
      },
@@ -960,7 +966,7 @@
        "custo": 5,
        "names": [],
        "types": [
-        "damage"
+        "attack"
        ]
       }
      },
@@ -1087,7 +1093,9 @@
        "aumenta": false,
        "custo": 3,
        "names": [],
-       "types": []
+       "types": [
+        "self"
+       ]
       }
      },
      "description": "<p>Camuflagem leve durante a dança.</p>",
@@ -2043,7 +2051,7 @@
       "treinado": true,
       "st": false,
       "pda": false,
-      "size": false,
+      "size": true,
       "custom": false,
       "label": ""
      },
@@ -3105,7 +3113,7 @@
       "treinado": true,
       "st": false,
       "pda": false,
-      "size": false,
+      "size": true,
       "custom": false,
       "label": ""
      },
@@ -4761,7 +4769,7 @@
       "treinado": false,
       "st": false,
       "pda": false,
-      "size": false,
+      "size": true,
       "custom": false,
       "label": ""
      },
@@ -6000,11 +6008,11 @@
      },
      "furt": {
       "atributo": "des",
-      "outros": 2,
+      "outros": 4,
       "treinado": false,
       "st": false,
       "pda": false,
-      "size": false,
+      "size": true,
       "custom": false,
       "label": ""
      },
@@ -7273,7 +7281,7 @@
       "treinado": false,
       "st": false,
       "pda": false,
-      "size": false,
+      "size": true,
       "custom": false,
       "label": ""
      },
@@ -8593,7 +8601,7 @@
       "treinado": false,
       "st": false,
       "pda": false,
-      "size": false,
+      "size": true,
       "custom": false,
       "label": ""
      },
@@ -9682,7 +9690,7 @@
       "treinado": true,
       "st": false,
       "pda": false,
-      "size": false,
+      "size": true,
       "custom": false,
       "label": ""
      },
@@ -10771,7 +10779,7 @@
       "treinado": false,
       "st": false,
       "pda": false,
-      "size": false,
+      "size": true,
       "custom": false,
       "label": ""
      },
@@ -11860,7 +11868,7 @@
       "treinado": false,
       "st": false,
       "pda": false,
-      "size": false,
+      "size": true,
       "custom": false,
       "label": ""
      },
@@ -13051,7 +13059,7 @@
       "treinado": false,
       "st": false,
       "pda": false,
-      "size": false,
+      "size": true,
       "custom": false,
       "label": ""
      },

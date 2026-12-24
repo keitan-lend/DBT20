@@ -32,7 +32,11 @@
    },
    "description": "",
    "statuses": [],
-   "flags": {},
+   "flags": {
+    "tormenta20": {
+     "fonte": "parceiro"
+    }
+   },
    "_key": "!items.effects!AdM4pgkJR02DHE3I.B1HuqHgDOiSm8JXd"
   },
   {
@@ -78,7 +82,11 @@
    },
    "description": "",
    "statuses": [],
-   "flags": {},
+   "flags": {
+    "tormenta20": {
+     "fonte": "parceiro"
+    }
+   },
    "_key": "!items.effects!AdM4pgkJR02DHE3I.nKu9KCPUozX0KUjP"
   },
   {
@@ -124,7 +132,11 @@
    },
    "description": "<p>Você não fica surpreendido nem pode ser flanqueado.</p>",
    "statuses": [],
-   "flags": {},
+   "flags": {
+    "tormenta20": {
+     "fonte": "parceiro"
+    }
+   },
    "_key": "!items.effects!AdM4pgkJR02DHE3I.9Jt8inYOzaoQstIG"
   },
   {
@@ -158,7 +170,11 @@
    },
    "description": "<p>Uma vez por rodada.</p>",
    "statuses": [],
-   "flags": {},
+   "flags": {
+    "tormenta20": {
+     "fonte": "parceiro"
+    }
+   },
    "_key": "!items.effects!AdM4pgkJR02DHE3I.toMgSzW6qKpME56H"
   }
  ],

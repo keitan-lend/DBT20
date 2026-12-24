@@ -20,7 +20,9 @@
      "aumenta": false,
      "custo": 3,
      "names": [],
-     "types": []
+     "types": [
+      "self"
+     ]
     }
    },
    "description": "",

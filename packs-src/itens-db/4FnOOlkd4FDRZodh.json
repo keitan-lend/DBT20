@@ -39,7 +39,11 @@
    },
    "description": "",
    "statuses": [],
-   "flags": {},
+   "flags": {
+    "tormenta20": {
+     "fonte": "parceiro"
+    }
+   },
    "_key": "!items.effects!4FnOOlkd4FDRZodh.paQP5JgS0SkZZur2"
   },
   {
@@ -78,7 +82,11 @@
    },
    "description": "",
    "statuses": [],
-   "flags": {},
+   "flags": {
+    "tormenta20": {
+     "fonte": "parceiro"
+    }
+   },
    "_key": "!items.effects!4FnOOlkd4FDRZodh.Id4bwMJA8ijNs3Jr"
   },
   {
@@ -117,7 +125,11 @@
    },
    "description": "",
    "statuses": [],
-   "flags": {},
+   "flags": {
+    "tormenta20": {
+     "fonte": "parceiro"
+    }
+   },
    "_key": "!items.effects!4FnOOlkd4FDRZodh.LTdp2jBq3fBSADav"
   }
  ],

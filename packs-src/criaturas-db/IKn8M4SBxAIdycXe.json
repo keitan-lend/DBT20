@@ -627,11 +627,11 @@
    },
    "furt": {
     "atributo": "des",
-    "outros": 0,
+    "outros": 2,
     "treinado": true,
     "st": false,
     "pda": false,
-    "size": false,
+    "size": true,
     "custom": false,
     "label": ""
    },

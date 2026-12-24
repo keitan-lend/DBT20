@@ -765,7 +765,7 @@
     },
     {
      "folder": null,
-     "name": "Cura Acelerada",
+     "name": "Cura Acelerada 5",
      "type": "poder",
      "img": "icons/svg/aura.svg",
      "system": {
@@ -812,7 +812,7 @@
      "effects": [],
      "sort": 200000,
      "flags": {},
-     "_id": "buqQLjkPmEEurH7z"
+     "_id": "yWsZs0o1ysmEXU2M"
     },
     {
      "folder": null,
@@ -1284,7 +1284,7 @@
       "treinado": true,
       "st": false,
       "pda": false,
-      "size": false,
+      "size": true,
       "custom": false,
       "label": ""
      },
@@ -2137,7 +2137,7 @@
     },
     {
      "folder": null,
-     "name": "Cura Acelerada",
+     "name": "Cura Acelerada 5",
      "type": "poder",
      "img": "icons/svg/aura.svg",
      "system": {
@@ -2184,7 +2184,7 @@
      "effects": [],
      "sort": 200000,
      "flags": {},
-     "_id": "v0MSYFNI1pgHCd4X"
+     "_id": "K5vUWZC7FT4kTY7P"
     },
     {
      "folder": null,
@@ -2656,7 +2656,7 @@
       "treinado": true,
       "st": false,
       "pda": false,
-      "size": false,
+      "size": true,
       "custom": false,
       "label": ""
      },
@@ -3356,7 +3356,7 @@
     },
     {
      "folder": null,
-     "name": "Cura Acelerada",
+     "name": "Cura Acelerada 5",
      "type": "poder",
      "img": "icons/svg/aura.svg",
      "system": {
@@ -3403,7 +3403,7 @@
      "effects": [],
      "sort": 200000,
      "flags": {},
-     "_id": "jNSC8Sr72ljS0aYE"
+     "_id": "Ar6cqcoUmtcVyQDS"
     },
     {
      "folder": null,
@@ -3875,7 +3875,7 @@
       "treinado": true,
       "st": false,
       "pda": false,
-      "size": false,
+      "size": true,
       "custom": false,
       "label": ""
      },
@@ -5013,7 +5013,7 @@
     },
     {
      "folder": null,
-     "name": "Cura Acelerada",
+     "name": "Cura Acelerada 10",
      "type": "poder",
      "img": "icons/svg/aura.svg",
      "system": {
@@ -5060,7 +5060,7 @@
      "effects": [],
      "sort": 200000,
      "flags": {},
-     "_id": "auZv96eaLY7Cjz4G"
+     "_id": "PzBqJCdXgUMzhH7K"
     },
     {
      "folder": null,
@@ -5579,11 +5579,11 @@
      },
      "furt": {
       "atributo": "des",
-      "outros": 2,
+      "outros": 4,
       "treinado": true,
       "st": false,
       "pda": false,
-      "size": false,
+      "size": true,
       "custom": false,
       "label": ""
      },
@@ -7054,7 +7054,7 @@
     },
     {
      "folder": null,
-     "name": "Cura Acelerada",
+     "name": "Cura Acelerada 20",
      "type": "poder",
      "img": "icons/svg/aura.svg",
      "system": {
@@ -7101,7 +7101,7 @@
      "effects": [],
      "sort": 200000,
      "flags": {},
-     "_id": "HaugLVxFeTsnfgYS"
+     "_id": "kZVaYoc0TtJrE02i"
     },
     {
      "folder": null,
@@ -7573,7 +7573,7 @@
       "treinado": false,
       "st": false,
       "pda": false,
-      "size": false,
+      "size": true,
       "custom": false,
       "label": ""
      },
@@ -8689,7 +8689,7 @@
       "treinado": false,
       "st": false,
       "pda": false,
-      "size": false,
+      "size": true,
       "custom": false,
       "label": ""
      },
@@ -9907,7 +9907,7 @@
       "treinado": false,
       "st": false,
       "pda": false,
-      "size": false,
+      "size": true,
       "custom": false,
       "label": ""
      },
@@ -11125,7 +11125,7 @@
       "treinado": false,
       "st": false,
       "pda": false,
-      "size": false,
+      "size": true,
       "custom": false,
       "label": ""
      },
@@ -12445,7 +12445,7 @@
       "treinado": false,
       "st": false,
       "pda": false,
-      "size": false,
+      "size": true,
       "custom": false,
       "label": ""
      },
@@ -13969,7 +13969,7 @@
       "treinado": false,
       "st": false,
       "pda": false,
-      "size": false,
+      "size": true,
       "custom": false,
       "label": ""
      },
@@ -15161,7 +15161,7 @@
       "treinado": true,
       "st": false,
       "pda": false,
-      "size": false,
+      "size": true,
       "custom": false,
       "label": ""
      },
@@ -16481,7 +16481,7 @@
       "treinado": false,
       "st": false,
       "pda": false,
-      "size": false,
+      "size": true,
       "custom": false,
       "label": ""
      },
@@ -17903,7 +17903,7 @@
       "treinado": true,
       "st": false,
       "pda": false,
-      "size": false,
+      "size": true,
       "custom": false,
       "label": ""
      },
@@ -19275,7 +19275,7 @@
       "treinado": false,
       "st": false,
       "pda": false,
-      "size": false,
+      "size": true,
       "custom": false,
       "label": ""
      },

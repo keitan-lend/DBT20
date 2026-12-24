@@ -136,12 +136,12 @@
   },
   {
    "folder": null,
-   "name": "Ataques e cura",
+   "name": "Ataques",
    "type": "poder",
    "img": "icons/svg/aura.svg",
    "system": {
     "description": {
-     "value": "<p>Duas garras. Cura acelerada 5 (ácido ou fogo anulam). 13 PM.</p>",
+     "value": "<p>Duas garras. 13 PM.</p>",
      "unidentified": ""
     },
     "source": "Dragão Brasil 232, p. 47",
@@ -183,8 +183,60 @@
    "effects": [],
    "sort": 200000,
    "flags": {},
-   "_id": "PRcrRZWg8lY5ZTeq",
-   "_key": "!actors.items!CaJz6tnlhY4jRr4Y.PRcrRZWg8lY5ZTeq"
+   "_id": "gnJPt3CErrdv2URJ",
+   "_key": "!actors.items!CaJz6tnlhY4jRr4Y.gnJPt3CErrdv2URJ"
+  },
+  {
+   "folder": null,
+   "name": "Cura Acelerada 5/ácido ou fogo",
+   "type": "poder",
+   "img": "icons/svg/aura.svg",
+   "system": {
+    "description": {
+     "value": "<p>Anulada por ácido ou fogo.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 232, p. 47",
+    "ativacao": {
+     "execucao": "",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "ability",
+    "subtipo": "",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   },
+   "effects": [],
+   "sort": 200000,
+   "flags": {},
+   "_id": "a8XyZvdaWk7bUf5G",
+   "_key": "!actors.items!CaJz6tnlhY4jRr4Y.a8XyZvdaWk7bUf5G"
   },
   {
    "folder": null,
@@ -812,7 +864,7 @@
     "treinado": false,
     "st": false,
     "pda": false,
-    "size": false,
+    "size": true,
     "custom": false,
     "label": ""
    },

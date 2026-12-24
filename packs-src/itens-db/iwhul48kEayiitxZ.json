@@ -20,7 +20,9 @@
      "aumenta": false,
      "custo": 2,
      "names": [],
-     "types": []
+     "types": [
+      "self"
+     ]
     }
    },
    "description": "",
@@ -44,7 +46,9 @@
      "aumenta": false,
      "custo": 3,
      "names": [],
-     "types": []
+     "types": [
+      "self"
+     ]
     }
    },
    "description": "",
@@ -68,7 +72,9 @@
      "aumenta": false,
      "custo": 4,
      "names": [],
-     "types": []
+     "types": [
+      "self"
+     ]
     }
    },
    "description": "",
