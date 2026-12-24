@@ -1,0 +1,52 @@
+{
+ "_id": "ZstLej1HgblIAfhx",
+ "name": "Dádiva 59: O Templo de Wynna",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [],
+ "folder": "tDgbVYUcuoGuO9m2",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>Sítio sagrado 59 de Wynna (número do mapa).</p><p>2 PM permanentes +1 por patamar acima de iniciante; repete para cada uma das seis alas.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 234, p. 44",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "geral",
+  "subtipo": "Peregrinação",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!ZstLej1HgblIAfhx"
+}

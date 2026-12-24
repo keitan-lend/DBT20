@@ -1,0 +1,52 @@
+{
+ "_id": "m07lnNKErf3Vxpb7",
+ "name": "Dádiva 54: O Templo em Ruínas de Thyatis",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [],
+ "folder": "IHQHLrEE1QKnsrqJ",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>Sítio sagrado 54 de Thyatis (número do mapa).</p><p>Na próxima queda a 0 PV, recupera todos os PV; uma única vez por personagem.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 234, p. 42",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "geral",
+  "subtipo": "Peregrinação",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!m07lnNKErf3Vxpb7"
+}

@@ -1,0 +1,52 @@
+{
+ "_id": "MdiFilanVrWNN10h",
+ "name": "Dádiva 25: O Grande Templo de Nitamu-ra",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [],
+ "folder": "xZ7ZwXWgeQlQ30bu",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>Sítio sagrado 25 de Lin-Wu (número do mapa).</p><p>Treinado em Diplomacia (se já for, +5) e +2 contra encantamento e ilusão. Dura um mês ou uma aventura, o que acabar primeiro.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 234, p. 32",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "geral",
+  "subtipo": "Peregrinação",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!MdiFilanVrWNN10h"
+}

@@ -1,0 +1,52 @@
+{
+ "_id": "6CzbYIn2MK4G7BqL",
+ "name": "Dádiva 38: Altar das Ondas",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [],
+ "folder": "MzzeGyChvH8CNGsM",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>Sítio sagrado 38 de Oceano (número do mapa).</p><p>Poder Navegador Sagrado (se já tiver, +5 em Pilotagem e redução de PM de −3). Dura um mês ou uma aventura, o que acabar primeiro.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 234, p. 37",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "geral",
+  "subtipo": "Peregrinação",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!6CzbYIn2MK4G7BqL"
+}

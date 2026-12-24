@@ -1,0 +1,52 @@
+{
+ "_id": "9bVSpc3wpXIyb8HL",
+ "name": "Dádiva 06: O Pátio de Allihanna",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [],
+ "folder": "9y15WXA4RlhkmOQa",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>Sítio sagrado 6 de Allihanna (número do mapa).</p><p>Poder Companheiro Animal como druida do seu nível.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 234, p. 25",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "geral",
+  "subtipo": "Peregrinação",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!9bVSpc3wpXIyb8HL"
+}

@@ -1,0 +1,85 @@
+{
+ "_id": "P4Xk76wxbLcRkInj",
+ "name": "Dádiva 16: O Dragão Adormecido",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [
+  {
+   "_id": "u4zHtSJXEaiHEdwS",
+   "name": "O Dragão Adormecido (+2 PM por peregrinação)",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": true,
+   "disabled": false,
+   "system": {
+    "changes": [
+     {
+      "key": "system.attributes.pm.bonus.total",
+      "value": 2,
+      "type": "add",
+      "phase": "initial",
+      "priority": null
+     }
+    ],
+    "onuse": false,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 0,
+     "names": [],
+     "types": []
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!P4Xk76wxbLcRkInj.u4zHtSJXEaiHEdwS"
+  }
+ ],
+ "folder": "KiFGhvxEnoYd6SmJ",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>Sítio sagrado 16 de Kallyadranoch (número do mapa).</p><p>+2 PM permanentes por peregrinação bem-sucedida, até 10. Com 10, pode pedir corcel de Kally ou virar kallyanach, vencendo antes uma criatura de ND igual ou maior que seu nível.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 234, p. 29",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "geral",
+  "subtipo": "Peregrinação",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!P4Xk76wxbLcRkInj"
+}

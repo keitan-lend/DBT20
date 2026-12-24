@@ -1,0 +1,52 @@
+{
+ "_id": "62xA4nODhCZMPYqc",
+ "name": "Dádiva 36: Yuton",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [],
+ "folder": "bnCdDsftvkNPVNqo",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>Sítio sagrado 36 de Nimb (número do mapa).</p><p>1d20: 1, vira panqueca; 2 a 19, hipogrifo parceiro; 20, Hipogrifo de Nimb, após passar por um mundo divino aleatório. Parceiro com patamar conforme o seu (iniciante; veterano ou campeão; lenda = mestre).</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 234, p. 35",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "geral",
+  "subtipo": "Peregrinação",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!62xA4nODhCZMPYqc"
+}

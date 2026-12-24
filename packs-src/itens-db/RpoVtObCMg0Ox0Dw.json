@@ -1,0 +1,52 @@
+{
+ "_id": "RpoVtObCMg0Ox0Dw",
+ "name": "Dádiva 21: Templo dos Magistrados",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [],
+ "folder": "0H9fWVYCCSIfkXNU",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>Sítio sagrado 21 de Khalmyr (número do mapa).</p><p>RD de trevas 5 e resistência a necromancia +2 por sucesso na busca. Dura um mês ou uma aventura, o que acabar primeiro.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 234, p. 30",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "geral",
+  "subtipo": "Peregrinação",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!RpoVtObCMg0Ox0Dw"
+}

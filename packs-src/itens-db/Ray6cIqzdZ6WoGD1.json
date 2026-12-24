@@ -1,0 +1,52 @@
+{
+ "_id": "Ray6cIqzdZ6WoGD1",
+ "name": "Dádiva 39: A Jornada dos Três Mares",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [],
+ "folder": "MzzeGyChvH8CNGsM",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>Sítio sagrado 39 de Oceano (número do mapa).</p><p>+5 em perícias de Carisma contra piratas e prestígio nas organizações piratas.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 234, p. 37",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "geral",
+  "subtipo": "Peregrinação",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!Ray6cIqzdZ6WoGD1"
+}

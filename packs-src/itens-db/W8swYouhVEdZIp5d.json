@@ -1,0 +1,105 @@
+{
+ "name": "Cachimbo Místico de Fumo Hynne",
+ "type": "consumivel",
+ "img": "systems/tormenta20/icons/itens/gerais/couro-de-dragao.webp",
+ "system": {
+  "description": {
+   "value": "<p>0,5 espaço. 1/dia, movimento: nuvem de 6m na cena; curas dentro dela restauram +2d8+2. Ao fumar, 1 no d6 indica que o próximo uso é o último.</p><p>Só funciona com quem o recebeu.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 234, p. 31",
+  "carregado": true,
+  "peso": 0,
+  "espacos": 0.5,
+  "qtd": 1,
+  "preco": 0,
+  "pv": {
+   "value": 0,
+   "max": 0
+  },
+  "rd": 0,
+  "ativacao": {
+   "execucao": "",
+   "custo": 0,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "consume": {
+   "type": "",
+   "target": "",
+   "amount": null,
+   "mpMultiplier": false
+  },
+  "efeito": "",
+  "alcance": "none",
+  "alvo": "",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "alchemy",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "subtipo": "",
+  "chatGif": "",
+  "upgrades": {
+   "melhoria1": "",
+   "melhoria2": "",
+   "melhoria3": "",
+   "melhoria4": "",
+   "material": "",
+   "encanto1": "",
+   "encanto2": "",
+   "encanto3": ""
+  },
+  "rolltags": [],
+  "automationtags": [],
+  "enableAutoUpgrades": true
+ },
+ "effects": [
+  {
+   "_id": "LVwxDjhQzeYiNbPj",
+   "name": "Fumar",
+   "type": "base",
+   "img": "icons/svg/upgrade.svg",
+   "transfer": false,
+   "disabled": true,
+   "system": {
+    "changes": [],
+    "onuse": true,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 0,
+     "names": [],
+     "types": []
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "flags": {},
+   "_key": "!items.effects!W8swYouhVEdZIp5d.LVwxDjhQzeYiNbPj"
+  }
+ ],
+ "flags": {},
+ "_id": "W8swYouhVEdZIp5d",
+ "folder": "jq7iY271bFl9SL4g",
+ "sort": 300000,
+ "_key": "!items!W8swYouhVEdZIp5d"
+}

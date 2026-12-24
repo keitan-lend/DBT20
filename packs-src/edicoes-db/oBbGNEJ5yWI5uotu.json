@@ -3,13 +3,8715 @@
  "name": "Dragão Brasil 234",
  "img": "modules/dragao-brasil-t20/assets/capas/db-234.webp",
  "caption": "<p>Dragão Brasil, edição 234</p>",
- "description": "<p>Gazeta do Reinado, mapa.</p>",
+ "description": "<p>Gazeta do Reinado, materiais, criaturas, mapa.</p>",
  "sort": 234,
  "folder": null,
  "flags": {},
- "items": [],
- "folders": [],
- "actors": [],
+ "items": [
+  {
+   "_id": "XRjVJiPDX6TThaw2",
+   "name": "Dádiva 11: Vale do Crepúsculo",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "MIec4kORyDXeZcsu",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 11 de Azgher (número do mapa).</p><p>Poder O Sol que nos Aquece (se já tiver, aura de 12m). Dura um mês ou uma aventura, o que acabar primeiro.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 27",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "name": "Fita do Peregrino",
+   "type": "equipamento",
+   "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+   "effects": [],
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Vestuário que não ocupa espaços, na cor do deus. +2 em perícias ligadas à peregrinação; usada errada ou fora de peregrinação, −2.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 19",
+    "equipado": false,
+    "equipado2": {
+     "slot": 0,
+     "type": "hand"
+    },
+    "carregado": true,
+    "peso": 0,
+    "espacos": 0,
+    "qtd": 1,
+    "preco": 20,
+    "pv": {
+     "value": 0,
+     "max": 0
+    },
+    "rd": 0,
+    "tipo": "ferramenta",
+    "armadura": {
+     "value": 0,
+     "penalidade": 0,
+     "maxAtr": 0
+    },
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolls": [],
+    "ativacao": {
+     "custo": 0,
+     "condicao": "",
+     "execucao": "",
+     "qtd": "",
+     "special": ""
+    },
+    "upgrades": {
+     "melhoria1": "",
+     "melhoria2": "",
+     "melhoria3": "",
+     "melhoria4": "",
+     "material": "",
+     "encanto1": "",
+     "encanto2": "",
+     "encanto3": ""
+    },
+    "rolltags": [],
+    "automationtags": [],
+    "enableAutoUpgrades": true
+   },
+   "_id": "DJxHRx0zcVse7T1G",
+   "folder": "qrv7F8jOEaxCFeaw",
+   "sort": 100196
+  },
+  {
+   "_id": "OC5Kqug5YyxLe202",
+   "name": "Peregrinação dos Usurpadores",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "qrv7F8jOEaxCFeaw",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Usurpadores usam as mesmas regras, terminando num ritual de usurpação, em sítios onde um deus morreu, caiu ou perdeu poder: Cratera de Thwor, Área de Tormenta (Tapista, Tiberus), Catedral da Pureza, Tillian (aos pés de Valkaria), o Deus Pinheiro e a Divina Serpente (Galrasia).</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 45",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "mIFoojqWwMdS5oQG",
+   "name": "Dádiva 01: Área de Tormenta",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "euThaG1VdK5MutTG",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 1 de Aharadak (número do mapa).</p><p>Troféu de matéria vermelha (vestuário): concede Rejeição Divina (se já tiver, bônus +10). Dura um mês ou uma aventura, o que acabar primeiro.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 24",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "TdLXCWm5IBoNeasM",
+   "name": "Dádiva 27: Budo’tsu, o Monastério Eterno",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "xZ7ZwXWgeQlQ30bu",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 27 de Lin-Wu (número do mapa).</p><p>Na Iniciativa de combate, 1d10 pontos temporários por patamar, divididos entre PV e PM.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 32",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "wgrcc8Q2QzPJw5VM",
+   "name": "Dádiva 40: Ruínas Zarkhassianas",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "DBeSj531TNZOqGSh",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 40 de Sszzaas (número do mapa).</p><p>1/dia, destrói um cadáver humanoide Pequeno ou maior e recupera PM igual ao nível; pecado hediondo, sem retorno para o morto.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 38",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "Ray6cIqzdZ6WoGD1",
+   "name": "Dádiva 39: A Jornada dos Três Mares",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "MzzeGyChvH8CNGsM",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 39 de Oceano (número do mapa).</p><p>+5 em perícias de Carisma contra piratas e prestígio nas organizações piratas.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 37",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "0VlcvSRLyuaPuJNX",
+   "name": "Dádiva 03: A Trilha Vermelha",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "euThaG1VdK5MutTG",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 3 de Aharadak (número do mapa).</p><p>Poder Fúria como bárbaro do seu nível (se já tiver, +1 PM para +1 nos bônus). Dura um mês ou uma aventura, o que acabar primeiro.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 24",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "Ukhf2FXCToUXUk4n",
+   "name": "Dádiva 26: Meiyo’dera, Templo-Mestre de Lin-Wu",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [
+    {
+     "_id": "Iz6qBr24yXkcKEGW",
+     "name": "Meiyo’dera",
+     "type": "base",
+     "img": "icons/svg/upgrade.svg",
+     "transfer": true,
+     "disabled": false,
+     "system": {
+      "changes": [
+       {
+        "key": "system.attributes.defesa.bonus",
+        "value": 2,
+        "type": "add",
+        "phase": "initial",
+        "priority": null
+       },
+       {
+        "key": "system.pericias.fort.outros",
+        "value": 2,
+        "type": "add",
+        "phase": "initial",
+        "priority": null
+       },
+       {
+        "key": "system.pericias.refl.outros",
+        "value": 2,
+        "type": "add",
+        "phase": "initial",
+        "priority": null
+       },
+       {
+        "key": "system.pericias.vont.outros",
+        "value": 2,
+        "type": "add",
+        "phase": "initial",
+        "priority": null
+       }
+      ],
+      "onuse": false,
+      "abilityUse": {
+       "description": "",
+       "automatic": false,
+       "aumenta": false,
+       "custo": 0,
+       "names": [],
+       "types": []
+      }
+     },
+     "description": "",
+     "statuses": [],
+     "flags": {}
+    }
+   ],
+   "folder": "xZ7ZwXWgeQlQ30bu",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 26 de Lin-Wu (número do mapa).</p><p>+2 na Defesa e em resistências. Dura um mês ou uma aventura, o que acabar primeiro.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 32",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "qKeWa5oyaw6Io9o5",
+   "name": "Dádiva 58: Academia Arcana",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "tDgbVYUcuoGuO9m2",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 58 de Wynna (número do mapa).</p><p>Aprende uma magia de um círculo que acessa.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 44",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "NwEoFIhiTIYAjVbX",
+   "name": "Dádiva 22: Templo da Alegria",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "UuCyxyGBmLBRwG2a",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 22 de Lena (número do mapa).</p><p>Usa Inspiração como bardo do seu nível, só em você. Dura um mês ou uma aventura, o que acabar primeiro.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 31",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "zZeQpDuuLvvwY50v",
+   "name": "Dádiva 34: Al-Gazara, mas Sabe-se Lá Onde",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "bnCdDsftvkNPVNqo",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 34 de Nimb (número do mapa).</p><p>2d6: par, PV temporários; ímpar, perde esses PV. Todo 1 ou 20 no d20 é rolado de novo. Dura um mês ou uma aventura, o que acabar primeiro.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 35",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "LzvMloWVAg4v23Yc",
+   "name": "Dádiva 47: Vulcão Traklinn Klee",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "KtNETrvoQt4uevvR",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 47 de Tenebra (número do mapa).</p><p>Corcel das trevas como parceiro. Parceiro com patamar conforme o seu (iniciante; veterano ou campeão; lenda = mestre).</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 40",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "name": "Cachimbo Místico de Fumo Hynne",
+   "type": "consumivel",
+   "img": "systems/tormenta20/icons/itens/gerais/couro-de-dragao.webp",
+   "system": {
+    "description": {
+     "value": "<p>0,5 espaço. 1/dia, movimento: nuvem de 6m na cena; curas dentro dela restauram +2d8+2. Ao fumar, 1 no d6 indica que o próximo uso é o último.</p><p>Só funciona com quem o recebeu.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 31",
+    "carregado": true,
+    "peso": 0,
+    "espacos": 0.5,
+    "qtd": 1,
+    "preco": 0,
+    "pv": {
+     "value": 0,
+     "max": 0
+    },
+    "rd": 0,
+    "ativacao": {
+     "execucao": "",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "alchemy",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "subtipo": "",
+    "chatGif": "",
+    "upgrades": {
+     "melhoria1": "",
+     "melhoria2": "",
+     "melhoria3": "",
+     "melhoria4": "",
+     "material": "",
+     "encanto1": "",
+     "encanto2": "",
+     "encanto3": ""
+    },
+    "rolltags": [],
+    "automationtags": [],
+    "enableAutoUpgrades": true
+   },
+   "effects": [
+    {
+     "_id": "LVwxDjhQzeYiNbPj",
+     "name": "Fumar",
+     "type": "base",
+     "img": "icons/svg/upgrade.svg",
+     "transfer": false,
+     "disabled": true,
+     "system": {
+      "changes": [],
+      "onuse": true,
+      "abilityUse": {
+       "description": "",
+       "automatic": false,
+       "aumenta": false,
+       "custo": 0,
+       "names": [],
+       "types": []
+      }
+     },
+     "description": "",
+     "statuses": [],
+     "flags": {}
+    }
+   ],
+   "flags": {},
+   "_id": "W8swYouhVEdZIp5d",
+   "folder": "jq7iY271bFl9SL4g",
+   "sort": 300000
+  },
+  {
+   "_id": "g8C0nROXA122UauT",
+   "name": "Dádiva 18: A Presença de Beluhga",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "KiFGhvxEnoYd6SmJ",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 18 de Kallyadranoch (número do mapa).</p><p>Poder Bênção do Frio (se já tiver, um poder concedido de Kallyadranoch). Dura um mês ou uma aventura, o que acabar primeiro.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 29",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "6CzbYIn2MK4G7BqL",
+   "name": "Dádiva 38: Altar das Ondas",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "MzzeGyChvH8CNGsM",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 38 de Oceano (número do mapa).</p><p>Poder Navegador Sagrado (se já tiver, +5 em Pilotagem e redução de PM de −3). Dura um mês ou uma aventura, o que acabar primeiro.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 37",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "JGqYuepyEMJYpZbq",
+   "name": "Dádiva 45: A Biblioteca da Cidade dos Observatórios",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "yDZrnRGx8QRvO6HY",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 45 de Tanna-Toh (número do mapa).</p><p>Recebe a Luneta de Vidro Místico.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 39",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "1el17e33GT21cSNk",
+   "name": "Dádiva 56: Catedral de Valkaria",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "d3bac1pgz2hlfCv1",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 56 de Valkaria (número do mapa).</p><p>Missa Superar as Limitações com 2d6 +1d6 por patamar acima de iniciante (gasta 1d6 por teste). Dura um mês ou uma aventura, o que acabar primeiro.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 43",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "FKQsph7klxyeBHS5",
+   "name": "Dádiva 29: A Noite das Máscaras",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "5gK971JdCxZobswN",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 29 de Marah (número do mapa).</p><p>Duas rolagens de dinheiro na tabela de tesouros, ND igual ao seu nível.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 33",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "LKPV7Deykbui84eu",
+   "name": "Dádiva 17: A Presença de Benthos",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "KiFGhvxEnoYd6SmJ",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 17 de Kallyadranoch (número do mapa).</p><p>Poder Investida Tempestade (se já tiver, um poder concedido de Kallyadranoch). Dura um mês ou uma aventura, o que acabar primeiro.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 29",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "VkLGQWmHjJtieQLd",
+   "name": "Dádiva 41: O Templo Maior Nagah",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "DBeSj531TNZOqGSh",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 41 de Sszzaas (número do mapa).</p><p>Quem o fere corpo a corpo perde 1d6 PV (veneno), +1 passo por patamar. Dura um mês ou uma aventura, o que acabar primeiro.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 38",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "qbtTf0k6WQyEJw7W",
+   "name": "Dádiva 37: As Cataratas de Sambúrdia",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "MzzeGyChvH8CNGsM",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 37 de Oceano (número do mapa).</p><p>Força +1.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 37",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "PzrYBs148kDDALSS",
+   "name": "Dádiva 44: A Caverna do Saber",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "yDZrnRGx8QRvO6HY",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 44 de Tanna-Toh (número do mapa).</p><p>Treinado em duas perícias. Dura um mês ou uma aventura, o que acabar primeiro.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 39",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "P4Xk76wxbLcRkInj",
+   "name": "Dádiva 16: O Dragão Adormecido",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [
+    {
+     "_id": "u4zHtSJXEaiHEdwS",
+     "name": "O Dragão Adormecido (+2 PM por peregrinação)",
+     "type": "base",
+     "img": "icons/svg/upgrade.svg",
+     "transfer": true,
+     "disabled": false,
+     "system": {
+      "changes": [
+       {
+        "key": "system.attributes.pm.bonus.total",
+        "value": 2,
+        "type": "add",
+        "phase": "initial",
+        "priority": null
+       }
+      ],
+      "onuse": false,
+      "abilityUse": {
+       "description": "",
+       "automatic": false,
+       "aumenta": false,
+       "custo": 0,
+       "names": [],
+       "types": []
+      }
+     },
+     "description": "",
+     "statuses": [],
+     "flags": {}
+    }
+   ],
+   "folder": "KiFGhvxEnoYd6SmJ",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 16 de Kallyadranoch (número do mapa).</p><p>+2 PM permanentes por peregrinação bem-sucedida, até 10. Com 10, pode pedir corcel de Kally ou virar kallyanach, vencendo antes uma criatura de ND igual ou maior que seu nível.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 29",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "ZozErvPyugZqOvNu",
+   "name": "Dádiva 52: Triunphus",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "IHQHLrEE1QKnsrqJ",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 52 de Thyatis (número do mapa).</p><p>Magias de cura restauram PV extras iguais ao seu nível. Dura um mês ou uma aventura, o que acabar primeiro.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 42",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "XC8DjMmqcGEafyDY",
+   "name": "Dádiva 42: O Caminho até o Topo",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "DBeSj531TNZOqGSh",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 42 de Sszzaas (número do mapa).</p><p>Perde seu item mais caro e ganha Carisma +1.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 38",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "4cjYbEYgtmZAKq5o",
+   "name": "Dádiva 10: O Grande Templo de Azgher",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "MIec4kORyDXeZcsu",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 10 de Azgher (número do mapa).</p><p>Símbolo sagrado (ou o seu) ganha: magias de fogo ou luz com +1 dado de dano e CD +2, fora do limite de melhorias.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 27",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "4arREZR2lgXshPGW",
+   "name": "Dádiva 02: A Cidade Vermelha de Baakan",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "euThaG1VdK5MutTG",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 2 de Aharadak (número do mapa).</p><p>Um bárbaro corrompido vira parceiro fortão. Parceiro com patamar conforme o seu (iniciante; veterano ou campeão; lenda = mestre).</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 24",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "rWgyi4N7k2bwqROj",
+   "name": "Dádiva 57: Jornada aos Quatro Cantos de Ramnor",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "d3bac1pgz2hlfCv1",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 57 de Valkaria (número do mapa).</p><p>+1 em um atributo.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 43",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "ZstLej1HgblIAfhx",
+   "name": "Dádiva 59: O Templo de Wynna",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "tDgbVYUcuoGuO9m2",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 59 de Wynna (número do mapa).</p><p>2 PM permanentes +1 por patamar acima de iniciante; repete para cada uma das seis alas.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 44",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "aCPeVpsffcOmACuU",
+   "name": "Dádiva 20: Templo da Justiça",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "0H9fWVYCCSIfkXNU",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 20 de Khalmyr (número do mapa).</p><p>Treinado em Nobreza (se já for, usa Sabedoria). Dura um mês ou uma aventura, o que acabar primeiro.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 30",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "7NDOnDAIp6AJayDN",
+   "name": "Dádiva 32: Pata de Megalokk",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "S7TERYvEssHRVUvt",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 32 de Megalokk (número do mapa).</p><p>Um monstro vira parceiro (sugestão: bulette). Parceiro com patamar conforme o seu (iniciante; veterano ou campeão; lenda = mestre).</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 34",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "52gIDgEn87wGZMEn",
+   "name": "Dádiva 35: A Cidade Normal dos Humanos",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "bnCdDsftvkNPVNqo",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 35 de Nimb (número do mapa).</p><p>1d10: Armeiro, Artesão, Alquimista, Cozinheiro ou Alfaiate (2 números cada). Treinado e +5 (se já for, +10).</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 35",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "GNnYs85KdynZUzod",
+   "name": "Dádiva 50: Urkk’thran",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "4o3ypGI5COwwywxP",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 50 de Thwor (número do mapa).</p><p>Esquece uma perícia treinada e ganha duas.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 41",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "so8UD7wfbkEt35T1",
+   "name": "Dádiva 33: Ninho da Morte",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "S7TERYvEssHRVUvt",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 33 de Megalokk (número do mapa).</p><p>Nunca concluída: a dádiva por vencer Morte Branca é apenas boato.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 34",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "QvmPA4h3b3hqJawj",
+   "name": "Dádiva 46: Templo das Trevas Eternas",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "KtNETrvoQt4uevvR",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 46 de Tenebra (número do mapa).</p><p>Visão no escuro (se já tiver, Visão nas Trevas; se já tiver este, +2 em Percepção e Vontade). Dura um mês ou uma aventura, o que acabar primeiro.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 40",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "McpudLXtHFG0dNuq",
+   "name": "Dádiva 55: A Estátua de Valkaria",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "d3bac1pgz2hlfCv1",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 55 de Valkaria (número do mapa).</p><p>Poder Liberdade Divina (se já tiver, −1 PM). Dura um mês ou uma aventura, o que acabar primeiro.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 43",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "A3BJht11sgTQncfq",
+   "name": "Dádiva 23: Templo da Terra dos Pequenos",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "UuCyxyGBmLBRwG2a",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 23 de Lena (número do mapa).</p><p>Recebe o Bolinho de Linhaça de Lena.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 31",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "C0nEC55F4sO4czqb",
+   "name": "Dádiva 15: A Humilhação do Bufão",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "PdsnUZUIyjk04h7R",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 15 de Hyninn (número do mapa).</p><p>O avatar de Hyninn o desafia em Jogatina (teste estendido, 3 sucessos). Perder sem trapacear quebra as Obrigações; trapacear e perder dá +2 em Enganação; vencer dá o Baralho do Caos. Para trapacear, teste oposto contra a Intuição do avatar (+5 na próxima Jogatina). Dura um mês ou uma aventura, o que acabar primeiro.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 28",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "FC2VdipwJPETQK0G",
+   "name": "Dádiva 14: O Ritual da Enganação",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "PdsnUZUIyjk04h7R",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 14 de Hyninn (número do mapa).</p><p>Poder Armadilha Divina (se já tiver, uma Armadilha de caçador). Dura um mês ou uma aventura, o que acabar primeiro.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 28",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "b4QP7mCAH2oSKnLA",
+   "name": "Dádiva 49: A Cratera de Thwor",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "4o3ypGI5COwwywxP",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 49 de Thwor (número do mapa).</p><p>Poder Almejar o Impossível (se já tiver, 18+ no dado sempre passa em perícias). Dura um mês ou uma aventura, o que acabar primeiro.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 41",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "name": "Coroa de Flores e Espinhos",
+   "type": "equipamento",
+   "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+   "effects": [],
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Vestuário mágico, sem espaço. +2 PM por patamar e um poder concedido de Allihanna. Dura um mês ou uma aventura.</p><p>Só funciona com quem o recebeu.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 25",
+    "equipado": false,
+    "equipado2": {
+     "slot": 0,
+     "type": "hand"
+    },
+    "carregado": true,
+    "peso": 0,
+    "espacos": 0,
+    "qtd": 1,
+    "preco": 0,
+    "pv": {
+     "value": 0,
+     "max": 0
+    },
+    "rd": 0,
+    "tipo": "ferramenta",
+    "armadura": {
+     "value": 0,
+     "penalidade": 0,
+     "maxAtr": 0
+    },
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolls": [],
+    "ativacao": {
+     "custo": 0,
+     "condicao": "",
+     "execucao": "",
+     "qtd": "",
+     "special": ""
+    },
+    "upgrades": {
+     "melhoria1": "",
+     "melhoria2": "",
+     "melhoria3": "",
+     "melhoria4": "",
+     "material": "",
+     "encanto1": "",
+     "encanto2": "",
+     "encanto3": ""
+    },
+    "rolltags": [],
+    "automationtags": [],
+    "enableAutoUpgrades": true
+   },
+   "_id": "RHNPsVLvGkpOdYbQ",
+   "folder": "jq7iY271bFl9SL4g",
+   "sort": 100196
+  },
+  {
+   "_id": "JZNwhTRfLvWUQYX0",
+   "name": "Peregrinações (Regras)",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "qrv7F8jOEaxCFeaw",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p><strong>Tipos:</strong> visita a um sítio sagrado (termina com ritual de comunhão) ou jornada espiritual (percorrer um trajeto sem interrupção). A pé ou montaria terrestre ou aquática, conforme o deus; nunca voo ou teleporte.</p><p><strong>Resolução:</strong> aventura normal ou busca (Tormenta20, p. 278) com três testes: perícia do jogador, do mestre e aleatória. 0 sucessos: falha com castigo; 1: falha; 2: uma recompensa; 3: duas.</p><p><strong>Comunhão:</strong> um dia (purificação, consagração, comunhão, retribuição, retiro). Teste estendido de Religião, CD 5 + 5 por patamar, 3 sucessos; +2 se foi a pé, −2 se foi montado. Fundamentalistas, Celebrar Ritual, Autoridade Eclesiástica, Missa ou Comunhão com a Natureza passam automaticamente.</p><p><strong>Recompensas:</strong> favor, informação ou tesouro; salvaguarda divina (usa Sortudo sem PM uma vez); pagamento de promessa; perdão; amigo de fé (parceiro por 1 ano, 3 meses ou 1 mês conforme o patamar). Cada sítio dá ainda uma dádiva, que não se repete no personagem. Clérigos, druidas e frades ganham uma recompensa extra.</p><p><strong>Grupo:</strong> quem lidera a excursão tem +1 nos testes da busca. No início, role o Dado do Panteão: o próprio deus traz ajuda; um deus rival traz sabotagem.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 16",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "suqg8b3qjnIjJnqi",
+   "name": "Dádiva 12: Bastião de Razzlanish",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "MIec4kORyDXeZcsu",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 12 de Azgher (número do mapa).</p><p>Magias de cura dão RD de frio 5 a cada 2 PM por uma rodada. Dura um mês ou uma aventura, o que acabar primeiro.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 27",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "p2U9g4cKJJ5YmQRc",
+   "name": "Dádiva 28: A Rota das Nuvens",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "5gK971JdCxZobswN",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 28 de Marah (número do mapa).</p><p>Imunidade a medo e +5 contra efeitos mentais. Dura um mês ou uma aventura, o que acabar primeiro.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 33",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "BqCBaBgJVsAXSqy7",
+   "name": "Dádiva 24: Memorial das Colinas dos Bons Hynne",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "UuCyxyGBmLBRwG2a",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 24 de Lena (número do mapa).</p><p>Recebe o Cachimbo Místico de Fumo Hynne.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 31",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "c2fWOjSHViWOKb5i",
+   "name": "Dádiva 53: Sternachten",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "IHQHLrEE1QKnsrqJ",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 53 de Thyatis (número do mapa).</p><p>Aprende Augúrio (se já tiver, −1 PM por patamar). Dura um mês ou uma aventura, o que acabar primeiro.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 42",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "S9ykytPxGl9kcELF",
+   "name": "Dádiva 19: Templo da Luz Soberana",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "0H9fWVYCCSIfkXNU",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 19 de Khalmyr (número do mapa).</p><p>Um item recebe um encanto fora do limite.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 30",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "XuKqxrpM3mrMIeSI",
+   "name": "Dádiva 04: A Clareira dos Mistérios (Allihanna)",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "9y15WXA4RlhkmOQa",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 4 de Allihanna (número do mapa).</p><p>+2 no limite de PM de adivinhação e transmutação. Dura um mês ou uma aventura, o que acabar primeiro.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 25",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "1JgbMfvSFdmJIaQL",
+   "name": "Dádiva 08: A Tríade de Zakharov",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "GiG1C2HTsYNq5i9P",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 8 de Arsenal (número do mapa).</p><p>A arma que matou o lefeu recebe um encanto fora do limite.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 26",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "RpoVtObCMg0Ox0Dw",
+   "name": "Dádiva 21: Templo dos Magistrados",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "0H9fWVYCCSIfkXNU",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 21 de Khalmyr (número do mapa).</p><p>RD de trevas 5 e resistência a necromancia +2 por sucesso na busca. Dura um mês ou uma aventura, o que acabar primeiro.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 30",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "IdMFc8ZlsrI62TJ5",
+   "name": "Dádiva 13: Peregrinação Parasita",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "PdsnUZUIyjk04h7R",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 13 de Hyninn (número do mapa).</p><p>Uma raposa vira parceiro magivocador ou perseguidor. Parceiro com patamar conforme o seu (iniciante; veterano ou campeão; lenda = mestre).</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 28",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "nbPd8QzumGaI0RMS",
+   "name": "Dádiva 09: Catedral da Pureza Divina",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [
+    {
+     "_id": "HQ5ktN3RaUCWvV2B",
+     "name": "Catedral da Pureza Divina",
+     "type": "base",
+     "img": "icons/svg/upgrade.svg",
+     "transfer": true,
+     "disabled": false,
+     "system": {
+      "changes": [
+       {
+        "key": "system.pericias.guer.outros",
+        "value": 2,
+        "type": "add",
+        "phase": "initial",
+        "priority": null
+       }
+      ],
+      "onuse": false,
+      "abilityUse": {
+       "description": "",
+       "automatic": false,
+       "aumenta": false,
+       "custo": 0,
+       "names": [],
+       "types": []
+      }
+     },
+     "description": "",
+     "statuses": [],
+     "flags": {}
+    }
+   ],
+   "folder": "GiG1C2HTsYNq5i9P",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 9 de Arsenal (número do mapa).</p><p>Um poder de combate e +2 em Guerra. Dura um mês ou uma aventura, o que acabar primeiro.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 26",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "MdiFilanVrWNN10h",
+   "name": "Dádiva 25: O Grande Templo de Nitamu-ra",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "xZ7ZwXWgeQlQ30bu",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 25 de Lin-Wu (número do mapa).</p><p>Treinado em Diplomacia (se já for, +5) e +2 contra encantamento e ilusão. Dura um mês ou uma aventura, o que acabar primeiro.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 32",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "JXz9ua5JUKy2PPy4",
+   "name": "Dádiva 60: Salão dos Mistérios",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "tDgbVYUcuoGuO9m2",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 60 de Wynna (número do mapa).</p><p>Um item mágico de até T$ 1.000 x seu nível.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 44",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "WAk4FWyrHDBcOhi4",
+   "name": "Dádiva 48: O Templo da Noite Nascente",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "KtNETrvoQt4uevvR",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 48 de Tenebra (número do mapa).</p><p>RD de frio e trevas 5 por patamar. Dura um mês ou uma aventura, o que acabar primeiro.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 40",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "name": "Bolinho de Linhaça de Lena",
+   "type": "consumivel",
+   "img": "systems/tormenta20/icons/itens/gerais/couro-de-dragao.webp",
+   "system": {
+    "description": {
+     "value": "<p>0,5 espaço, não estraga. Movimento: 2d6 PV e +2 em Atletismo e Iniciativa. Ao comer, 1 no d6 indica que o próximo é o último.</p><p>Só funciona com quem o recebeu.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 31",
+    "carregado": true,
+    "peso": 0,
+    "espacos": 0.5,
+    "qtd": 1,
+    "preco": 0,
+    "pv": {
+     "value": 0,
+     "max": 0
+    },
+    "rd": 0,
+    "ativacao": {
+     "execucao": "",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "food",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "subtipo": "",
+    "chatGif": "",
+    "upgrades": {
+     "melhoria1": "",
+     "melhoria2": "",
+     "melhoria3": "",
+     "melhoria4": "",
+     "material": "",
+     "encanto1": "",
+     "encanto2": "",
+     "encanto3": ""
+    },
+    "rolltags": [],
+    "automationtags": [],
+    "enableAutoUpgrades": true
+   },
+   "effects": [
+    {
+     "_id": "pebNl217BOREUXW7",
+     "name": "Comer um pedaço",
+     "type": "base",
+     "img": "icons/svg/upgrade.svg",
+     "transfer": false,
+     "disabled": true,
+     "system": {
+      "changes": [],
+      "onuse": true,
+      "abilityUse": {
+       "description": "",
+       "automatic": false,
+       "aumenta": false,
+       "custo": 0,
+       "names": [],
+       "types": []
+      }
+     },
+     "description": "",
+     "statuses": [],
+     "flags": {}
+    }
+   ],
+   "flags": {},
+   "_id": "QYE6k2So0jTw8xEs",
+   "folder": "jq7iY271bFl9SL4g",
+   "sort": 300000
+  },
+  {
+   "_id": "62xA4nODhCZMPYqc",
+   "name": "Dádiva 36: Yuton",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "bnCdDsftvkNPVNqo",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 36 de Nimb (número do mapa).</p><p>1d20: 1, vira panqueca; 2 a 19, hipogrifo parceiro; 20, Hipogrifo de Nimb, após passar por um mundo divino aleatório. Parceiro com patamar conforme o seu (iniciante; veterano ou campeão; lenda = mestre).</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 35",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "name": "Luneta de Vidro Místico",
+   "type": "equipamento",
+   "img": "systems/tormenta20/icons/itens/gerais/costela-de-lich.webp",
+   "effects": [],
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Esotérico mágico, 1 espaço. +5 em Percepção para alcance longo ou além; magias de adivinhação −2 PM. Dura um mês ou uma aventura.</p><p>Só funciona com quem o recebeu.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 39",
+    "equipado": false,
+    "equipado2": {
+     "slot": 0,
+     "type": "hand"
+    },
+    "carregado": true,
+    "peso": 0,
+    "espacos": 1,
+    "qtd": 1,
+    "preco": 0,
+    "pv": {
+     "value": 0,
+     "max": 0
+    },
+    "rd": 0,
+    "tipo": "esoterico",
+    "armadura": {
+     "value": 0,
+     "penalidade": 0,
+     "maxAtr": 0
+    },
+    "rolls": [],
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "ativacao": {
+     "custo": null,
+     "condicao": "",
+     "execucao": "",
+     "qtd": "",
+     "special": ""
+    },
+    "chatGif": "",
+    "upgrades": {
+     "melhoria1": "",
+     "melhoria2": "",
+     "melhoria3": "",
+     "melhoria4": "",
+     "material": "",
+     "encanto1": "",
+     "encanto2": "",
+     "encanto3": ""
+    },
+    "rolltags": [],
+    "automationtags": [],
+    "enableAutoUpgrades": true
+   },
+   "_id": "wJUrKSBVxknt0RfH",
+   "folder": "jq7iY271bFl9SL4g",
+   "sort": 125000
+  },
+  {
+   "_id": "dXaxSl4h1hyd6KyU",
+   "name": "Dádiva 30: Campina Dourada",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "5gK971JdCxZobswN",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 30 de Marah (número do mapa).</p><p>Poder Aura de Paz (se já tiver, CD +5). Dura um mês ou uma aventura, o que acabar primeiro.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 33",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "9bVSpc3wpXIyb8HL",
+   "name": "Dádiva 06: O Pátio de Allihanna",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "9y15WXA4RlhkmOQa",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 6 de Allihanna (número do mapa).</p><p>Poder Companheiro Animal como druida do seu nível.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 25",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "Qn7YYN1W5NAI8RUh",
+   "name": "Dádiva 43: A Biblioteca dos Geômetras",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "yDZrnRGx8QRvO6HY",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 43 de Tanna-Toh (número do mapa).</p><p>Concentração de Combate e Orientação como magias simuladas (se já souber, +2 no limite de PM). Dura um mês ou uma aventura, o que acabar primeiro.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 39",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "m07lnNKErf3Vxpb7",
+   "name": "Dádiva 54: O Templo em Ruínas de Thyatis",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "IHQHLrEE1QKnsrqJ",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 54 de Thyatis (número do mapa).</p><p>Na próxima queda a 0 PV, recupera todos os PV; uma única vez por personagem.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 42",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "mj8kUHJRMIMJpXxM",
+   "name": "Dádiva 31: A Clareira dos Mistérios (Megalokk)",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "S7TERYvEssHRVUvt",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 31 de Megalokk (número do mapa).</p><p>Presas Primordiais sempre ativo (se já tiver, +1 dado de dano). Dura um mês ou uma aventura, o que acabar primeiro.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 34",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "bxeGEfBKASWitmaZ",
+   "name": "Dádiva 05: Círculo das Oqamm",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "9y15WXA4RlhkmOQa",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 5 de Allihanna (número do mapa).</p><p>Recebe a Coroa de Flores e Espinhos.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 25",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "vkrXdWtA6WyhJ04h",
+   "name": "Dádiva 51: Farddenn",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "4o3ypGI5COwwywxP",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 51 de Thwor (número do mapa).</p><p>Poder Ushultt (se já tiver, bônus +4; duyshidakk +5). Dura um mês ou uma aventura, o que acabar primeiro.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 41",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  },
+  {
+   "_id": "MHQaSXlbC66sxkJK",
+   "name": "Dádiva 07: As Liças da Conflagração do Aço",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [],
+   "folder": "GiG1C2HTsYNq5i9P",
+   "sort": 0,
+   "flags": {},
+   "system": {
+    "description": {
+     "value": "<p>Sítio sagrado 7 de Arsenal (número do mapa).</p><p>+5 PV por patamar. Dura um mês ou uma aventura, o que acabar primeiro.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil 234, p. 26",
+    "ativacao": {
+     "execucao": "",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Peregrinação",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   }
+  }
+ ],
+ "folders": [
+  {
+   "_id": "yDZrnRGx8QRvO6HY",
+   "name": "Dádivas: Tanna-Toh",
+   "type": "Item",
+   "folder": "Y8v892xLIxQylh0V",
+   "sorting": "m",
+   "sort": 45,
+   "color": null,
+   "flags": {}
+  },
+  {
+   "_id": "Y8v892xLIxQylh0V",
+   "name": "Dragão Brasil 234",
+   "type": "Item",
+   "folder": null,
+   "sorting": "m",
+   "sort": 234,
+   "color": null,
+   "flags": {}
+  },
+  {
+   "_id": "qrv7F8jOEaxCFeaw",
+   "name": "Peregrinações",
+   "type": "Item",
+   "folder": "Y8v892xLIxQylh0V",
+   "sorting": "m",
+   "sort": 30,
+   "color": null,
+   "flags": {}
+  },
+  {
+   "_id": "5gK971JdCxZobswN",
+   "name": "Dádivas: Marah",
+   "type": "Item",
+   "folder": "Y8v892xLIxQylh0V",
+   "sorting": "m",
+   "sort": 40,
+   "color": null,
+   "flags": {}
+  },
+  {
+   "_id": "DBeSj531TNZOqGSh",
+   "name": "Dádivas: Sszzaas",
+   "type": "Item",
+   "folder": "Y8v892xLIxQylh0V",
+   "sorting": "m",
+   "sort": 44,
+   "color": null,
+   "flags": {}
+  },
+  {
+   "_id": "euThaG1VdK5MutTG",
+   "name": "Dádivas: Aharadak",
+   "type": "Item",
+   "folder": "Y8v892xLIxQylh0V",
+   "sorting": "m",
+   "sort": 31,
+   "color": null,
+   "flags": {}
+  },
+  {
+   "_id": "IHQHLrEE1QKnsrqJ",
+   "name": "Dádivas: Thyatis",
+   "type": "Item",
+   "folder": "Y8v892xLIxQylh0V",
+   "sorting": "m",
+   "sort": 48,
+   "color": null,
+   "flags": {}
+  },
+  {
+   "_id": "GiG1C2HTsYNq5i9P",
+   "name": "Dádivas: Arsenal",
+   "type": "Item",
+   "folder": "Y8v892xLIxQylh0V",
+   "sorting": "m",
+   "sort": 33,
+   "color": null,
+   "flags": {}
+  },
+  {
+   "_id": "jq7iY271bFl9SL4g",
+   "name": "Itens das Dádivas",
+   "type": "Item",
+   "folder": "Y8v892xLIxQylh0V",
+   "sorting": "m",
+   "sort": 51,
+   "color": null,
+   "flags": {}
+  },
+  {
+   "_id": "KtNETrvoQt4uevvR",
+   "name": "Dádivas: Tenebra",
+   "type": "Item",
+   "folder": "Y8v892xLIxQylh0V",
+   "sorting": "m",
+   "sort": 46,
+   "color": null,
+   "flags": {}
+  },
+  {
+   "_id": "bnCdDsftvkNPVNqo",
+   "name": "Dádivas: Nimb",
+   "type": "Item",
+   "folder": "Y8v892xLIxQylh0V",
+   "sorting": "m",
+   "sort": 42,
+   "color": null,
+   "flags": {}
+  },
+  {
+   "_id": "0H9fWVYCCSIfkXNU",
+   "name": "Dádivas: Khalmyr",
+   "type": "Item",
+   "folder": "Y8v892xLIxQylh0V",
+   "sorting": "m",
+   "sort": 37,
+   "color": null,
+   "flags": {}
+  },
+  {
+   "_id": "MIec4kORyDXeZcsu",
+   "name": "Dádivas: Azgher",
+   "type": "Item",
+   "folder": "Y8v892xLIxQylh0V",
+   "sorting": "m",
+   "sort": 34,
+   "color": null,
+   "flags": {}
+  },
+  {
+   "_id": "4o3ypGI5COwwywxP",
+   "name": "Dádivas: Thwor",
+   "type": "Item",
+   "folder": "Y8v892xLIxQylh0V",
+   "sorting": "m",
+   "sort": 47,
+   "color": null,
+   "flags": {}
+  },
+  {
+   "_id": "MzzeGyChvH8CNGsM",
+   "name": "Dádivas: Oceano",
+   "type": "Item",
+   "folder": "Y8v892xLIxQylh0V",
+   "sorting": "m",
+   "sort": 43,
+   "color": null,
+   "flags": {}
+  },
+  {
+   "_id": "PdsnUZUIyjk04h7R",
+   "name": "Dádivas: Hyninn",
+   "type": "Item",
+   "folder": "Y8v892xLIxQylh0V",
+   "sorting": "m",
+   "sort": 35,
+   "color": null,
+   "flags": {}
+  },
+  {
+   "_id": "9y15WXA4RlhkmOQa",
+   "name": "Dádivas: Allihanna",
+   "type": "Item",
+   "folder": "Y8v892xLIxQylh0V",
+   "sorting": "m",
+   "sort": 32,
+   "color": null,
+   "flags": {}
+  },
+  {
+   "_id": "tDgbVYUcuoGuO9m2",
+   "name": "Dádivas: Wynna",
+   "type": "Item",
+   "folder": "Y8v892xLIxQylh0V",
+   "sorting": "m",
+   "sort": 50,
+   "color": null,
+   "flags": {}
+  },
+  {
+   "_id": "UuCyxyGBmLBRwG2a",
+   "name": "Dádivas: Lena",
+   "type": "Item",
+   "folder": "Y8v892xLIxQylh0V",
+   "sorting": "m",
+   "sort": 38,
+   "color": null,
+   "flags": {}
+  },
+  {
+   "_id": "xZ7ZwXWgeQlQ30bu",
+   "name": "Dádivas: Lin-Wu",
+   "type": "Item",
+   "folder": "Y8v892xLIxQylh0V",
+   "sorting": "m",
+   "sort": 39,
+   "color": null,
+   "flags": {}
+  },
+  {
+   "_id": "d3bac1pgz2hlfCv1",
+   "name": "Dádivas: Valkaria",
+   "type": "Item",
+   "folder": "Y8v892xLIxQylh0V",
+   "sorting": "m",
+   "sort": 49,
+   "color": null,
+   "flags": {}
+  },
+  {
+   "_id": "S7TERYvEssHRVUvt",
+   "name": "Dádivas: Megalokk",
+   "type": "Item",
+   "folder": "Y8v892xLIxQylh0V",
+   "sorting": "m",
+   "sort": 41,
+   "color": null,
+   "flags": {}
+  },
+  {
+   "_id": "KiFGhvxEnoYd6SmJ",
+   "name": "Dádivas: Kallyadranoch",
+   "type": "Item",
+   "folder": "Y8v892xLIxQylh0V",
+   "sorting": "m",
+   "sort": 36,
+   "color": null,
+   "flags": {}
+  }
+ ],
+ "actors": [
+  {
+   "_id": "bq2oolw7efapOgdc",
+   "name": "Capanga Minotauro",
+   "type": "npc",
+   "img": "systems/tormenta20/icons/ameacas/lobo-crocodilo.png",
+   "items": [
+    {
+     "folder": null,
+     "name": "Machado de batalha",
+     "type": "arma",
+     "img": "icons/creatures/abilities/mouth-teeth-long-red.webp",
+     "system": {
+      "description": {
+       "value": "<section class=\"secret\">Mordida</section>",
+       "unidentified": ""
+      },
+      "equipado": 0,
+      "equipado2": {
+       "slot": 0,
+       "type": "hand"
+      },
+      "carregado": true,
+      "peso": 0,
+      "espacos": 0,
+      "qtd": 0,
+      "preco": 0,
+      "pv": {
+       "value": 0,
+       "max": 0
+      },
+      "rd": 0,
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "0",
+          "",
+          ""
+         ]
+        ],
+        "versatil": "",
+        "adaptavel": ""
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "2d6+15",
+          "corte",
+          ""
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ],
+        "versatil": "",
+        "adaptavel": ""
+       }
+      ],
+      "criticoM": 20,
+      "criticoX": 3,
+      "alcance": "",
+      "tipoUso": "sim",
+      "propriedades": {
+       "ada": false,
+       "agi": false,
+       "alo": false,
+       "arr": false,
+       "dst": false,
+       "dms": false,
+       "dup": false,
+       "lev": false,
+       "mun": false,
+       "ver": false,
+       "des": false,
+       "hib": false
+      },
+      "origin": "",
+      "tags": [],
+      "chatFlavor": "",
+      "ativacao": {
+       "custo": null,
+       "condicao": "",
+       "execucao": "",
+       "qtd": "",
+       "special": ""
+      },
+      "consume": {
+       "amount": null,
+       "mpMultiplier": false,
+       "type": "",
+       "target": ""
+      },
+      "chatGif": "",
+      "upgrades": {
+       "melhoria1": "",
+       "melhoria2": "",
+       "melhoria3": "",
+       "melhoria4": "",
+       "material": "",
+       "encanto1": "",
+       "encanto2": "",
+       "encanto3": ""
+      },
+      "proficiencia": "natural",
+      "proposito": "corpo-a-corpo",
+      "empunhadura": "leve",
+      "size": "normal",
+      "ataques": 0,
+      "rolltags": [],
+      "automationtags": [],
+      "enableAutoUpgrades": true
+     },
+     "effects": [],
+     "sort": 0,
+     "flags": {},
+     "_id": "9ROKNZLnPY4bnQX6"
+    },
+    {
+     "folder": null,
+     "name": "Chifres",
+     "type": "arma",
+     "img": "icons/creatures/abilities/mouth-teeth-long-red.webp",
+     "system": {
+      "description": {
+       "value": "<section class=\"secret\">Mordida</section>",
+       "unidentified": ""
+      },
+      "equipado": 0,
+      "equipado2": {
+       "slot": 0,
+       "type": "hand"
+      },
+      "carregado": true,
+      "peso": 0,
+      "espacos": 0,
+      "qtd": 0,
+      "preco": 0,
+      "pv": {
+       "value": 0,
+       "max": 0
+      },
+      "rd": 0,
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "0",
+          "",
+          ""
+         ]
+        ],
+        "versatil": "",
+        "adaptavel": ""
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "1d6+15",
+          "perfuracao",
+          ""
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ],
+        "versatil": "",
+        "adaptavel": ""
+       }
+      ],
+      "criticoM": 20,
+      "criticoX": 2,
+      "alcance": "",
+      "tipoUso": "sim",
+      "propriedades": {
+       "ada": false,
+       "agi": false,
+       "alo": false,
+       "arr": false,
+       "dst": false,
+       "dms": false,
+       "dup": false,
+       "lev": false,
+       "mun": false,
+       "ver": false,
+       "des": false,
+       "hib": false
+      },
+      "origin": "",
+      "tags": [],
+      "chatFlavor": "",
+      "ativacao": {
+       "custo": null,
+       "condicao": "",
+       "execucao": "",
+       "qtd": "",
+       "special": ""
+      },
+      "consume": {
+       "amount": null,
+       "mpMultiplier": false,
+       "type": "",
+       "target": ""
+      },
+      "chatGif": "",
+      "upgrades": {
+       "melhoria1": "",
+       "melhoria2": "",
+       "melhoria3": "",
+       "melhoria4": "",
+       "material": "",
+       "encanto1": "",
+       "encanto2": "",
+       "encanto3": ""
+      },
+      "proficiencia": "natural",
+      "proposito": "corpo-a-corpo",
+      "empunhadura": "leve",
+      "size": "normal",
+      "ataques": 0,
+      "rolltags": [],
+      "automationtags": [],
+      "enableAutoUpgrades": true
+     },
+     "effects": [],
+     "sort": 0,
+     "flags": {},
+     "_id": "6sdohqsjvs1s6Sb0"
+    },
+    {
+     "folder": null,
+     "name": "Azagaia",
+     "type": "arma",
+     "img": "icons/creatures/abilities/mouth-teeth-long-red.webp",
+     "system": {
+      "description": {
+       "value": "<section class=\"secret\">Mordida</section>",
+       "unidentified": ""
+      },
+      "equipado": 0,
+      "equipado2": {
+       "slot": 0,
+       "type": "hand"
+      },
+      "carregado": true,
+      "peso": 0,
+      "espacos": 0,
+      "qtd": 0,
+      "preco": 0,
+      "pv": {
+       "value": 0,
+       "max": 0
+      },
+      "rd": 0,
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "0",
+          "",
+          ""
+         ]
+        ],
+        "versatil": "",
+        "adaptavel": ""
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "1d6+10",
+          "perfuracao",
+          ""
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ],
+        "versatil": "",
+        "adaptavel": ""
+       }
+      ],
+      "criticoM": 20,
+      "criticoX": 2,
+      "alcance": "",
+      "tipoUso": "sim",
+      "propriedades": {
+       "ada": false,
+       "agi": false,
+       "alo": false,
+       "arr": false,
+       "dst": false,
+       "dms": false,
+       "dup": false,
+       "lev": false,
+       "mun": false,
+       "ver": false,
+       "des": false,
+       "hib": false
+      },
+      "origin": "",
+      "tags": [],
+      "chatFlavor": "",
+      "ativacao": {
+       "custo": null,
+       "condicao": "",
+       "execucao": "",
+       "qtd": "",
+       "special": ""
+      },
+      "consume": {
+       "amount": null,
+       "mpMultiplier": false,
+       "type": "",
+       "target": ""
+      },
+      "chatGif": "",
+      "upgrades": {
+       "melhoria1": "",
+       "melhoria2": "",
+       "melhoria3": "",
+       "melhoria4": "",
+       "material": "",
+       "encanto1": "",
+       "encanto2": "",
+       "encanto3": ""
+      },
+      "proficiencia": "natural",
+      "proposito": "corpo-a-corpo",
+      "empunhadura": "leve",
+      "size": "normal",
+      "ataques": 0,
+      "rolltags": [],
+      "automationtags": [],
+      "enableAutoUpgrades": true
+     },
+     "effects": [],
+     "sort": 0,
+     "flags": {},
+     "_id": "fGQnPiWYEXUxubo0"
+    },
+    {
+     "folder": null,
+     "name": "Medo de Altura",
+     "type": "poder",
+     "img": "icons/svg/aura.svg",
+     "system": {
+      "description": {
+       "value": "<p>Adjacente a queda de 3m ou mais, fica abalado.</p>",
+       "unidentified": ""
+      },
+      "source": "Dragão Brasil 234, p. 59",
+      "ativacao": {
+       "execucao": "",
+       "custo": 0,
+       "qtd": "",
+       "condicao": "",
+       "special": ""
+      },
+      "duracao": {
+       "value": 0,
+       "units": "inst",
+       "special": ""
+      },
+      "range": {
+       "value": null,
+       "units": ""
+      },
+      "efeito": "",
+      "alcance": "none",
+      "area": "",
+      "resistencia": {
+       "pericia": "",
+       "atributo": "",
+       "bonus": 0,
+       "txt": ""
+      },
+      "rolls": [],
+      "tipo": "ability",
+      "subtipo": "",
+      "origin": "",
+      "tags": [],
+      "chatFlavor": "",
+      "chatGif": "",
+      "rolltags": [],
+      "automationtags": []
+     },
+     "effects": [],
+     "sort": 200000,
+     "flags": {},
+     "_id": "jvHpQJFnWRRqKuRD"
+    }
+   ],
+   "effects": [],
+   "sort": 100001,
+   "flags": {},
+   "system": {
+    "atributos": {
+     "for": {
+      "value": 0,
+      "bonus": 0,
+      "base": 5,
+      "racial": 0
+     },
+     "des": {
+      "value": 0,
+      "bonus": 0,
+      "base": 0,
+      "racial": 0
+     },
+     "con": {
+      "value": 0,
+      "bonus": 0,
+      "base": 3,
+      "racial": 0
+     },
+     "int": {
+      "value": 0,
+      "bonus": 0,
+      "base": -1,
+      "racial": 0
+     },
+     "sab": {
+      "value": 0,
+      "bonus": 0,
+      "base": 0,
+      "racial": 0
+     },
+     "car": {
+      "value": 0,
+      "bonus": 0,
+      "base": -1,
+      "racial": 0
+     }
+    },
+    "attributes": {
+     "cd": 10,
+     "pv": {
+      "value": 35,
+      "min": -500,
+      "max": 35,
+      "temp": 0
+     },
+     "pm": {
+      "value": 0,
+      "min": 0,
+      "max": 0,
+      "temp": 0
+     },
+     "movement": {
+      "burrow": {
+       "base": 0,
+       "bonus": []
+      },
+      "climb": {
+       "base": 0,
+       "bonus": []
+      },
+      "fly": {
+       "base": 0,
+       "bonus": []
+      },
+      "swim": {
+       "base": 0,
+       "bonus": []
+      },
+      "walk": {
+       "base": 6,
+       "bonus": []
+      },
+      "unit": "m",
+      "hover": false,
+      "tags": []
+     },
+     "defesa": {
+      "base": 22,
+      "value": 0,
+      "outros": 0,
+      "atributo": "des",
+      "pda": 0,
+      "bonus": [],
+      "condi": 0
+     },
+     "sentidos": {
+      "value": [
+       "faro"
+      ],
+      "custom": ""
+     },
+     "conjuracao": "int",
+     "nivel": {
+      "value": 4,
+      "xp": {
+       "value": 0,
+       "pct": 0,
+       "proximo": 0
+      }
+     },
+     "nd": "4",
+     "carga": {
+      "value": 0,
+      "base": 10,
+      "bonus": [],
+      "max": 0,
+      "pct": 0,
+      "encumbered": false,
+      "atributo": "for",
+      "limit": 0
+     },
+     "treino": 0
+    },
+    "detalhes": {
+     "biography": {
+      "value": "<p>Dragão Brasil 234, p. 59.</p>",
+      "public": ""
+     },
+     "raca": "",
+     "tipo": "hum",
+     "divindade": "",
+     "equipamento": "",
+     "resistencias": "",
+     "tesouro": "Metade.",
+     "role": "solo",
+     "origem": "",
+     "ataquescac": "Machado de batalha +17 (2d6+15), Chifres +17 (1d6+15), Azagaia +17 (1d6+10)",
+     "movimento": "",
+     "ataquesad": ""
+    },
+    "tracos": {
+     "tamanho": "med",
+     "resistencias": {
+      "perda": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "acido": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "corte": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "eletricidade": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "essencia": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "fogo": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "frio": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "impacto": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "luz": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "psiquico": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "perfuracao": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "trevas": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "dano": {
+       "value": 0,
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "base": 0,
+       "bonus": [],
+       "excecao": 0,
+       "danoPorDado": false
+      }
+     },
+     "ic": {
+      "value": [],
+      "custom": ""
+     },
+     "idiomas": {
+      "value": [
+       "comum"
+      ]
+     },
+     "profArmaduras": {
+      "value": []
+     },
+     "profArmas": {
+      "value": []
+     }
+    },
+    "dinheiro": {
+     "tl": 0,
+     "to": 0,
+     "tp": 0,
+     "tc": 0
+    },
+    "resources": {
+     "primary": {
+      "value": 0,
+      "max": 0,
+      "label": "Recurso 1"
+     },
+     "secondary": {
+      "value": 0,
+      "max": 0,
+      "label": "Recurso 2"
+     },
+     "tertiary": {
+      "value": 0,
+      "max": 0,
+      "label": "Recurso 3"
+     },
+     "deathsave": {
+      "value": 0,
+      "max": 3,
+      "label": "Falha na Morte"
+     },
+     "shadow": {
+      "value": 0,
+      "max": 5,
+      "label": "Pontos de Sombra"
+     },
+     "catarse": {
+      "value": 0,
+      "max": 3,
+      "label": "Catarse"
+     }
+    },
+    "pericias": {
+     "acro": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "ades": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "atle": {
+      "atributo": "for",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "atua": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "cava": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "conh": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "cura": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "dipl": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "enga": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "fort": {
+      "atributo": "con",
+      "outros": 8,
+      "treinado": true,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "furt": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "guer": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "inic": {
+      "atributo": "des",
+      "outros": 1,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "inti": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "intu": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "label": "",
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false
+     },
+     "inve": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "joga": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "ladi": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "luta": {
+      "atributo": "for",
+      "outros": 8,
+      "treinado": true,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "mist": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "nobr": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "ofi0": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "perc": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "pilo": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "pont": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "refl": {
+      "atributo": "des",
+      "outros": 1,
+      "treinado": true,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "reli": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "sobr": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "vont": {
+      "atributo": "sab",
+      "outros": 6,
+      "treinado": true,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "_pc0": {
+      "atributo": "for",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     }
+    },
+    "modificadores": {
+     "atributos": {
+      "geral": [
+       ""
+      ],
+      "fisicos": [
+       ""
+      ],
+      "mentais": [
+       ""
+      ],
+      "for": [
+       ""
+      ],
+      "des": [
+       ""
+      ],
+      "con": [
+       ""
+      ],
+      "int": [
+       ""
+      ],
+      "sab": [
+       ""
+      ],
+      "car": [
+       ""
+      ]
+     },
+     "dano": {
+      "geral": [
+       ""
+      ],
+      "cac": [
+       ""
+      ],
+      "ad": [
+       ""
+      ],
+      "mag": [
+       ""
+      ],
+      "alq": [
+       ""
+      ]
+     },
+     "custoPM": 0,
+     "pericias": {
+      "geral": [
+       ""
+      ],
+      "semataque": [
+       ""
+      ],
+      "ataque": [
+       ""
+      ],
+      "resistencia": [
+       ""
+      ],
+      "atr": {
+       "for": [
+        ""
+       ],
+       "des": [
+        ""
+       ],
+       "con": [
+        ""
+       ],
+       "int": [
+        ""
+       ],
+       "sab": [
+        ""
+       ],
+       "car": [
+        ""
+       ]
+      }
+     },
+     "ataque": {
+      "geral": [],
+      "cac": [],
+      "ad": []
+     },
+     "cura": {
+      "geral": [],
+      "mag": [],
+      "alq": []
+     }
+    }
+   },
+   "prototypeToken": {
+    "flags": {},
+    "name": "Capanga Minotauro",
+    "displayName": 0,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "actorLink": false,
+    "disposition": -1,
+    "displayBars": 0,
+    "bar1": {
+     "attribute": "attributes.pv"
+    },
+    "bar2": {
+     "attribute": "attributes.pm"
+    },
+    "randomImg": false,
+    "alpha": 1,
+    "light": {
+     "dim": 0,
+     "bright": 0,
+     "angle": 360,
+     "color": null,
+     "alpha": 1,
+     "animation": {
+      "speed": 5,
+      "intensity": 5,
+      "type": null,
+      "reverse": false
+     },
+     "coloration": 1,
+     "attenuation": 0.5,
+     "luminosity": 0.5,
+     "saturation": 0,
+     "contrast": 0,
+     "shadows": 0,
+     "darkness": {
+      "min": 0,
+      "max": 1
+     },
+     "negative": false,
+     "priority": 0
+    },
+    "texture": {
+     "src": "systems/tormenta20/icons/ameacas/lobo-crocodilo.png",
+     "tint": "#ffffff",
+     "scaleX": 1.4,
+     "scaleY": 1.4,
+     "anchorX": 0.5,
+     "anchorY": 0.5,
+     "fit": "contain",
+     "alphaThreshold": 0.75
+    },
+    "sight": {
+     "angle": 360,
+     "enabled": true,
+     "range": 9,
+     "brightness": 1,
+     "visionMode": "basic",
+     "color": null,
+     "attenuation": 0.1,
+     "saturation": 0,
+     "contrast": 0
+    },
+    "detectionModes": {},
+    "appendNumber": false,
+    "prependAdjective": false,
+    "occludable": {
+     "radius": 0
+    },
+    "ring": {
+     "enabled": false,
+     "colors": {
+      "ring": null,
+      "background": null
+     },
+     "effects": 1,
+     "subject": {
+      "scale": 1,
+      "texture": null
+     }
+    },
+    "turnMarker": {
+     "mode": 1,
+     "animation": null,
+     "src": null,
+     "disposition": false
+    },
+    "movementAction": null,
+    "depth": 2
+   },
+   "folder": null
+  },
+  {
+   "_id": "IKn8M4SBxAIdycXe",
+   "name": "Rataria Rubra",
+   "type": "npc",
+   "img": "systems/tormenta20/icons/ameacas/lobo-crocodilo.png",
+   "items": [
+    {
+     "folder": null,
+     "name": "Enxame",
+     "type": "poder",
+     "img": "icons/svg/aura.svg",
+     "system": {
+      "description": {
+       "value": "<p>4d10 de corte.</p>",
+       "unidentified": ""
+      },
+      "source": "Dragão Brasil 234, p. 59",
+      "ativacao": {
+       "execucao": "",
+       "custo": 0,
+       "qtd": "",
+       "condicao": "",
+       "special": ""
+      },
+      "duracao": {
+       "value": 0,
+       "units": "inst",
+       "special": ""
+      },
+      "range": {
+       "value": null,
+       "units": ""
+      },
+      "efeito": "",
+      "alcance": "none",
+      "area": "",
+      "resistencia": {
+       "pericia": "",
+       "atributo": "",
+       "bonus": 0,
+       "txt": ""
+      },
+      "rolls": [],
+      "tipo": "ability",
+      "subtipo": "",
+      "origin": "",
+      "tags": [],
+      "chatFlavor": "",
+      "chatGif": "",
+      "rolltags": [],
+      "automationtags": []
+     },
+     "effects": [],
+     "sort": 200000,
+     "flags": {},
+     "_id": "Sm29xBrn5NYQrL5V"
+    },
+    {
+     "folder": null,
+     "name": "Doença",
+     "type": "poder",
+     "img": "icons/svg/aura.svg",
+     "system": {
+      "description": {
+       "value": "<p>Quem sofre dano é exposto à moléstia demoníaca (ou infecção escarlate, Ameaças de Arton).</p>",
+       "unidentified": ""
+      },
+      "source": "Dragão Brasil 234, p. 59",
+      "ativacao": {
+       "execucao": "",
+       "custo": 0,
+       "qtd": "",
+       "condicao": "",
+       "special": ""
+      },
+      "duracao": {
+       "value": 0,
+       "units": "inst",
+       "special": ""
+      },
+      "range": {
+       "value": null,
+       "units": ""
+      },
+      "efeito": "",
+      "alcance": "none",
+      "area": "",
+      "resistencia": {
+       "pericia": "",
+       "atributo": "",
+       "bonus": 0,
+       "txt": ""
+      },
+      "rolls": [],
+      "tipo": "ability",
+      "subtipo": "",
+      "origin": "",
+      "tags": [],
+      "chatFlavor": "",
+      "chatGif": "",
+      "rolltags": [],
+      "automationtags": []
+     },
+     "effects": [],
+     "sort": 200000,
+     "flags": {},
+     "_id": "ZjlgTBDcDEXiG7Sr"
+    },
+    {
+     "folder": null,
+     "name": "Grudar nas Costas",
+     "type": "poder",
+     "img": "icons/svg/aura.svg",
+     "system": {
+      "description": {
+       "value": "<p>Quem sai do espaço segue sofrendo metade do dano até gastar movimento.</p>",
+       "unidentified": ""
+      },
+      "source": "Dragão Brasil 234, p. 59",
+      "ativacao": {
+       "execucao": "",
+       "custo": 0,
+       "qtd": "",
+       "condicao": "",
+       "special": ""
+      },
+      "duracao": {
+       "value": 0,
+       "units": "inst",
+       "special": ""
+      },
+      "range": {
+       "value": null,
+       "units": ""
+      },
+      "efeito": "",
+      "alcance": "none",
+      "area": "",
+      "resistencia": {
+       "pericia": "",
+       "atributo": "",
+       "bonus": 0,
+       "txt": ""
+      },
+      "rolls": [],
+      "tipo": "ability",
+      "subtipo": "",
+      "origin": "",
+      "tags": [],
+      "chatFlavor": "",
+      "chatGif": "",
+      "rolltags": [],
+      "automationtags": []
+     },
+     "effects": [],
+     "sort": 200000,
+     "flags": {},
+     "_id": "w2UMeLqxwbrJK0WE"
+    },
+    {
+     "folder": null,
+     "name": "Insanidade da Tormenta",
+     "type": "poder",
+     "img": "icons/svg/aura.svg",
+     "system": {
+      "description": {
+       "value": "<p>2d4 PM (Von CD 24 evita).</p>",
+       "unidentified": ""
+      },
+      "source": "Dragão Brasil 234, p. 59",
+      "ativacao": {
+       "execucao": "",
+       "custo": 0,
+       "qtd": "",
+       "condicao": "",
+       "special": ""
+      },
+      "duracao": {
+       "value": 0,
+       "units": "inst",
+       "special": ""
+      },
+      "range": {
+       "value": null,
+       "units": ""
+      },
+      "efeito": "",
+      "alcance": "none",
+      "area": "",
+      "resistencia": {
+       "pericia": "",
+       "atributo": "",
+       "bonus": 0,
+       "txt": ""
+      },
+      "rolls": [],
+      "tipo": "ability",
+      "subtipo": "",
+      "origin": "",
+      "tags": [],
+      "chatFlavor": "",
+      "chatGif": "",
+      "rolltags": [],
+      "automationtags": []
+     },
+     "effects": [],
+     "sort": 200000,
+     "flags": {},
+     "_id": "d3XE2NI13yxHJYuy"
+    }
+   ],
+   "effects": [],
+   "sort": 100001,
+   "flags": {},
+   "system": {
+    "atributos": {
+     "for": {
+      "value": 0,
+      "bonus": 0,
+      "base": 2,
+      "racial": 0
+     },
+     "des": {
+      "value": 0,
+      "bonus": 0,
+      "base": 3,
+      "racial": 0
+     },
+     "con": {
+      "value": 0,
+      "bonus": 0,
+      "base": 1,
+      "racial": 0
+     },
+     "int": {
+      "value": 0,
+      "bonus": 0,
+      "base": -5,
+      "racial": 0
+     },
+     "sab": {
+      "value": 0,
+      "bonus": 0,
+      "base": 2,
+      "racial": 0
+     },
+     "car": {
+      "value": 0,
+      "bonus": 0,
+      "base": -4,
+      "racial": 0
+     }
+    },
+    "attributes": {
+     "cd": 10,
+     "pv": {
+      "value": 251,
+      "min": -500,
+      "max": 251,
+      "temp": 0
+     },
+     "pm": {
+      "value": 0,
+      "min": 0,
+      "max": 0,
+      "temp": 0
+     },
+     "movement": {
+      "burrow": {
+       "base": 0,
+       "bonus": []
+      },
+      "climb": {
+       "base": 6,
+       "bonus": []
+      },
+      "fly": {
+       "base": 0,
+       "bonus": []
+      },
+      "swim": {
+       "base": 0,
+       "bonus": []
+      },
+      "walk": {
+       "base": 12,
+       "bonus": []
+      },
+      "unit": "m",
+      "hover": false,
+      "tags": []
+     },
+     "defesa": {
+      "base": 33,
+      "value": 0,
+      "outros": 0,
+      "atributo": "des",
+      "pda": 0,
+      "bonus": [],
+      "condi": 0
+     },
+     "sentidos": {
+      "value": [
+       "faro",
+       "escuro"
+      ],
+      "custom": ""
+     },
+     "conjuracao": "int",
+     "nivel": {
+      "value": 7,
+      "xp": {
+       "value": 0,
+       "pct": 0,
+       "proximo": 0
+      }
+     },
+     "nd": "7",
+     "carga": {
+      "value": 0,
+      "base": 10,
+      "bonus": [],
+      "max": 0,
+      "pct": 0,
+      "encumbered": false,
+      "atributo": "for",
+      "limit": 0
+     },
+     "treino": 0
+    },
+    "detalhes": {
+     "biography": {
+      "value": "<p>Dragão Brasil 234, p. 59.</p>",
+      "public": ""
+     },
+     "raca": "",
+     "tipo": "mon",
+     "divindade": "",
+     "equipamento": "",
+     "resistencias": "",
+     "tesouro": "Nenhum.",
+     "role": "solo",
+     "origem": "",
+     "ataquescac": "",
+     "movimento": "",
+     "ataquesad": ""
+    },
+    "tracos": {
+     "tamanho": "gra",
+     "resistencias": {
+      "perda": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "acido": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "corte": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "eletricidade": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "essencia": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "fogo": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "frio": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "impacto": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "luz": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "psiquico": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "perfuracao": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "trevas": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "dano": {
+       "value": 0,
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "base": 0,
+       "bonus": [],
+       "excecao": 0,
+       "danoPorDado": false
+      }
+     },
+     "ic": {
+      "value": [],
+      "custom": ""
+     },
+     "idiomas": {
+      "value": [
+       "comum"
+      ]
+     },
+     "profArmaduras": {
+      "value": []
+     },
+     "profArmas": {
+      "value": []
+     }
+    },
+    "dinheiro": {
+     "tl": 0,
+     "to": 0,
+     "tp": 0,
+     "tc": 0
+    },
+    "resources": {
+     "primary": {
+      "value": 0,
+      "max": 0,
+      "label": "Recurso 1"
+     },
+     "secondary": {
+      "value": 0,
+      "max": 0,
+      "label": "Recurso 2"
+     },
+     "tertiary": {
+      "value": 0,
+      "max": 0,
+      "label": "Recurso 3"
+     },
+     "deathsave": {
+      "value": 0,
+      "max": 3,
+      "label": "Falha na Morte"
+     },
+     "shadow": {
+      "value": 0,
+      "max": 5,
+      "label": "Pontos de Sombra"
+     },
+     "catarse": {
+      "value": 0,
+      "max": 3,
+      "label": "Catarse"
+     }
+    },
+    "pericias": {
+     "acro": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "ades": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "atle": {
+      "atributo": "for",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "atua": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "cava": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "conh": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "cura": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "dipl": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "enga": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "fort": {
+      "atributo": "con",
+      "outros": 6,
+      "treinado": true,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "furt": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": true,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "guer": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "inic": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": true,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "inti": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "intu": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "label": "",
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false
+     },
+     "inve": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "joga": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "ladi": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "luta": {
+      "atributo": "for",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "mist": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "nobr": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "ofi0": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "perc": {
+      "atributo": "sab",
+      "outros": 5,
+      "treinado": true,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "pilo": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "pont": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "refl": {
+      "atributo": "des",
+      "outros": 12,
+      "treinado": true,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "reli": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "sobr": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "vont": {
+      "atributo": "sab",
+      "outros": 2,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "_pc0": {
+      "atributo": "for",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     }
+    },
+    "modificadores": {
+     "atributos": {
+      "geral": [
+       ""
+      ],
+      "fisicos": [
+       ""
+      ],
+      "mentais": [
+       ""
+      ],
+      "for": [
+       ""
+      ],
+      "des": [
+       ""
+      ],
+      "con": [
+       ""
+      ],
+      "int": [
+       ""
+      ],
+      "sab": [
+       ""
+      ],
+      "car": [
+       ""
+      ]
+     },
+     "dano": {
+      "geral": [
+       ""
+      ],
+      "cac": [
+       ""
+      ],
+      "ad": [
+       ""
+      ],
+      "mag": [
+       ""
+      ],
+      "alq": [
+       ""
+      ]
+     },
+     "custoPM": 0,
+     "pericias": {
+      "geral": [
+       ""
+      ],
+      "semataque": [
+       ""
+      ],
+      "ataque": [
+       ""
+      ],
+      "resistencia": [
+       ""
+      ],
+      "atr": {
+       "for": [
+        ""
+       ],
+       "des": [
+        ""
+       ],
+       "con": [
+        ""
+       ],
+       "int": [
+        ""
+       ],
+       "sab": [
+        ""
+       ],
+       "car": [
+        ""
+       ]
+      }
+     },
+     "ataque": {
+      "geral": [],
+      "cac": [],
+      "ad": []
+     },
+     "cura": {
+      "geral": [],
+      "mag": [],
+      "alq": []
+     }
+    }
+   },
+   "prototypeToken": {
+    "flags": {},
+    "name": "Rataria Rubra",
+    "displayName": 0,
+    "width": 2,
+    "height": 2,
+    "lockRotation": false,
+    "rotation": 0,
+    "actorLink": false,
+    "disposition": -1,
+    "displayBars": 0,
+    "bar1": {
+     "attribute": "attributes.pv"
+    },
+    "bar2": {
+     "attribute": "attributes.pm"
+    },
+    "randomImg": false,
+    "alpha": 1,
+    "light": {
+     "dim": 0,
+     "bright": 0,
+     "angle": 360,
+     "color": null,
+     "alpha": 1,
+     "animation": {
+      "speed": 5,
+      "intensity": 5,
+      "type": null,
+      "reverse": false
+     },
+     "coloration": 1,
+     "attenuation": 0.5,
+     "luminosity": 0.5,
+     "saturation": 0,
+     "contrast": 0,
+     "shadows": 0,
+     "darkness": {
+      "min": 0,
+      "max": 1
+     },
+     "negative": false,
+     "priority": 0
+    },
+    "texture": {
+     "src": "systems/tormenta20/icons/ameacas/lobo-crocodilo.png",
+     "tint": "#ffffff",
+     "scaleX": 1.4,
+     "scaleY": 1.4,
+     "anchorX": 0.5,
+     "anchorY": 0.5,
+     "fit": "contain",
+     "alphaThreshold": 0.75
+    },
+    "sight": {
+     "angle": 360,
+     "enabled": true,
+     "range": 9,
+     "brightness": 1,
+     "visionMode": "basic",
+     "color": null,
+     "attenuation": 0.1,
+     "saturation": 0,
+     "contrast": 0
+    },
+    "detectionModes": {},
+    "appendNumber": false,
+    "prependAdjective": false,
+    "occludable": {
+     "radius": 0
+    },
+    "ring": {
+     "enabled": false,
+     "colors": {
+      "ring": null,
+      "background": null
+     },
+     "effects": 1,
+     "subject": {
+      "scale": 1,
+      "texture": null
+     }
+    },
+    "turnMarker": {
+     "mode": 1,
+     "animation": null,
+     "src": null,
+     "disposition": false
+    },
+    "movementAction": null,
+    "depth": 2
+   },
+   "folder": null
+  },
+  {
+   "_id": "WkDPvHtw4JwpEGEy",
+   "name": "Lefeu Veridak",
+   "type": "npc",
+   "img": "systems/tormenta20/icons/ameacas/lobo-crocodilo.png",
+   "items": [
+    {
+     "folder": null,
+     "name": "Lâmina",
+     "type": "arma",
+     "img": "icons/creatures/abilities/mouth-teeth-long-red.webp",
+     "system": {
+      "description": {
+       "value": "<section class=\"secret\">Mordida</section>",
+       "unidentified": ""
+      },
+      "equipado": 0,
+      "equipado2": {
+       "slot": 0,
+       "type": "hand"
+      },
+      "carregado": true,
+      "peso": 0,
+      "espacos": 0,
+      "qtd": 0,
+      "preco": 0,
+      "pv": {
+       "value": 0,
+       "max": 0
+      },
+      "rd": 0,
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "0",
+          "",
+          ""
+         ]
+        ],
+        "versatil": "",
+        "adaptavel": ""
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "2d6+13",
+          "corte",
+          ""
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ],
+        "versatil": "",
+        "adaptavel": ""
+       }
+      ],
+      "criticoM": 18,
+      "criticoX": 3,
+      "alcance": "",
+      "tipoUso": "sim",
+      "propriedades": {
+       "ada": false,
+       "agi": false,
+       "alo": false,
+       "arr": false,
+       "dst": false,
+       "dms": false,
+       "dup": false,
+       "lev": false,
+       "mun": false,
+       "ver": false,
+       "des": false,
+       "hib": false
+      },
+      "origin": "",
+      "tags": [],
+      "chatFlavor": "",
+      "ativacao": {
+       "custo": null,
+       "condicao": "",
+       "execucao": "",
+       "qtd": "",
+       "special": ""
+      },
+      "consume": {
+       "amount": null,
+       "mpMultiplier": false,
+       "type": "",
+       "target": ""
+      },
+      "chatGif": "",
+      "upgrades": {
+       "melhoria1": "",
+       "melhoria2": "",
+       "melhoria3": "",
+       "melhoria4": "",
+       "material": "",
+       "encanto1": "",
+       "encanto2": "",
+       "encanto3": ""
+      },
+      "proficiencia": "natural",
+      "proposito": "corpo-a-corpo",
+      "empunhadura": "leve",
+      "size": "normal",
+      "ataques": 0,
+      "rolltags": [],
+      "automationtags": [],
+      "enableAutoUpgrades": true
+     },
+     "effects": [],
+     "sort": 0,
+     "flags": {},
+     "_id": "2AXbcj8LLJaW6V5n"
+    },
+    {
+     "folder": null,
+     "name": "Garra",
+     "type": "arma",
+     "img": "icons/creatures/abilities/mouth-teeth-long-red.webp",
+     "system": {
+      "description": {
+       "value": "<section class=\"secret\">Mordida</section>",
+       "unidentified": ""
+      },
+      "equipado": 0,
+      "equipado2": {
+       "slot": 0,
+       "type": "hand"
+      },
+      "carregado": true,
+      "peso": 0,
+      "espacos": 0,
+      "qtd": 0,
+      "preco": 0,
+      "pv": {
+       "value": 0,
+       "max": 0
+      },
+      "rd": 0,
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "0",
+          "",
+          ""
+         ]
+        ],
+        "versatil": "",
+        "adaptavel": ""
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "1d6+13",
+          "corte",
+          ""
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ],
+        "versatil": "",
+        "adaptavel": ""
+       }
+      ],
+      "criticoM": 20,
+      "criticoX": 2,
+      "alcance": "",
+      "tipoUso": "sim",
+      "propriedades": {
+       "ada": false,
+       "agi": false,
+       "alo": false,
+       "arr": false,
+       "dst": false,
+       "dms": false,
+       "dup": false,
+       "lev": false,
+       "mun": false,
+       "ver": false,
+       "des": false,
+       "hib": false
+      },
+      "origin": "",
+      "tags": [],
+      "chatFlavor": "",
+      "ativacao": {
+       "custo": null,
+       "condicao": "",
+       "execucao": "",
+       "qtd": "",
+       "special": ""
+      },
+      "consume": {
+       "amount": null,
+       "mpMultiplier": false,
+       "type": "",
+       "target": ""
+      },
+      "chatGif": "",
+      "upgrades": {
+       "melhoria1": "",
+       "melhoria2": "",
+       "melhoria3": "",
+       "melhoria4": "",
+       "material": "",
+       "encanto1": "",
+       "encanto2": "",
+       "encanto3": ""
+      },
+      "proficiencia": "natural",
+      "proposito": "corpo-a-corpo",
+      "empunhadura": "leve",
+      "size": "normal",
+      "ataques": 0,
+      "rolltags": [],
+      "automationtags": [],
+      "enableAutoUpgrades": true
+     },
+     "effects": [],
+     "sort": 0,
+     "flags": {},
+     "_id": "vyBSuLgfTS1DprWh"
+    },
+    {
+     "folder": null,
+     "name": "Ataques",
+     "type": "poder",
+     "img": "icons/svg/aura.svg",
+     "system": {
+      "description": {
+       "value": "<p>Duas lâminas e duas garras.</p>",
+       "unidentified": ""
+      },
+      "source": "Dragão Brasil 234, p. 59",
+      "ativacao": {
+       "execucao": "",
+       "custo": 0,
+       "qtd": "",
+       "condicao": "",
+       "special": ""
+      },
+      "duracao": {
+       "value": 0,
+       "units": "inst",
+       "special": ""
+      },
+      "range": {
+       "value": null,
+       "units": ""
+      },
+      "efeito": "",
+      "alcance": "none",
+      "area": "",
+      "resistencia": {
+       "pericia": "",
+       "atributo": "",
+       "bonus": 0,
+       "txt": ""
+      },
+      "rolls": [],
+      "tipo": "ability",
+      "subtipo": "",
+      "origin": "",
+      "tags": [],
+      "chatFlavor": "",
+      "chatGif": "",
+      "rolltags": [],
+      "automationtags": []
+     },
+     "effects": [],
+     "sort": 200000,
+     "flags": {},
+     "_id": "2DFptr1xuffJmlrF"
+    },
+    {
+     "folder": null,
+     "name": "Agarrar Aprimorado",
+     "type": "poder",
+     "img": "icons/svg/aura.svg",
+     "system": {
+      "description": {
+       "value": "<p>Garra (+31).</p>",
+       "unidentified": ""
+      },
+      "source": "Dragão Brasil 234, p. 59",
+      "ativacao": {
+       "execucao": "free",
+       "custo": 0,
+       "qtd": "",
+       "condicao": "",
+       "special": ""
+      },
+      "duracao": {
+       "value": 0,
+       "units": "inst",
+       "special": ""
+      },
+      "range": {
+       "value": null,
+       "units": ""
+      },
+      "efeito": "",
+      "alcance": "none",
+      "area": "",
+      "resistencia": {
+       "pericia": "",
+       "atributo": "",
+       "bonus": 0,
+       "txt": ""
+      },
+      "rolls": [],
+      "tipo": "ability",
+      "subtipo": "",
+      "origin": "",
+      "tags": [],
+      "chatFlavor": "",
+      "chatGif": "",
+      "rolltags": [],
+      "automationtags": []
+     },
+     "effects": [],
+     "sort": 200000,
+     "flags": {},
+     "_id": "M9cxtgiIevAUytoK"
+    },
+    {
+     "folder": null,
+     "name": "Insanidade da Tormenta",
+     "type": "poder",
+     "img": "icons/svg/aura.svg",
+     "system": {
+      "description": {
+       "value": "<p>2d6 PM (Von CD 26 evita).</p>",
+       "unidentified": ""
+      },
+      "source": "Dragão Brasil 234, p. 59",
+      "ativacao": {
+       "execucao": "",
+       "custo": 0,
+       "qtd": "",
+       "condicao": "",
+       "special": ""
+      },
+      "duracao": {
+       "value": 0,
+       "units": "inst",
+       "special": ""
+      },
+      "range": {
+       "value": null,
+       "units": ""
+      },
+      "efeito": "",
+      "alcance": "none",
+      "area": "",
+      "resistencia": {
+       "pericia": "",
+       "atributo": "",
+       "bonus": 0,
+       "txt": ""
+      },
+      "rolls": [],
+      "tipo": "ability",
+      "subtipo": "",
+      "origin": "",
+      "tags": [],
+      "chatFlavor": "",
+      "chatGif": "",
+      "rolltags": [],
+      "automationtags": []
+     },
+     "effects": [],
+     "sort": 200000,
+     "flags": {},
+     "_id": "oUKvRNn2Ong5NqVP"
+    },
+    {
+     "folder": null,
+     "name": "Relâmpago Rubro",
+     "type": "poder",
+     "img": "icons/svg/aura.svg",
+     "system": {
+      "description": {
+       "value": "<p>Investida com os quatro ataques no mesmo alvo e segue se movendo.</p>",
+       "unidentified": ""
+      },
+      "source": "Dragão Brasil 234, p. 59",
+      "ativacao": {
+       "execucao": "full",
+       "custo": 0,
+       "qtd": "",
+       "condicao": "",
+       "special": ""
+      },
+      "duracao": {
+       "value": 0,
+       "units": "inst",
+       "special": ""
+      },
+      "range": {
+       "value": null,
+       "units": ""
+      },
+      "efeito": "",
+      "alcance": "none",
+      "area": "",
+      "resistencia": {
+       "pericia": "",
+       "atributo": "",
+       "bonus": 0,
+       "txt": ""
+      },
+      "rolls": [],
+      "tipo": "ability",
+      "subtipo": "",
+      "origin": "",
+      "tags": [],
+      "chatFlavor": "",
+      "chatGif": "",
+      "rolltags": [],
+      "automationtags": []
+     },
+     "effects": [],
+     "sort": 200000,
+     "flags": {},
+     "_id": "NSLnJjt0lcpPDf6d"
+    }
+   ],
+   "effects": [],
+   "sort": 100001,
+   "flags": {},
+   "system": {
+    "atributos": {
+     "for": {
+      "value": 0,
+      "bonus": 0,
+      "base": 6,
+      "racial": 0
+     },
+     "des": {
+      "value": 0,
+      "bonus": 0,
+      "base": 4,
+      "racial": 0
+     },
+     "con": {
+      "value": 0,
+      "bonus": 0,
+      "base": 3,
+      "racial": 0
+     },
+     "int": {
+      "value": 0,
+      "bonus": 0,
+      "base": -1,
+      "racial": 0
+     },
+     "sab": {
+      "value": 0,
+      "bonus": 0,
+      "base": 2,
+      "racial": 0
+     },
+     "car": {
+      "value": 0,
+      "bonus": 0,
+      "base": -3,
+      "racial": 0
+     }
+    },
+    "attributes": {
+     "cd": 10,
+     "pv": {
+      "value": 64,
+      "min": -500,
+      "max": 64,
+      "temp": 0
+     },
+     "pm": {
+      "value": 0,
+      "min": 0,
+      "max": 0,
+      "temp": 0
+     },
+     "movement": {
+      "burrow": {
+       "base": 0,
+       "bonus": []
+      },
+      "climb": {
+       "base": 0,
+       "bonus": []
+      },
+      "fly": {
+       "base": 36,
+       "bonus": []
+      },
+      "swim": {
+       "base": 0,
+       "bonus": []
+      },
+      "walk": {
+       "base": 9,
+       "bonus": []
+      },
+      "unit": "m",
+      "hover": false,
+      "tags": []
+     },
+     "defesa": {
+      "base": 34,
+      "value": 0,
+      "outros": 0,
+      "atributo": "des",
+      "pda": 0,
+      "bonus": [],
+      "condi": 0
+     },
+     "sentidos": {
+      "value": [
+       "escuro"
+      ],
+      "custom": ""
+     },
+     "conjuracao": "int",
+     "nivel": {
+      "value": 8,
+      "xp": {
+       "value": 0,
+       "pct": 0,
+       "proximo": 0
+      }
+     },
+     "nd": "8",
+     "carga": {
+      "value": 0,
+      "base": 10,
+      "bonus": [],
+      "max": 0,
+      "pct": 0,
+      "encumbered": false,
+      "atributo": "for",
+      "limit": 0
+     },
+     "treino": 0
+    },
+    "detalhes": {
+     "biography": {
+      "value": "<p>Dragão Brasil 234, p. 59.</p>",
+      "public": ""
+     },
+     "raca": "",
+     "tipo": "mon",
+     "divindade": "",
+     "equipamento": "",
+     "resistencias": "",
+     "tesouro": "Nenhum.",
+     "role": "solo",
+     "origem": "",
+     "ataquescac": "Lâmina +29 (2d6+13), Garra +29 (1d6+13)",
+     "movimento": "",
+     "ataquesad": ""
+    },
+    "tracos": {
+     "tamanho": "gra",
+     "resistencias": {
+      "perda": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "acido": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "corte": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "eletricidade": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "essencia": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "fogo": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "frio": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "impacto": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "luz": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "psiquico": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "perfuracao": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "trevas": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "dano": {
+       "value": 5,
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "base": 5,
+       "bonus": [],
+       "excecao": 0,
+       "danoPorDado": false
+      }
+     },
+     "ic": {
+      "value": [],
+      "custom": ""
+     },
+     "idiomas": {
+      "value": [
+       "comum"
+      ]
+     },
+     "profArmaduras": {
+      "value": []
+     },
+     "profArmas": {
+      "value": []
+     }
+    },
+    "dinheiro": {
+     "tl": 0,
+     "to": 0,
+     "tp": 0,
+     "tc": 0
+    },
+    "resources": {
+     "primary": {
+      "value": 0,
+      "max": 0,
+      "label": "Recurso 1"
+     },
+     "secondary": {
+      "value": 0,
+      "max": 0,
+      "label": "Recurso 2"
+     },
+     "tertiary": {
+      "value": 0,
+      "max": 0,
+      "label": "Recurso 3"
+     },
+     "deathsave": {
+      "value": 0,
+      "max": 3,
+      "label": "Falha na Morte"
+     },
+     "shadow": {
+      "value": 0,
+      "max": 5,
+      "label": "Pontos de Sombra"
+     },
+     "catarse": {
+      "value": 0,
+      "max": 3,
+      "label": "Catarse"
+     }
+    },
+    "pericias": {
+     "acro": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "ades": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "atle": {
+      "atributo": "for",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "atua": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "cava": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "conh": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "cura": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "dipl": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "enga": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "fort": {
+      "atributo": "con",
+      "outros": 2,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "furt": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "guer": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "inic": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": true,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "inti": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "intu": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "label": "",
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false
+     },
+     "inve": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "joga": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "ladi": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "luta": {
+      "atributo": "for",
+      "outros": 15,
+      "treinado": true,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "mist": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "nobr": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "ofi0": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "perc": {
+      "atributo": "sab",
+      "outros": 5,
+      "treinado": true,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "pilo": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "pont": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "refl": {
+      "atributo": "des",
+      "outros": 10,
+      "treinado": true,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "reli": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "sobr": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "vont": {
+      "atributo": "sab",
+      "outros": 5,
+      "treinado": true,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "_pc0": {
+      "atributo": "for",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     }
+    },
+    "modificadores": {
+     "atributos": {
+      "geral": [
+       ""
+      ],
+      "fisicos": [
+       ""
+      ],
+      "mentais": [
+       ""
+      ],
+      "for": [
+       ""
+      ],
+      "des": [
+       ""
+      ],
+      "con": [
+       ""
+      ],
+      "int": [
+       ""
+      ],
+      "sab": [
+       ""
+      ],
+      "car": [
+       ""
+      ]
+     },
+     "dano": {
+      "geral": [
+       ""
+      ],
+      "cac": [
+       ""
+      ],
+      "ad": [
+       ""
+      ],
+      "mag": [
+       ""
+      ],
+      "alq": [
+       ""
+      ]
+     },
+     "custoPM": 0,
+     "pericias": {
+      "geral": [
+       ""
+      ],
+      "semataque": [
+       ""
+      ],
+      "ataque": [
+       ""
+      ],
+      "resistencia": [
+       ""
+      ],
+      "atr": {
+       "for": [
+        ""
+       ],
+       "des": [
+        ""
+       ],
+       "con": [
+        ""
+       ],
+       "int": [
+        ""
+       ],
+       "sab": [
+        ""
+       ],
+       "car": [
+        ""
+       ]
+      }
+     },
+     "ataque": {
+      "geral": [],
+      "cac": [],
+      "ad": []
+     },
+     "cura": {
+      "geral": [],
+      "mag": [],
+      "alq": []
+     }
+    }
+   },
+   "prototypeToken": {
+    "flags": {},
+    "name": "Lefeu Veridak",
+    "displayName": 0,
+    "width": 2,
+    "height": 2,
+    "lockRotation": false,
+    "rotation": 0,
+    "actorLink": false,
+    "disposition": -1,
+    "displayBars": 0,
+    "bar1": {
+     "attribute": "attributes.pv"
+    },
+    "bar2": {
+     "attribute": "attributes.pm"
+    },
+    "randomImg": false,
+    "alpha": 1,
+    "light": {
+     "dim": 0,
+     "bright": 0,
+     "angle": 360,
+     "color": null,
+     "alpha": 1,
+     "animation": {
+      "speed": 5,
+      "intensity": 5,
+      "type": null,
+      "reverse": false
+     },
+     "coloration": 1,
+     "attenuation": 0.5,
+     "luminosity": 0.5,
+     "saturation": 0,
+     "contrast": 0,
+     "shadows": 0,
+     "darkness": {
+      "min": 0,
+      "max": 1
+     },
+     "negative": false,
+     "priority": 0
+    },
+    "texture": {
+     "src": "systems/tormenta20/icons/ameacas/lobo-crocodilo.png",
+     "tint": "#ffffff",
+     "scaleX": 1.4,
+     "scaleY": 1.4,
+     "anchorX": 0.5,
+     "anchorY": 0.5,
+     "fit": "contain",
+     "alphaThreshold": 0.75
+    },
+    "sight": {
+     "angle": 360,
+     "enabled": true,
+     "range": 9,
+     "brightness": 1,
+     "visionMode": "basic",
+     "color": null,
+     "attenuation": 0.1,
+     "saturation": 0,
+     "contrast": 0
+    },
+    "detectionModes": {},
+    "appendNumber": false,
+    "prependAdjective": false,
+    "occludable": {
+     "radius": 0
+    },
+    "ring": {
+     "enabled": false,
+     "colors": {
+      "ring": null,
+      "background": null
+     },
+     "effects": 1,
+     "subject": {
+      "scale": 1,
+      "texture": null
+     }
+    },
+    "turnMarker": {
+     "mode": 1,
+     "animation": null,
+     "src": null,
+     "disposition": false
+    },
+    "movementAction": null,
+    "depth": 2
+   },
+   "folder": null
+  },
+  {
+   "_id": "IdOzpMLG4WhajzdY",
+   "name": "Decúria Ensandecida",
+   "type": "npc",
+   "img": "systems/tormenta20/icons/ameacas/lobo-crocodilo.png",
+   "items": [
+    {
+     "folder": null,
+     "name": "Espada curta",
+     "type": "arma",
+     "img": "icons/creatures/abilities/mouth-teeth-long-red.webp",
+     "system": {
+      "description": {
+       "value": "<section class=\"secret\">Mordida</section>",
+       "unidentified": ""
+      },
+      "equipado": 0,
+      "equipado2": {
+       "slot": 0,
+       "type": "hand"
+      },
+      "carregado": true,
+      "peso": 0,
+      "espacos": 0,
+      "qtd": 0,
+      "preco": 0,
+      "pv": {
+       "value": 0,
+       "max": 0
+      },
+      "rd": 0,
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "0",
+          "",
+          ""
+         ]
+        ],
+        "versatil": "",
+        "adaptavel": ""
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "1d8+16",
+          "perfuracao",
+          ""
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ],
+        "versatil": "",
+        "adaptavel": ""
+       }
+      ],
+      "criticoM": 19,
+      "criticoX": 2,
+      "alcance": "",
+      "tipoUso": "sim",
+      "propriedades": {
+       "ada": false,
+       "agi": false,
+       "alo": false,
+       "arr": false,
+       "dst": false,
+       "dms": false,
+       "dup": false,
+       "lev": false,
+       "mun": false,
+       "ver": false,
+       "des": false,
+       "hib": false
+      },
+      "origin": "",
+      "tags": [],
+      "chatFlavor": "",
+      "ativacao": {
+       "custo": null,
+       "condicao": "",
+       "execucao": "",
+       "qtd": "",
+       "special": ""
+      },
+      "consume": {
+       "amount": null,
+       "mpMultiplier": false,
+       "type": "",
+       "target": ""
+      },
+      "chatGif": "",
+      "upgrades": {
+       "melhoria1": "",
+       "melhoria2": "",
+       "melhoria3": "",
+       "melhoria4": "",
+       "material": "",
+       "encanto1": "",
+       "encanto2": "",
+       "encanto3": ""
+      },
+      "proficiencia": "natural",
+      "proposito": "corpo-a-corpo",
+      "empunhadura": "leve",
+      "size": "normal",
+      "ataques": 0,
+      "rolltags": [],
+      "automationtags": [],
+      "enableAutoUpgrades": true
+     },
+     "effects": [],
+     "sort": 0,
+     "flags": {},
+     "_id": "DurvemcozEy7OJB9"
+    },
+    {
+     "folder": null,
+     "name": "Chifres",
+     "type": "arma",
+     "img": "icons/creatures/abilities/mouth-teeth-long-red.webp",
+     "system": {
+      "description": {
+       "value": "<section class=\"secret\">Mordida</section>",
+       "unidentified": ""
+      },
+      "equipado": 0,
+      "equipado2": {
+       "slot": 0,
+       "type": "hand"
+      },
+      "carregado": true,
+      "peso": 0,
+      "espacos": 0,
+      "qtd": 0,
+      "preco": 0,
+      "pv": {
+       "value": 0,
+       "max": 0
+      },
+      "rd": 0,
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "0",
+          "",
+          ""
+         ]
+        ],
+        "versatil": "",
+        "adaptavel": ""
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "1d6+14",
+          "perfuracao",
+          ""
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ],
+        "versatil": "",
+        "adaptavel": ""
+       }
+      ],
+      "criticoM": 20,
+      "criticoX": 2,
+      "alcance": "",
+      "tipoUso": "sim",
+      "propriedades": {
+       "ada": false,
+       "agi": false,
+       "alo": false,
+       "arr": false,
+       "dst": false,
+       "dms": false,
+       "dup": false,
+       "lev": false,
+       "mun": false,
+       "ver": false,
+       "des": false,
+       "hib": false
+      },
+      "origin": "",
+      "tags": [],
+      "chatFlavor": "",
+      "ativacao": {
+       "custo": null,
+       "condicao": "",
+       "execucao": "",
+       "qtd": "",
+       "special": ""
+      },
+      "consume": {
+       "amount": null,
+       "mpMultiplier": false,
+       "type": "",
+       "target": ""
+      },
+      "chatGif": "",
+      "upgrades": {
+       "melhoria1": "",
+       "melhoria2": "",
+       "melhoria3": "",
+       "melhoria4": "",
+       "material": "",
+       "encanto1": "",
+       "encanto2": "",
+       "encanto3": ""
+      },
+      "proficiencia": "natural",
+      "proposito": "corpo-a-corpo",
+      "empunhadura": "leve",
+      "size": "normal",
+      "ataques": 0,
+      "rolltags": [],
+      "automationtags": [],
+      "enableAutoUpgrades": true
+     },
+     "effects": [],
+     "sort": 0,
+     "flags": {},
+     "_id": "C6onqCqwZaqtAKCX"
+    },
+    {
+     "folder": null,
+     "name": "Ataques",
+     "type": "poder",
+     "img": "icons/svg/aura.svg",
+     "system": {
+      "description": {
+       "value": "<p>Duas espadas curtas e chifres. Imune a medo; +5 contra magia.</p>",
+       "unidentified": ""
+      },
+      "source": "Dragão Brasil 234, p. 60",
+      "ativacao": {
+       "execucao": "",
+       "custo": 0,
+       "qtd": "",
+       "condicao": "",
+       "special": ""
+      },
+      "duracao": {
+       "value": 0,
+       "units": "inst",
+       "special": ""
+      },
+      "range": {
+       "value": null,
+       "units": ""
+      },
+      "efeito": "",
+      "alcance": "none",
+      "area": "",
+      "resistencia": {
+       "pericia": "",
+       "atributo": "",
+       "bonus": 0,
+       "txt": ""
+      },
+      "rolls": [],
+      "tipo": "ability",
+      "subtipo": "",
+      "origin": "",
+      "tags": [],
+      "chatFlavor": "",
+      "chatGif": "",
+      "rolltags": [],
+      "automationtags": []
+     },
+     "effects": [],
+     "sort": 200000,
+     "flags": {},
+     "_id": "5OMtpxOUwGwSIuew"
+    },
+    {
+     "folder": null,
+     "name": "Desapego à Vida",
+     "type": "poder",
+     "img": "icons/svg/aura.svg",
+     "system": {
+      "description": {
+       "value": "<p>Não cai a 0 PV; só morre a −55.</p>",
+       "unidentified": ""
+      },
+      "source": "Dragão Brasil 234, p. 60",
+      "ativacao": {
+       "execucao": "",
+       "custo": 0,
+       "qtd": "",
+       "condicao": "",
+       "special": ""
+      },
+      "duracao": {
+       "value": 0,
+       "units": "inst",
+       "special": ""
+      },
+      "range": {
+       "value": null,
+       "units": ""
+      },
+      "efeito": "",
+      "alcance": "none",
+      "area": "",
+      "resistencia": {
+       "pericia": "",
+       "atributo": "",
+       "bonus": 0,
+       "txt": ""
+      },
+      "rolls": [],
+      "tipo": "ability",
+      "subtipo": "",
+      "origin": "",
+      "tags": [],
+      "chatFlavor": "",
+      "chatGif": "",
+      "rolltags": [],
+      "automationtags": []
+     },
+     "effects": [],
+     "sort": 200000,
+     "flags": {},
+     "_id": "PutT2IRr7cley0U9"
+    },
+    {
+     "folder": null,
+     "name": "Olhar Desesperador",
+     "type": "poder",
+     "img": "icons/svg/aura.svg",
+     "system": {
+      "description": {
+       "value": "<p>1/rodada, alcance curto: apavorado 1 rodada e depois abalado (Von CD 30).</p>",
+       "unidentified": ""
+      },
+      "source": "Dragão Brasil 234, p. 60",
+      "ativacao": {
+       "execucao": "free",
+       "custo": 0,
+       "qtd": "",
+       "condicao": "",
+       "special": ""
+      },
+      "duracao": {
+       "value": 0,
+       "units": "inst",
+       "special": ""
+      },
+      "range": {
+       "value": null,
+       "units": ""
+      },
+      "efeito": "",
+      "alcance": "none",
+      "area": "",
+      "resistencia": {
+       "pericia": "",
+       "atributo": "",
+       "bonus": 0,
+       "txt": ""
+      },
+      "rolls": [],
+      "tipo": "ability",
+      "subtipo": "",
+      "origin": "",
+      "tags": [],
+      "chatFlavor": "",
+      "chatGif": "",
+      "rolltags": [],
+      "automationtags": []
+     },
+     "effects": [],
+     "sort": 200000,
+     "flags": {},
+     "_id": "sIy1rKg6GOO46i8j"
+    },
+    {
+     "folder": null,
+     "name": "Retribuição Ensandecida",
+     "type": "poder",
+     "img": "icons/svg/aura.svg",
+     "system": {
+      "description": {
+       "value": "<p>1/rodada, agride quem o feriu.</p>",
+       "unidentified": ""
+      },
+      "source": "Dragão Brasil 234, p. 60",
+      "ativacao": {
+       "execucao": "reaction",
+       "custo": 0,
+       "qtd": "",
+       "condicao": "",
+       "special": ""
+      },
+      "duracao": {
+       "value": 0,
+       "units": "inst",
+       "special": ""
+      },
+      "range": {
+       "value": null,
+       "units": ""
+      },
+      "efeito": "",
+      "alcance": "none",
+      "area": "",
+      "resistencia": {
+       "pericia": "",
+       "atributo": "",
+       "bonus": 0,
+       "txt": ""
+      },
+      "rolls": [],
+      "tipo": "ability",
+      "subtipo": "",
+      "origin": "",
+      "tags": [],
+      "chatFlavor": "",
+      "chatGif": "",
+      "rolltags": [],
+      "automationtags": []
+     },
+     "effects": [],
+     "sort": 200000,
+     "flags": {},
+     "_id": "kx2tefi6qMvVsJ3S"
+    }
+   ],
+   "effects": [],
+   "sort": 100001,
+   "flags": {},
+   "system": {
+    "atributos": {
+     "for": {
+      "value": 0,
+      "bonus": 0,
+      "base": 7,
+      "racial": 0
+     },
+     "des": {
+      "value": 0,
+      "bonus": 0,
+      "base": 2,
+      "racial": 0
+     },
+     "con": {
+      "value": 0,
+      "bonus": 0,
+      "base": 6,
+      "racial": 0
+     },
+     "int": {
+      "value": 0,
+      "bonus": 0,
+      "base": -1,
+      "racial": 0
+     },
+     "sab": {
+      "value": 0,
+      "bonus": 0,
+      "base": -1,
+      "racial": 0
+     },
+     "car": {
+      "value": 0,
+      "bonus": 0,
+      "base": -3,
+      "racial": 0
+     }
+    },
+    "attributes": {
+     "cd": 10,
+     "pv": {
+      "value": 110,
+      "min": -500,
+      "max": 110,
+      "temp": 0
+     },
+     "pm": {
+      "value": 0,
+      "min": 0,
+      "max": 0,
+      "temp": 0
+     },
+     "movement": {
+      "burrow": {
+       "base": 0,
+       "bonus": []
+      },
+      "climb": {
+       "base": 0,
+       "bonus": []
+      },
+      "fly": {
+       "base": 0,
+       "bonus": []
+      },
+      "swim": {
+       "base": 0,
+       "bonus": []
+      },
+      "walk": {
+       "base": 6,
+       "bonus": []
+      },
+      "unit": "m",
+      "hover": false,
+      "tags": []
+     },
+     "defesa": {
+      "base": 33,
+      "value": 0,
+      "outros": 0,
+      "atributo": "des",
+      "pda": 0,
+      "bonus": [],
+      "condi": 0
+     },
+     "sentidos": {
+      "value": [
+       "faro"
+      ],
+      "custom": ""
+     },
+     "conjuracao": "int",
+     "nivel": {
+      "value": 10,
+      "xp": {
+       "value": 0,
+       "pct": 0,
+       "proximo": 0
+      }
+     },
+     "nd": "10",
+     "carga": {
+      "value": 0,
+      "base": 10,
+      "bonus": [],
+      "max": 0,
+      "pct": 0,
+      "encumbered": false,
+      "atributo": "for",
+      "limit": 0
+     },
+     "treino": 0
+    },
+    "detalhes": {
+     "biography": {
+      "value": "<p>Dragão Brasil 234, p. 60.</p>",
+      "public": ""
+     },
+     "raca": "",
+     "tipo": "hum",
+     "divindade": "",
+     "equipamento": "",
+     "resistencias": "",
+     "tesouro": "Metade.",
+     "role": "solo",
+     "origem": "",
+     "ataquescac": "Espada curta +32 (1d8+16), Chifres +32 (1d6+14)",
+     "movimento": "",
+     "ataquesad": ""
+    },
+    "tracos": {
+     "tamanho": "gra",
+     "resistencias": {
+      "perda": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "acido": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "corte": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "eletricidade": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "essencia": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "fogo": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "frio": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "impacto": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "luz": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "psiquico": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "perfuracao": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "trevas": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "dano": {
+       "value": 0,
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "base": 0,
+       "bonus": [],
+       "excecao": 0,
+       "danoPorDado": false
+      }
+     },
+     "ic": {
+      "value": [],
+      "custom": ""
+     },
+     "idiomas": {
+      "value": [
+       "comum"
+      ]
+     },
+     "profArmaduras": {
+      "value": []
+     },
+     "profArmas": {
+      "value": []
+     }
+    },
+    "dinheiro": {
+     "tl": 0,
+     "to": 0,
+     "tp": 0,
+     "tc": 0
+    },
+    "resources": {
+     "primary": {
+      "value": 0,
+      "max": 0,
+      "label": "Recurso 1"
+     },
+     "secondary": {
+      "value": 0,
+      "max": 0,
+      "label": "Recurso 2"
+     },
+     "tertiary": {
+      "value": 0,
+      "max": 0,
+      "label": "Recurso 3"
+     },
+     "deathsave": {
+      "value": 0,
+      "max": 3,
+      "label": "Falha na Morte"
+     },
+     "shadow": {
+      "value": 0,
+      "max": 5,
+      "label": "Pontos de Sombra"
+     },
+     "catarse": {
+      "value": 0,
+      "max": 3,
+      "label": "Catarse"
+     }
+    },
+    "pericias": {
+     "acro": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "ades": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "atle": {
+      "atributo": "for",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "atua": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "cava": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "conh": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "cura": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "dipl": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "enga": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "fort": {
+      "atributo": "con",
+      "outros": 7,
+      "treinado": true,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "furt": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "guer": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "inic": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": true,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "inti": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "intu": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "label": "",
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false
+     },
+     "inve": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "joga": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "ladi": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "luta": {
+      "atributo": "for",
+      "outros": 16,
+      "treinado": true,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "mist": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "nobr": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "ofi0": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "perc": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": true,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "pilo": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "pont": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "refl": {
+      "atributo": "des",
+      "outros": 5,
+      "treinado": true,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "reli": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "sobr": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "vont": {
+      "atributo": "sab",
+      "outros": 1,
+      "treinado": true,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "_pc0": {
+      "atributo": "for",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     }
+    },
+    "modificadores": {
+     "atributos": {
+      "geral": [
+       ""
+      ],
+      "fisicos": [
+       ""
+      ],
+      "mentais": [
+       ""
+      ],
+      "for": [
+       ""
+      ],
+      "des": [
+       ""
+      ],
+      "con": [
+       ""
+      ],
+      "int": [
+       ""
+      ],
+      "sab": [
+       ""
+      ],
+      "car": [
+       ""
+      ]
+     },
+     "dano": {
+      "geral": [
+       ""
+      ],
+      "cac": [
+       ""
+      ],
+      "ad": [
+       ""
+      ],
+      "mag": [
+       ""
+      ],
+      "alq": [
+       ""
+      ]
+     },
+     "custoPM": 0,
+     "pericias": {
+      "geral": [
+       ""
+      ],
+      "semataque": [
+       ""
+      ],
+      "ataque": [
+       ""
+      ],
+      "resistencia": [
+       ""
+      ],
+      "atr": {
+       "for": [
+        ""
+       ],
+       "des": [
+        ""
+       ],
+       "con": [
+        ""
+       ],
+       "int": [
+        ""
+       ],
+       "sab": [
+        ""
+       ],
+       "car": [
+        ""
+       ]
+      }
+     },
+     "ataque": {
+      "geral": [],
+      "cac": [],
+      "ad": []
+     },
+     "cura": {
+      "geral": [],
+      "mag": [],
+      "alq": []
+     }
+    }
+   },
+   "prototypeToken": {
+    "flags": {},
+    "name": "Decúria Ensandecida",
+    "displayName": 0,
+    "width": 2,
+    "height": 2,
+    "lockRotation": false,
+    "rotation": 0,
+    "actorLink": false,
+    "disposition": -1,
+    "displayBars": 0,
+    "bar1": {
+     "attribute": "attributes.pv"
+    },
+    "bar2": {
+     "attribute": "attributes.pm"
+    },
+    "randomImg": false,
+    "alpha": 1,
+    "light": {
+     "dim": 0,
+     "bright": 0,
+     "angle": 360,
+     "color": null,
+     "alpha": 1,
+     "animation": {
+      "speed": 5,
+      "intensity": 5,
+      "type": null,
+      "reverse": false
+     },
+     "coloration": 1,
+     "attenuation": 0.5,
+     "luminosity": 0.5,
+     "saturation": 0,
+     "contrast": 0,
+     "shadows": 0,
+     "darkness": {
+      "min": 0,
+      "max": 1
+     },
+     "negative": false,
+     "priority": 0
+    },
+    "texture": {
+     "src": "systems/tormenta20/icons/ameacas/lobo-crocodilo.png",
+     "tint": "#ffffff",
+     "scaleX": 1.4,
+     "scaleY": 1.4,
+     "anchorX": 0.5,
+     "anchorY": 0.5,
+     "fit": "contain",
+     "alphaThreshold": 0.75
+    },
+    "sight": {
+     "angle": 360,
+     "enabled": true,
+     "range": 9,
+     "brightness": 1,
+     "visionMode": "basic",
+     "color": null,
+     "attenuation": 0.1,
+     "saturation": 0,
+     "contrast": 0
+    },
+    "detectionModes": {},
+    "appendNumber": false,
+    "prependAdjective": false,
+    "occludable": {
+     "radius": 0
+    },
+    "ring": {
+     "enabled": false,
+     "colors": {
+      "ring": null,
+      "background": null
+     },
+     "effects": 1,
+     "subject": {
+      "scale": 1,
+      "texture": null
+     }
+    },
+    "turnMarker": {
+     "mode": 1,
+     "animation": null,
+     "src": null,
+     "disposition": false
+    },
+    "movementAction": null,
+    "depth": 2
+   },
+   "folder": null
+  }
+ ],
  "journal": [
   {
    "_id": "mrbXqexsnNtzuPS6",

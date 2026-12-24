@@ -1,0 +1,52 @@
+{
+ "_id": "52gIDgEn87wGZMEn",
+ "name": "Dádiva 35: A Cidade Normal dos Humanos",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [],
+ "folder": "bnCdDsftvkNPVNqo",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>Sítio sagrado 35 de Nimb (número do mapa).</p><p>1d10: Armeiro, Artesão, Alquimista, Cozinheiro ou Alfaiate (2 números cada). Treinado e +5 (se já for, +10).</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 234, p. 35",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "geral",
+  "subtipo": "Peregrinação",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!52gIDgEn87wGZMEn"
+}

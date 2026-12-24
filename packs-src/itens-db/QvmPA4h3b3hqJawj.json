@@ -1,0 +1,52 @@
+{
+ "_id": "QvmPA4h3b3hqJawj",
+ "name": "Dádiva 46: Templo das Trevas Eternas",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [],
+ "folder": "KtNETrvoQt4uevvR",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>Sítio sagrado 46 de Tenebra (número do mapa).</p><p>Visão no escuro (se já tiver, Visão nas Trevas; se já tiver este, +2 em Percepção e Vontade). Dura um mês ou uma aventura, o que acabar primeiro.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 234, p. 40",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "geral",
+  "subtipo": "Peregrinação",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!QvmPA4h3b3hqJawj"
+}

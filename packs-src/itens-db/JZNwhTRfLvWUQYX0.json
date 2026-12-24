@@ -1,0 +1,52 @@
+{
+ "_id": "JZNwhTRfLvWUQYX0",
+ "name": "Peregrinações (Regras)",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [],
+ "folder": "qrv7F8jOEaxCFeaw",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p><strong>Tipos:</strong> visita a um sítio sagrado (termina com ritual de comunhão) ou jornada espiritual (percorrer um trajeto sem interrupção). A pé ou montaria terrestre ou aquática, conforme o deus; nunca voo ou teleporte.</p><p><strong>Resolução:</strong> aventura normal ou busca (Tormenta20, p. 278) com três testes: perícia do jogador, do mestre e aleatória. 0 sucessos: falha com castigo; 1: falha; 2: uma recompensa; 3: duas.</p><p><strong>Comunhão:</strong> um dia (purificação, consagração, comunhão, retribuição, retiro). Teste estendido de Religião, CD 5 + 5 por patamar, 3 sucessos; +2 se foi a pé, −2 se foi montado. Fundamentalistas, Celebrar Ritual, Autoridade Eclesiástica, Missa ou Comunhão com a Natureza passam automaticamente.</p><p><strong>Recompensas:</strong> favor, informação ou tesouro; salvaguarda divina (usa Sortudo sem PM uma vez); pagamento de promessa; perdão; amigo de fé (parceiro por 1 ano, 3 meses ou 1 mês conforme o patamar). Cada sítio dá ainda uma dádiva, que não se repete no personagem. Clérigos, druidas e frades ganham uma recompensa extra.</p><p><strong>Grupo:</strong> quem lidera a excursão tem +1 nos testes da busca. No início, role o Dado do Panteão: o próprio deus traz ajuda; um deus rival traz sabotagem.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 234, p. 16",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "geral",
+  "subtipo": "Peregrinação",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!JZNwhTRfLvWUQYX0"
+}

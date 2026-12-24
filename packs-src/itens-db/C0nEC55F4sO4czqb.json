@@ -1,0 +1,52 @@
+{
+ "_id": "C0nEC55F4sO4czqb",
+ "name": "Dádiva 15: A Humilhação do Bufão",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [],
+ "folder": "PdsnUZUIyjk04h7R",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>Sítio sagrado 15 de Hyninn (número do mapa).</p><p>O avatar de Hyninn o desafia em Jogatina (teste estendido, 3 sucessos). Perder sem trapacear quebra as Obrigações; trapacear e perder dá +2 em Enganação; vencer dá o Baralho do Caos. Para trapacear, teste oposto contra a Intuição do avatar (+5 na próxima Jogatina). Dura um mês ou uma aventura, o que acabar primeiro.</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 234, p. 28",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "geral",
+  "subtipo": "Peregrinação",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!C0nEC55F4sO4czqb"
+}

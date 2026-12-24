@@ -17,7 +17,7 @@ Pasta **Dragão Brasil** nos compêndios: Materiais (por edição), Criaturas, G
 | 231 | classe variante Miragem (Oficial), raça Sahiri, origens, poderes e criaturas | sim | — |
 | 232 | licantropia, Andarilho do Ocaso e criaturas | sim | — |
 | 233 | Místico (Oficial), qareen ubaneri, origens, zipana, magia, 3 distinções e criaturas | sim | — |
-| 234 | pendente | sim | Peregrinações |
+| 234 | peregrinações (60 sítios sagrados), itens e criaturas | sim | Peregrinações |
 
 O Supremo Tribunal Regreiro (STR) e a narrativa das aventuras não entram.
 
@@ -39,10 +39,10 @@ Depois ative o módulo no mundo. Requer Foundry v14 e Tormenta20 1.6.7 ou superi
 
 ```
 git add -A
-git commit -m "v0.4.0"
+git commit -m "v0.5.0"
 git push
-git tag v0.4.0
-git push origin v0.4.0
+git tag v0.5.0
+git push origin v0.5.0
 ```
 
 O GitHub Actions compila o compêndio e cria a release. A versão vem da tag.

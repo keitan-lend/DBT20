@@ -1,0 +1,52 @@
+{
+ "_id": "OC5Kqug5YyxLe202",
+ "name": "Peregrinação dos Usurpadores",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [],
+ "folder": "qrv7F8jOEaxCFeaw",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>Usurpadores usam as mesmas regras, terminando num ritual de usurpação, em sítios onde um deus morreu, caiu ou perdeu poder: Cratera de Thwor, Área de Tormenta (Tapista, Tiberus), Catedral da Pureza, Tillian (aos pés de Valkaria), o Deus Pinheiro e a Divina Serpente (Galrasia).</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 234, p. 45",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "geral",
+  "subtipo": "Peregrinação",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!OC5Kqug5YyxLe202"
+}

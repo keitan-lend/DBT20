@@ -1,0 +1,52 @@
+{
+ "_id": "7NDOnDAIp6AJayDN",
+ "name": "Dádiva 32: Pata de Megalokk",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/destino.webp",
+ "effects": [],
+ "folder": "S7TERYvEssHRVUvt",
+ "sort": 0,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<p>Sítio sagrado 32 de Megalokk (número do mapa).</p><p>Um monstro vira parceiro (sugestão: bulette). Parceiro com patamar conforme o seu (iniciante; veterano ou campeão; lenda = mestre).</p>",
+   "unidentified": ""
+  },
+  "source": "Dragão Brasil 234, p. 34",
+  "ativacao": {
+   "execucao": "",
+   "custo": 3,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "geral",
+  "subtipo": "Peregrinação",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "_key": "!items!7NDOnDAIp6AJayDN"
+}
