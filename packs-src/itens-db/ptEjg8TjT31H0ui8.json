@@ -1,6 +1,6 @@
 {
  "_id": "ptEjg8TjT31H0ui8",
- "name": "Comunhão Suprema",
+ "name": "Comunhão Suprema (Místico)",
  "type": "poder",
  "img": "systems/tormenta20/icons/poderes/destino.webp",
  "effects": [],
@@ -40,7 +40,7 @@
   },
   "rolls": [],
   "tipo": "ability",
-  "subtipo": "Místico (Oficial)",
+  "subtipo": "Místico",
   "origin": "",
   "tags": [],
   "chatFlavor": "",

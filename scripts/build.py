@@ -35,7 +35,7 @@ def effect(item,name,changes,desc='',onuse=False,cost=0,aumenta=False,types=None
       'abilityUse':{'description':'','automatic':False,'aumenta':aumenta,'custo':cost,'names':[],'types':types if types is not None else (['self'] if onuse else [])}},
       'description':desc,'statuses':[],'flags':{},'_key':f'!items.effects!{item}.{e}'}
 def make(tpl,name,page,fold,desc,effects=(),img=None,keep_rolls=False,idname=None,**system):
-    d=copy.deepcopy(T[tpl] if isinstance(tpl,str) else tpl); i=nid(ED+(idname or name))
+    d=copy.deepcopy(T[tpl] if isinstance(tpl,str) else tpl); i=nid(ED+(idname or {'Comunhão Suprema (Místico)':'Comunhão Suprema'}.get(name,name)))
     for k in ('_stats','ownership','prototypeToken'): d.pop(k,None)
     d.update(_id=i,name=name,folder=folder(fold),_key='!items!'+i,flags={})
     if img: d['img']=img
@@ -115,7 +115,7 @@ rex=[lvl('Iniciante',sk(('luta',),2),''),lvl('Veterano',sk(('luta','furt','perc'
      use('Dano extra +1d8',0,'<p>Uma vez por rodada.</p>',['attack'],[('dano','1d8','add')])]
 parc('Rexthor (Parceiro)',29,'',esp('+2 em Luta; uma vez por rodada, +1d8 em uma rolagem de dano.','o bônus passa a +3 e vale também para Furtividade e Percepção.','o bônus passa a +4; você não fica surpreendido nem pode ser flanqueado.'),rex)
 ED='231'
-CLS='Miragem (Oficial)'
+CLS='Miragem'
 def pw(n,pg,desc,tipo='ability',sub=CLS,fx=(),fold='Classe variante Miragem'): make('poder',n,pg,fold,desc,fx,tipo=tipo,subtipo=sub)
 cac=load('classes/classe_Cacador_*.json')
 make(cac,CLS,13,'Classe variante Miragem',idname='Miragem (DB)',desc=p('Classe variante de caçador. PV como o caçador; 3 PM por nível; proficiências do caçador.','<strong>Perícias:</strong> Luta ou Pontaria, Sobrevivência, mais 4 entre Acrobacia, Atletismo, Fortitude, Furtividade, Guerra, Iniciativa, Intimidação, Luta, Ofício, Percepção, Pontaria e Reflexos.','<strong>Níveis:</strong> 1º Dança da Areia +1d4 e Rastreador; 2º Poder de caçador (e em todos os seguintes); 3º Explorador; 5º Caminho do Explorador e Dança +1d6; 7º Cortina de Poeira; 9º Dança +1d8 e Passo do Deserto; 13º Dança +1d10; 17º Dança +1d12; 20º Mestre do Deserto.','Rastreador, Explorador, Caminho do Explorador e os poderes de caçador vêm da classe Caçador (não pode escolher Escaramuça nem Escaramuça Superior).'),
